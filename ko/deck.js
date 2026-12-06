@@ -50,7 +50,7 @@ const galleryContent = {
       "rune": "ᚠ",
       "runeName": "Fehu",
       "name": "재물",
-      "artwork": "cards/01.webp",
+      "artwork": "cards/ko/01.webp",
       "artworkDescription": "분홍 꽃 아래에서 은발의 여인이 흰 새끼 짐승의 이마를 쓰다듬습니다.",
       "keywords": [
         "재물",
@@ -75,7 +75,7 @@ const galleryContent = {
       "rune": "ᚢ",
       "runeName": "Uruz",
       "name": "힘",
-      "artwork": "cards/02.webp",
+      "artwork": "cards/ko/02.webp",
       "artworkDescription": "은발의 여인이 안개 낀 골짜기 위에 선 긴 뿔의 흰 소를 올려다봅니다.",
       "keywords": [
         "힘",
@@ -100,7 +100,7 @@ const galleryContent = {
       "rune": "ᚦ",
       "runeName": "Thurisaz",
       "name": "가시",
-      "artwork": "cards/03.webp",
+      "artwork": "cards/ko/03.webp",
       "artworkDescription": "짙은 꽃그늘에서 자주색 외투를 입은 은발의 여인이 가시 달린 나뭇가지를 들어 올립니다.",
       "keywords": [
         "경계",
@@ -125,7 +125,7 @@ const galleryContent = {
       "rune": "ᚨ",
       "runeName": "Ansuz",
       "name": "전령",
-      "artwork": "cards/04.webp",
+      "artwork": "cards/ko/04.webp",
       "artworkDescription": "달빛을 받은 푸른 보랏빛 꽃 아래에서 은발의 여인이 흰 새와 마주 봅니다.",
       "keywords": [
         "메시지",
@@ -150,7 +150,7 @@ const galleryContent = {
       "rune": "ᚱ",
       "runeName": "Raidho",
       "name": "여정",
-      "artwork": "cards/05.webp",
+      "artwork": "cards/ko/05.webp",
       "artworkDescription": "은발의 여인이 고삐를 잡고, 두 마리의 흰 말이 등나무가 늘어진 산길로 마차를 끕니다.",
       "keywords": [
         "여정",
@@ -175,7 +175,7 @@ const galleryContent = {
       "rune": "ᚲ",
       "runeName": "Kauno",
       "name": "횃불",
-      "artwork": "cards/06.webp",
+      "artwork": "cards/ko/06.webp",
       "artworkDescription": "등을 보인 채 탁자에 앉은 은발의 여인이 놋쇠 등불에 불씨를 가까이 댑니다.",
       "keywords": [
         "횃불",
@@ -200,7 +200,7 @@ const galleryContent = {
       "rune": "ᚷ",
       "runeName": "Gebo",
       "name": "선물",
-      "artwork": "cards/07.webp",
+      "artwork": "cards/ko/07.webp",
       "artworkDescription": "꽃그늘 속에서 은발의 여인이 분홍 리본이 묶인 작은 상자를 받으려 손을 내밉니다.",
       "keywords": [
         "베풂",
@@ -225,7 +225,7 @@ const galleryContent = {
       "rune": "ᚹ",
       "runeName": "Wunjo",
       "name": "기쁨",
-      "artwork": "cards/08.webp",
+      "artwork": "cards/ko/08.webp",
       "artworkDescription": "따뜻한 불빛 사이로 꽃잎이 흩날리고, 은발의 여인이 눈을 감은 채 고개를 듭니다.",
       "keywords": [
         "기쁨",
@@ -250,7 +250,7 @@ const galleryContent = {
       "rune": "ᚺ",
       "runeName": "Hagalaz",
       "name": "폭풍",
-      "artwork": "cards/09.webp",
+      "artwork": "cards/ko/09.webp",
       "artworkDescription": "푸른 빗줄기가 몰아치는 돌다리에서 은발의 여인이 몸을 낮춰 바람을 맞으며 걷습니다.",
       "keywords": [
         "우박",
@@ -275,7 +275,7 @@ const galleryContent = {
       "rune": "ᚾ",
       "runeName": "Nauthiz",
       "name": "생존",
-      "artwork": "cards/10.webp",
+      "artwork": "cards/ko/10.webp",
       "artworkDescription": "눈 덮인 산의 바위 아래에서 은발의 여인이 작은 모닥불 곁에 몸을 웅크립니다.",
       "keywords": [
         "필요",
@@ -300,7 +300,7 @@ const galleryContent = {
       "rune": "ᛁ",
       "runeName": "Isa",
       "name": "정지",
-      "artwork": "cards/11.webp",
+      "artwork": "cards/ko/11.webp",
       "artworkDescription": "얼음 폭포가 둘러싼 옅은 푸른빛 골짜기에서 은발의 여인이 얼음 바닥에 비칩니다.",
       "keywords": [
         "얼음",
@@ -325,7 +325,7 @@ const galleryContent = {
       "rune": "ᛃ",
       "runeName": "Jera",
       "name": "수확",
-      "artwork": "cards/12.webp",
+      "artwork": "cards/ko/12.webp",
       "artworkDescription": "익은 밀에 황금빛 햇살이 내리고, 은발의 여인이 손에 밀 이삭을 모읍니다.",
       "keywords": [
         "계절",
@@ -350,7 +350,7 @@ const galleryContent = {
       "rune": "ᛇ",
       "runeName": "Eihwaz",
       "name": "이계",
-      "artwork": "cards/13.webp",
+      "artwork": "cards/ko/13.webp",
       "artworkDescription": "은발의 여인이 큰 나무에 손을 뻗고, 얽힌 뿌리 너머로 연보랏빛 안개가 피어납니다.",
       "keywords": [
         "주목",
@@ -375,7 +375,7 @@ const galleryContent = {
       "rune": "ᛈ",
       "runeName": "Perthro",
       "name": "마법",
-      "artwork": "cards/14.webp",
+      "artwork": "cards/ko/14.webp",
       "artworkDescription": "등나무 온실에서 은발의 여인이 은빛 대야 위로 꽃잎이 나비 날개로 변하는 모습을 바라봅니다.",
       "keywords": [
         "기회",
@@ -400,7 +400,7 @@ const galleryContent = {
       "rune": "ᛉ",
       "runeName": "Algiz",
       "name": "수호",
-      "artwork": "cards/15.webp",
+      "artwork": "cards/ko/15.webp",
       "artworkDescription": "은발의 여인이 둥근 나무 방패를 들고 돌아보자 그 뒤로 흰 사슴들이 모여 있습니다.",
       "keywords": [
         "수호",
@@ -425,7 +425,7 @@ const galleryContent = {
       "rune": "ᛊ",
       "runeName": "Sowilo",
       "name": "태양",
-      "artwork": "cards/16.webp",
+      "artwork": "cards/ko/16.webp",
       "artworkDescription": "은발의 여인이 얼굴을 들고 구름 위 황금빛 태양을 향해 소매를 펼칩니다.",
       "keywords": [
         "태양",
@@ -450,7 +450,7 @@ const galleryContent = {
       "rune": "ᛏ",
       "runeName": "Tiwaz",
       "name": "전쟁의 신",
-      "artwork": "cards/17.webp",
+      "artwork": "cards/ko/17.webp",
       "artworkDescription": "은발의 여인이 눈밭에서 검을 세워 들고, 검 끝에 별빛이 닿습니다.",
       "keywords": [
         "티르",
@@ -475,7 +475,7 @@ const galleryContent = {
       "rune": "ᛒ",
       "runeName": "Berkano",
       "name": "탄생",
-      "artwork": "cards/18.webp",
+      "artwork": "cards/ko/18.webp",
       "artworkDescription": "햇살이 비치는 숲에서 은발의 여인이 쪼그려 앉아 새 잎 두 장이 돋은 싹을 봅니다.",
       "keywords": [
         "자작나무",
@@ -500,7 +500,7 @@ const galleryContent = {
       "rune": "ᛖ",
       "runeName": "Ehwaz",
       "name": "준마",
-      "artwork": "cards/19.webp",
+      "artwork": "cards/ko/19.webp",
       "artworkDescription": "은발의 여인이 흰 말을 타고 연보랏빛 비탈을 달리며 머리카락과 옷자락을 휘날립니다.",
       "keywords": [
         "말",
@@ -525,7 +525,7 @@ const galleryContent = {
       "rune": "ᛗ",
       "runeName": "Mannaz",
       "name": "인간성",
-      "artwork": "cards/20.webp",
+      "artwork": "cards/ko/20.webp",
       "artworkDescription": "은발의 여인이 금빛 테두리의 거울에 손을 대고 거울 속 자신과 눈을 맞춥니다.",
       "keywords": [
         "공동체",
@@ -550,7 +550,7 @@ const galleryContent = {
       "rune": "ᛚ",
       "runeName": "Laguz",
       "name": "흐르는 물",
-      "artwork": "cards/21.webp",
+      "artwork": "cards/ko/21.webp",
       "artworkDescription": "은발의 여인이 초록빛 물에 손을 대자 돌과 꽃잎 사이로 물결이 퍼집니다.",
       "keywords": [
         "흐르는 물",
@@ -575,7 +575,7 @@ const galleryContent = {
       "rune": "ᛜ",
       "runeName": "Ingwaz",
       "name": "성장",
-      "artwork": "cards/22.webp",
+      "artwork": "cards/ko/22.webp",
       "artworkDescription": "은발의 여인이 모은 두 손 속 어린잎 사이로 부드러운 빛이 새어 나옵니다.",
       "keywords": [
         "성장",
@@ -600,7 +600,7 @@ const galleryContent = {
       "rune": "ᛞ",
       "runeName": "Dagaz",
       "name": "새벽",
-      "artwork": "cards/23.webp",
+      "artwork": "cards/ko/23.webp",
       "artworkDescription": "분홍빛과 금빛으로 물든 새벽에 은발의 여인이 산등성이에서 굽이치는 물길과 구름바다를 내려다봅니다.",
       "keywords": [
         "새벽",
@@ -625,7 +625,7 @@ const galleryContent = {
       "rune": "ᛟ",
       "runeName": "Othala",
       "name": "계승",
-      "artwork": "cards/24.webp",
+      "artwork": "cards/ko/24.webp",
       "artworkDescription": "붉은 잎 아래로 은발의 여인이 돌계단을 올라 따뜻한 불빛이 켜진 나무집으로 향합니다.",
       "keywords": [
         "보금자리",
@@ -650,7 +650,7 @@ const galleryContent = {
       "rune": "",
       "runeName": "Woden",
       "name": "미지",
-      "artwork": "cards/25.webp",
+      "artwork": "cards/ko/25.webp",
       "artworkDescription": "은발의 여인이 연보랏빛 안개 속으로 사라지는 오솔길을 바라봅니다. 카드 아래쪽의 원은 비어 있습니다.",
       "keywords": [
         "여백",

@@ -53,7 +53,7 @@
 
 ## 更新四語官網
 
-繁體中文位於網站根目錄，英文、日文與韓文分別位於 `en/`、`ja/`、`ko/`。部署時使用完整的 `web/` 目錄，四個版本共用圖片、樣式與互動程式。
+繁體中文位於網站根目錄，英文、日文與韓文分別位於 `en/`、`ja/`、`ko/`。部署時使用完整的 `web/` 目錄。各版本載入自己的卡面及縮圖，共用牌背、背景、樣式與互動程式。
 
 修改牌義原文後，先更新 App 字串目錄中對應的譯文，再從專案根目錄依序執行下列指令。
 
@@ -63,3 +63,5 @@ python3 content/build_website.py
 ```
 
 首頁文案及介面標籤取自 `content/web-locales.json`，圖像描述取自 `content/web-artwork.json`，「石上之詩」取自 `content/web-poetry/`。修改這些網站內容後，執行第二行即可重新產生四個版本。建置在缺少牌義翻譯時會指出原文與語言。
+
+更新英、日、韓正式卡面後，安裝 WebP 工具 `cwebp` 並執行 `python3 content/build_website.py --refresh-card-images`。這會用 iOS 的正式卡面產生網站用 WebP 與縮圖，並重建四個版本。

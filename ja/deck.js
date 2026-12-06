@@ -50,7 +50,7 @@ const galleryContent = {
       "rune": "ᚠ",
       "runeName": "Fehu",
       "name": "富",
-      "artwork": "cards/01.webp",
+      "artwork": "cards/ja/01.webp",
       "artworkDescription": "桃色の花の下で、銀髪の女性が白い仔獣の額をなでています。",
       "keywords": [
         "富",
@@ -75,7 +75,7 @@ const galleryContent = {
       "rune": "ᚢ",
       "runeName": "Uruz",
       "name": "力",
-      "artwork": "cards/02.webp",
+      "artwork": "cards/ja/02.webp",
       "artworkDescription": "霧の谷を見下ろす長い角の白い牛を、銀髪の女性が見上げています。",
       "keywords": [
         "力",
@@ -100,7 +100,7 @@ const galleryContent = {
       "rune": "ᚦ",
       "runeName": "Thurisaz",
       "name": "棘",
-      "artwork": "cards/03.webp",
+      "artwork": "cards/ja/03.webp",
       "artworkDescription": "暗い花むらの中で、えんじ色の上着を着た銀髪の女性がとげのある小枝を持ち上げています。",
       "keywords": [
         "境界",
@@ -125,7 +125,7 @@ const galleryContent = {
       "rune": "ᚨ",
       "runeName": "Ansuz",
       "name": "使者",
-      "artwork": "cards/04.webp",
+      "artwork": "cards/ja/04.webp",
       "artworkDescription": "月に照らされた青紫の花の下で、銀髪の女性が白い鳥と見つめ合っています。",
       "keywords": [
         "知らせ",
@@ -150,7 +150,7 @@ const galleryContent = {
       "rune": "ᚱ",
       "runeName": "Raidho",
       "name": "旅",
-      "artwork": "cards/05.webp",
+      "artwork": "cards/ja/05.webp",
       "artworkDescription": "銀髪の女性が手綱を取り、二頭の白馬が藤の垂れる山道を馬車で進みます。",
       "keywords": [
         "旅",
@@ -175,7 +175,7 @@ const galleryContent = {
       "rune": "ᚲ",
       "runeName": "Kauno",
       "name": "松明",
-      "artwork": "cards/06.webp",
+      "artwork": "cards/ja/06.webp",
       "artworkDescription": "背を向けて机に座る銀髪の女性が、真鍮のランタンに火を近づけています。",
       "keywords": [
         "松明",
@@ -200,7 +200,7 @@ const galleryContent = {
       "rune": "ᚷ",
       "runeName": "Gebo",
       "name": "贈り物",
-      "artwork": "cards/07.webp",
+      "artwork": "cards/ja/07.webp",
       "artworkDescription": "花の陰で、銀髪の女性が桃色のリボンを結んだ小箱に手を伸ばしています。",
       "keywords": [
         "贈与",
@@ -225,7 +225,7 @@ const galleryContent = {
       "rune": "ᚹ",
       "runeName": "Wunjo",
       "name": "喜び",
-      "artwork": "cards/08.webp",
+      "artwork": "cards/ja/08.webp",
       "artworkDescription": "暖かな灯りの間を花びらが舞い、銀髪の女性は目を閉じて顔を上げています。",
       "keywords": [
         "喜び",
@@ -250,7 +250,7 @@ const galleryContent = {
       "rune": "ᚺ",
       "runeName": "Hagalaz",
       "name": "嵐",
-      "artwork": "cards/09.webp",
+      "artwork": "cards/ja/09.webp",
       "artworkDescription": "青い雨が吹きつける石橋で、銀髪の女性が身を低くして風に逆らい進んでいます。",
       "keywords": [
         "雹",
@@ -275,7 +275,7 @@ const galleryContent = {
       "rune": "ᚾ",
       "runeName": "Nauthiz",
       "name": "生存",
-      "artwork": "cards/10.webp",
+      "artwork": "cards/ja/10.webp",
       "artworkDescription": "雪山の岩壁の下で、銀髪の女性が小さな焚き火のそばにうずくまっています。",
       "keywords": [
         "必要",
@@ -300,7 +300,7 @@ const galleryContent = {
       "rune": "ᛁ",
       "runeName": "Isa",
       "name": "静止",
-      "artwork": "cards/11.webp",
+      "artwork": "cards/ja/11.webp",
       "artworkDescription": "氷瀑に囲まれた淡い青の谷で、銀髪の女性の姿が氷に映っています。",
       "keywords": [
         "氷",
@@ -325,7 +325,7 @@ const galleryContent = {
       "rune": "ᛃ",
       "runeName": "Jera",
       "name": "収穫",
-      "artwork": "cards/12.webp",
+      "artwork": "cards/ja/12.webp",
       "artworkDescription": "熟した麦に金色の日差しが降り、銀髪の女性が麦の穂を手の中で束ねています。",
       "keywords": [
         "季節",
@@ -350,7 +350,7 @@ const galleryContent = {
       "rune": "ᛇ",
       "runeName": "Eihwaz",
       "name": "異界",
-      "artwork": "cards/13.webp",
+      "artwork": "cards/ja/13.webp",
       "artworkDescription": "銀髪の女性が大樹の幹に手を伸ばし、絡み合う根の向こうに薄紫の霧が漂っています。",
       "keywords": [
         "イチイ",
@@ -375,7 +375,7 @@ const galleryContent = {
       "rune": "ᛈ",
       "runeName": "Perthro",
       "name": "魔法",
-      "artwork": "cards/14.webp",
+      "artwork": "cards/ja/14.webp",
       "artworkDescription": "藤の咲く温室で、銀髪の女性が銀の鉢の上で蝶の羽に変わる花びらを見つめています。",
       "keywords": [
         "巡り合わせ",
@@ -400,7 +400,7 @@ const galleryContent = {
       "rune": "ᛉ",
       "runeName": "Algiz",
       "name": "守護",
-      "artwork": "cards/15.webp",
+      "artwork": "cards/ja/15.webp",
       "artworkDescription": "銀髪の女性が木の丸盾を掲げて振り向き、背後に白い鹿が集まっています。",
       "keywords": [
         "守護",
@@ -425,7 +425,7 @@ const galleryContent = {
       "rune": "ᛊ",
       "runeName": "Sowilo",
       "name": "太陽",
-      "artwork": "cards/16.webp",
+      "artwork": "cards/ja/16.webp",
       "artworkDescription": "雲の上の金色の太陽に向かい、銀髪の女性が顔を上げて袖を広げています。",
       "keywords": [
         "太陽",
@@ -450,7 +450,7 @@ const galleryContent = {
       "rune": "ᛏ",
       "runeName": "Tiwaz",
       "name": "戦神",
-      "artwork": "cards/17.webp",
+      "artwork": "cards/ja/17.webp",
       "artworkDescription": "銀髪の女性が雪の上で剣を垂直に構え、剣先に星の光が重なっています。",
       "keywords": [
         "テュール",
@@ -475,7 +475,7 @@ const galleryContent = {
       "rune": "ᛒ",
       "runeName": "Berkano",
       "name": "誕生",
-      "artwork": "cards/18.webp",
+      "artwork": "cards/ja/18.webp",
       "artworkDescription": "木漏れ日の中で、銀髪の女性がしゃがみ、二枚の葉をつけたばかりの芽を見ています。",
       "keywords": [
         "カバノキ",
@@ -500,7 +500,7 @@ const galleryContent = {
       "rune": "ᛖ",
       "runeName": "Ehwaz",
       "name": "駿馬",
-      "artwork": "cards/19.webp",
+      "artwork": "cards/ja/19.webp",
       "artworkDescription": "銀髪の女性が白馬で薄紫の斜面を駆け、髪と上着の裾が後ろになびいています。",
       "keywords": [
         "馬",
@@ -525,7 +525,7 @@ const galleryContent = {
       "rune": "ᛗ",
       "runeName": "Mannaz",
       "name": "人間性",
-      "artwork": "cards/20.webp",
+      "artwork": "cards/ja/20.webp",
       "artworkDescription": "銀髪の女性が金の額縁の鏡に手を当て、映る自分と見つめ合っています。",
       "keywords": [
         "人々",
@@ -550,7 +550,7 @@ const galleryContent = {
       "rune": "ᛚ",
       "runeName": "Laguz",
       "name": "流水",
-      "artwork": "cards/21.webp",
+      "artwork": "cards/ja/21.webp",
       "artworkDescription": "銀髪の女性が緑の小川に触れ、石と花びらの間に波紋が広がっています。",
       "keywords": [
         "流水",
@@ -575,7 +575,7 @@ const galleryContent = {
       "rune": "ᛜ",
       "runeName": "Ingwaz",
       "name": "育み",
-      "artwork": "cards/22.webp",
+      "artwork": "cards/ja/22.webp",
       "artworkDescription": "銀髪の女性が手で包んだ若葉の間から、柔らかな光がこぼれています。",
       "keywords": [
         "育み",
@@ -600,7 +600,7 @@ const galleryContent = {
       "rune": "ᛞ",
       "runeName": "Dagaz",
       "name": "夜明け",
-      "artwork": "cards/23.webp",
+      "artwork": "cards/ja/23.webp",
       "artworkDescription": "銀髪の女性が尾根から雲海と曲がりくねる水面を見下ろし、朝焼けが空を染めています。",
       "keywords": [
         "夜明け",
@@ -625,7 +625,7 @@ const galleryContent = {
       "rune": "ᛟ",
       "runeName": "Othala",
       "name": "継承",
-      "artwork": "cards/24.webp",
+      "artwork": "cards/ja/24.webp",
       "artworkDescription": "紅葉の下で、銀髪の女性が石段を上り、温かな灯りのともる木の家へ向かっています。",
       "keywords": [
         "ふるさと",
@@ -650,7 +650,7 @@ const galleryContent = {
       "rune": "",
       "runeName": "Woden",
       "name": "未知",
-      "artwork": "cards/25.webp",
+      "artwork": "cards/ja/25.webp",
       "artworkDescription": "銀髪の女性が薄紫の霧に消える小道を見つめています。カード下部の円は空白です。",
       "keywords": [
         "余白",

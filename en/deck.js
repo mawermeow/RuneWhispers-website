@@ -50,7 +50,7 @@ const galleryContent = {
       "rune": "ᚠ",
       "runeName": "Fehu",
       "name": "Wealth",
-      "artwork": "cards/01.webp",
+      "artwork": "cards/en/01.webp",
       "artworkDescription": "Beneath pink blossoms, a silver-haired woman strokes the forehead of a young white animal.",
       "keywords": [
         "Wealth",
@@ -75,7 +75,7 @@ const galleryContent = {
       "rune": "ᚢ",
       "runeName": "Uruz",
       "name": "Strength",
-      "artwork": "cards/02.webp",
+      "artwork": "cards/en/02.webp",
       "artworkDescription": "A silver-haired woman looks up at a long-horned white ox standing above a misty valley.",
       "keywords": [
         "Strength",
@@ -100,7 +100,7 @@ const galleryContent = {
       "rune": "ᚦ",
       "runeName": "Thurisaz",
       "name": "Thorn",
-      "artwork": "cards/03.webp",
+      "artwork": "cards/en/03.webp",
       "artworkDescription": "A silver-haired woman in a burgundy coat lifts a thorny twig among dark flowers.",
       "keywords": [
         "Boundaries",
@@ -125,7 +125,7 @@ const galleryContent = {
       "rune": "ᚨ",
       "runeName": "Ansuz",
       "name": "Messenger",
-      "artwork": "cards/04.webp",
+      "artwork": "cards/en/04.webp",
       "artworkDescription": "Under moonlit purple-blue flowers, a silver-haired woman bends toward a white bird.",
       "keywords": [
         "Message",
@@ -150,7 +150,7 @@ const galleryContent = {
       "rune": "ᚱ",
       "runeName": "Raidho",
       "name": "Journey",
-      "artwork": "cards/05.webp",
+      "artwork": "cards/en/05.webp",
       "artworkDescription": "A silver-haired woman drives two white horses along a mountain path beneath hanging wisteria.",
       "keywords": [
         "Journey",
@@ -175,7 +175,7 @@ const galleryContent = {
       "rune": "ᚲ",
       "runeName": "Kauno",
       "name": "Torch",
-      "artwork": "cards/06.webp",
+      "artwork": "cards/en/06.webp",
       "artworkDescription": "Seated at a table with her back turned, a silver-haired woman brings a flame to a brass lantern.",
       "keywords": [
         "Torch",
@@ -200,7 +200,7 @@ const galleryContent = {
       "rune": "ᚷ",
       "runeName": "Gebo",
       "name": "Gift",
-      "artwork": "cards/07.webp",
+      "artwork": "cards/en/07.webp",
       "artworkDescription": "Among shadowy flowers, a silver-haired woman reaches for a small box tied with a pink ribbon.",
       "keywords": [
         "Giving",
@@ -225,7 +225,7 @@ const galleryContent = {
       "rune": "ᚹ",
       "runeName": "Wunjo",
       "name": "Joy",
-      "artwork": "cards/08.webp",
+      "artwork": "cards/en/08.webp",
       "artworkDescription": "Petals drift past strings of warm lights as a silver-haired woman lifts her face with eyes closed.",
       "keywords": [
         "Joy",
@@ -250,7 +250,7 @@ const galleryContent = {
       "rune": "ᚺ",
       "runeName": "Hagalaz",
       "name": "Storm",
-      "artwork": "cards/09.webp",
+      "artwork": "cards/en/09.webp",
       "artworkDescription": "A silver-haired woman leans into the wind on a stone bridge as blue rain blows across it.",
       "keywords": [
         "Hail",
@@ -275,7 +275,7 @@ const galleryContent = {
       "rune": "ᚾ",
       "runeName": "Nauthiz",
       "name": "Survival",
-      "artwork": "cards/10.webp",
+      "artwork": "cards/en/10.webp",
       "artworkDescription": "Beneath a rock face in the snowy mountains, a silver-haired woman huddles by a small fire.",
       "keywords": [
         "Needs",
@@ -300,7 +300,7 @@ const galleryContent = {
       "rune": "ᛁ",
       "runeName": "Isa",
       "name": "Stillness",
-      "artwork": "cards/11.webp",
+      "artwork": "cards/en/11.webp",
       "artworkDescription": "A silver-haired woman is reflected in the frozen floor of a pale-blue valley ringed by icefalls.",
       "keywords": [
         "Ice",
@@ -325,7 +325,7 @@ const galleryContent = {
       "rune": "ᛃ",
       "runeName": "Jera",
       "name": "Harvest",
-      "artwork": "cards/12.webp",
+      "artwork": "cards/en/12.webp",
       "artworkDescription": "Golden sunlight falls on ripe wheat as a silver-haired woman gathers a sheaf in her hands.",
       "keywords": [
         "Season",
@@ -350,7 +350,7 @@ const galleryContent = {
       "rune": "ᛇ",
       "runeName": "Eihwaz",
       "name": "Otherworld",
-      "artwork": "cards/13.webp",
+      "artwork": "cards/en/13.webp",
       "artworkDescription": "A silver-haired woman reaches toward the bark of a sprawling tree as pale violet mist rises beyond its roots.",
       "keywords": [
         "Yew",
@@ -375,7 +375,7 @@ const galleryContent = {
       "rune": "ᛈ",
       "runeName": "Perthro",
       "name": "Magic",
-      "artwork": "cards/14.webp",
+      "artwork": "cards/en/14.webp",
       "artworkDescription": "In a wisteria greenhouse, a silver-haired woman watches petals turn into butterfly wings above a silver basin.",
       "keywords": [
         "Chance",
@@ -400,7 +400,7 @@ const galleryContent = {
       "rune": "ᛉ",
       "runeName": "Algiz",
       "name": "Protection",
-      "artwork": "cards/15.webp",
+      "artwork": "cards/en/15.webp",
       "artworkDescription": "A silver-haired woman looks back with a round wooden shield as white deer gather behind her.",
       "keywords": [
         "Protection",
@@ -425,7 +425,7 @@ const galleryContent = {
       "rune": "ᛊ",
       "runeName": "Sowilo",
       "name": "Sun",
-      "artwork": "cards/16.webp",
+      "artwork": "cards/en/16.webp",
       "artworkDescription": "A silver-haired woman raises her face and stretches her sleeves toward a golden sun above the clouds.",
       "keywords": [
         "Sun",
@@ -450,7 +450,7 @@ const galleryContent = {
       "rune": "ᛏ",
       "runeName": "Tiwaz",
       "name": "War God",
-      "artwork": "cards/17.webp",
+      "artwork": "cards/en/17.webp",
       "artworkDescription": "A silver-haired woman holds a sword upright in the snow, its tip meeting a star.",
       "keywords": [
         "Tyr",
@@ -475,7 +475,7 @@ const galleryContent = {
       "rune": "ᛒ",
       "runeName": "Berkano",
       "name": "Birth",
-      "artwork": "cards/18.webp",
+      "artwork": "cards/en/18.webp",
       "artworkDescription": "In a sunlit wood, a silver-haired woman crouches beside a seedling with two new leaves.",
       "keywords": [
         "Birch",
@@ -500,7 +500,7 @@ const galleryContent = {
       "rune": "ᛖ",
       "runeName": "Ehwaz",
       "name": "Steed",
-      "artwork": "cards/19.webp",
+      "artwork": "cards/en/19.webp",
       "artworkDescription": "A silver-haired woman rides a white horse across a pale violet hillside, her hair and coat streaming behind her.",
       "keywords": [
         "Horse",
@@ -525,7 +525,7 @@ const galleryContent = {
       "rune": "ᛗ",
       "runeName": "Mannaz",
       "name": "Humanity",
-      "artwork": "cards/20.webp",
+      "artwork": "cards/en/20.webp",
       "artworkDescription": "A silver-haired woman presses her hand to a gold-framed mirror, meeting her own gaze and palm.",
       "keywords": [
         "Community",
@@ -550,7 +550,7 @@ const galleryContent = {
       "rune": "ᛚ",
       "runeName": "Laguz",
       "name": "Flowing Water",
-      "artwork": "cards/21.webp",
+      "artwork": "cards/en/21.webp",
       "artworkDescription": "A silver-haired woman touches a green stream, sending ripples past stones and scattered petals.",
       "keywords": [
         "Flowing Water",
@@ -575,7 +575,7 @@ const galleryContent = {
       "rune": "ᛜ",
       "runeName": "Ingwaz",
       "name": "Growth",
-      "artwork": "cards/22.webp",
+      "artwork": "cards/en/22.webp",
       "artworkDescription": "A soft light shines between young leaves cupped in a silver-haired woman’s hands.",
       "keywords": [
         "Growth",
@@ -600,7 +600,7 @@ const galleryContent = {
       "rune": "ᛞ",
       "runeName": "Dagaz",
       "name": "Dawn",
-      "artwork": "cards/23.webp",
+      "artwork": "cards/en/23.webp",
       "artworkDescription": "A silver-haired woman looks from a ridge over winding water and a sea of clouds in the pink-gold dawn.",
       "keywords": [
         "Dawn",
@@ -625,7 +625,7 @@ const galleryContent = {
       "rune": "ᛟ",
       "runeName": "Othala",
       "name": "Heritage",
-      "artwork": "cards/24.webp",
+      "artwork": "cards/en/24.webp",
       "artworkDescription": "Beneath red leaves, a silver-haired woman climbs stone steps toward the warm light of a wooden house.",
       "keywords": [
         "Home",
@@ -650,7 +650,7 @@ const galleryContent = {
       "rune": "",
       "runeName": "Woden",
       "name": "The Unknown",
-      "artwork": "cards/25.webp",
+      "artwork": "cards/en/25.webp",
       "artworkDescription": "A silver-haired woman faces a path disappearing into lilac mist. The circle at the bottom of the card is blank.",
       "keywords": [
         "Open space",
