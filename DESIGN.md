@@ -1,4 +1,4 @@
-# 盧恩神諭 Rune Oracle
+# 盧恩的耳語 Rune Whispers
 
 ## 三種設計方向
 

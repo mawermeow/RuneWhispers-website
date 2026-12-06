@@ -103,7 +103,7 @@
     el('.museum-face').alt = concealed ? '' : card.description;
     flip.classList.toggle('turned', concealed);
     flip.setAttribute('aria-label', concealed ? '揭開此牌' : '翻看牌背');
-    el('.museum-count').textContent = concealed ? 'Rune Oracle' : `第 ${card.id} 張，共 ${cards.length} 張`;
+    el('.museum-count').textContent = concealed ? '盧恩的耳語' : `第 ${card.id} 張，共 ${cards.length} 張`;
     el('#museum-title').textContent = concealed ? '此刻之牌' : card.chinese;
     el('.museum-latin').textContent = concealed ? '' : [card.rune,card.english].filter(Boolean).join('　');
     el('.museum-before').hidden = !concealed;
