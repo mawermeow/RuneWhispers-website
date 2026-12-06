@@ -15,6 +15,7 @@
 .museum-section-intro h2, .museum-closing h2, .museum-dialog h2 { margin: 0; font: 400 clamp(2.5rem, 4.6vw, 5rem)/1.25 var(--museum-serif); letter-spacing: .04em; }
 .museum-tools, .museum-label, .museum-paging, .museum-picker { display: flex; align-items: center; }
 .museum-tools { gap: .6rem; }
+.museum-tools[hidden] { display: none; }
 .museum-picker { flex-direction: column; align-items: start; gap: .25rem; margin-right: .55rem; color: var(--museum-muted); font-size: .8rem; }
 .museum-picker select { font: inherit; font-size: 1rem; color: var(--museum-ink); background: var(--museum-panel); border: none; border-bottom: 1px solid var(--museum-edge); height: 2.25rem; }
 :is(#collection,#reflection,.museum-dialog) button { cursor: pointer; }
@@ -23,9 +24,9 @@
 .museum-round svg, .museum-paging svg { display: block; width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 1.5; }
 .museum-rail { display: flex; gap: clamp(1rem, 2.1vw, 2.5rem); list-style: none; margin-block: clamp(1.9rem, 3.6vw, 3.4rem) 0; padding-block: .5rem 1.25rem; overflow-x: auto; scroll-snap-type: x proximity; scroll-padding-inline: var(--museum-margin); scroll-behavior: smooth; scrollbar-width: thin; scrollbar-color: var(--museum-edge) transparent; }
 .museum-rail li { flex: 0 0 clamp(11rem, 18.2vw, 18.5rem); scroll-snap-align: start; }
-.museum-rail button { border: 0; padding: 0; background: none; color: var(--museum-ink); width: 100%; text-align: left; }
+.museum-rail a { display: block; color: var(--museum-ink); text-align: left; }
 .museum-rail img { display: block; width: 100%; height: auto; border-radius: 4px; box-shadow: 0 .7rem 1.5rem #100b1350; transition: transform .35s ease; }
-@media (hover:hover) { .museum-rail button:hover img { transform: translateY(-.35rem); } .museum-round:enabled:hover, .museum-paging button:hover { background: #594454; } }
+@media (hover:hover) { .museum-rail a:hover img { transform: translateY(-.35rem); } .museum-round:enabled:hover, .museum-paging button:hover { background: #594454; } }
 .museum-label { padding-top: .85rem; gap: .65rem; flex-wrap: wrap; }
 .museum-label small { font: .78rem/1.4 system-ui,sans-serif; letter-spacing: .1em; color: var(--museum-muted); }
 .museum-label b { font: 400 1.17rem/1.4 var(--museum-serif); }
@@ -94,7 +95,17 @@
 .museum-reading p { margin: 0 0 1rem; line-height: 1.75; }
 .museum-reading .museum-keywords { color: var(--museum-muted); }
 .museum-reading p:last-child { margin-bottom: 0; }
-.museum-reversal { margin-top: 1rem; }
+.museum-meaning + .museum-reversal,
+.museum-correspondences { margin-top: 1.2rem; }
+.museum-correspondences { border-top: 1px solid var(--museum-edge); padding-top: 1rem; }
+.museum-correspondences dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: .75rem 1.25rem;
+  margin: .75rem 0 0;
+}
+.museum-correspondences dt { color: var(--museum-muted); font-size: .85rem; }
+.museum-correspondences dd { margin: .15rem 0 0; }
 .museum-paging {
   position: absolute;
   inset: auto 0 0;
@@ -121,8 +132,6 @@
   .museum-reading { padding: .85rem 0; }
 }
 @media(prefers-reduced-motion:reduce) { .museum-rail { scroll-behavior: auto; } .museum-faces,.museum-rail img { transition: none; } }
-.museum-note { color: var(--museum-muted); margin: 0 0 1.25rem; font: 1rem/1.8 var(--museum-serif); }
-.museum-note:empty { display: none; }
 
 .rune-lore { max-width: 52rem; margin-inline: auto; padding: clamp(3rem,7vw,6rem) var(--edge); }
 .rune-lore h2 { font: 400 clamp(1.8rem,4vw,2.7rem)/1.25 var(--serif); margin: 0 0 1rem; }
@@ -143,20 +152,6 @@
   font: 400 clamp(1.15rem,2.8vw,1.4rem)/1.9 var(--serif);
 }
 .stone-poetry a { overflow-wrap: anywhere; }
-
-.museum-scholarship { margin-top: 1.2rem; padding-top: 1rem; border-top: 1px solid var(--museum-edge); }
-.museum-scholarship p { margin: .7rem 0; }
-.museum-scholarship .museum-transliteration,
-.museum-scholarship .museum-verse-label { color: var(--museum-muted); font-size: .9rem; }
-.museum-verse {
-  border-inline-start: 1px solid var(--museum-blush);
-  margin: .6rem 0 1rem;
-  padding-inline-start: .8rem;
-  font: 1.1rem/1.8 var(--museum-serif);
-}
-.museum-references { display: flex; flex-wrap: wrap; gap: .35rem 1rem; }
-.museum-scholarship a { text-decoration: underline; text-underline-offset: .2em; }
-.museum-scholarship p:has(.museum-related[hidden]) { display: none; }
 
 /* The stone inscriptions read as an illustrated chapter in the exhibition. */
 .lore-intro { max-width: 76rem; }
@@ -201,7 +196,4 @@
   .stone-cover,.stone-spread { grid-template-columns: 1fr; gap: 1.75rem; }
   .stone-cover img { aspect-ratio: 2.3; }
   .stone-index { position: static; }
-  .mast { gap: .45rem; padding-inline: clamp(10px,3vw,22px); }
-  .mast nav { gap: clamp(.4rem,2vw,1rem); letter-spacing: 0; }
-  .mast .brand { gap: .25rem; font-size: 1.1rem; }
 }
