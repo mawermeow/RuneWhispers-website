@@ -85,7 +85,7 @@
             </section>
 
             <div class="app-teaser-cta is-compact">
-              <img src="${assets}artwork/miya-icon-a2.png" width="40" height="40" loading="lazy" alt="">
+              <img src="${assets}artwork/miya-icon-a2.webp" width="40" height="40" loading="lazy" alt="">
               <div class="app-teaser-text">
                 <strong>${copy.modalCtaTitle}</strong>
                 <p>${copy.modalCtaBody}</p>
