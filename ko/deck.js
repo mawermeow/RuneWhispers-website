@@ -11,6 +11,7 @@ const galleryContent = {
     "appFeatures": "앱 특징",
     "loreNav": "룬에서 오라클로",
     "reflection": "카드 뽑기",
+    "support": "고객 지원",
     "privacy": "개인정보 처리방침",
     "intro": "유리꽃 고양이와 함께 오늘의 룬을 읽어 보세요. 카드의 룬과 그림을 살펴보거나 한 장을 뽑아 그 의미를 읽을 수 있어요.",
     "explore": "카드 도감 보기",

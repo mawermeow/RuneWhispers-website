@@ -11,6 +11,7 @@ const galleryContent = {
     "appFeatures": "App features",
     "loreNav": "From runes to oracle",
     "reflection": "Draw a card",
+    "support": "Support",
     "privacy": "Privacy Policy",
     "intro": "Let the glass-flower cat guide you through today’s rune. Explore the symbols and illustrations, or draw a card and see what it holds.",
     "explore": "Explore the gallery",

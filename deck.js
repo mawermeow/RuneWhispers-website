@@ -11,6 +11,7 @@ const galleryContent = {
     "appFeatures": "App 特色",
     "loreNav": "從符文到神諭",
     "reflection": "靜心抽牌",
+    "support": "客服支援",
     "privacy": "隱私權政策",
     "intro": "讓璃花貓陪你讀懂今日的符文。細看每張牌的符文與插畫，或抽一張牌讀讀它的寓意。",
     "explore": "探索卡牌圖鑑",

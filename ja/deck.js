@@ -11,6 +11,7 @@ const galleryContent = {
     "appFeatures": "アプリの特徴",
     "loreNav": "ルーンからオラクルへ",
     "reflection": "カードを引く",
+    "support": "サポート",
     "privacy": "プライバシーポリシー",
     "intro": "璃花猫と一緒に、今日のルーンを読み解いてみませんか。カードのルーンと絵を眺めたり、一枚引いてその意味を読んだりできます。",
     "explore": "カード図鑑を見る",

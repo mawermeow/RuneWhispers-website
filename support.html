@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>客服支援 · 盧恩的耳語</title>
+  <meta name="description" content="《盧恩的耳語》iOS 應用程式客服支援、常見問題與聯絡方式。">
+  <meta name="theme-color" content="#211b24">
+  <link rel="alternate" hreflang="zh-Hant" href="support.html">
+  <link rel="alternate" hreflang="en" href="en/support.html">
+  <link rel="alternate" hreflang="ja" href="ja/support.html">
+  <link rel="alternate" hreflang="ko" href="ko/support.html">
+  <link rel="alternate" hreflang="x-default" href="support.html">
+  <link rel="icon" href="artwork/miya-icon-a2-32.png" type="image/png">
+  <link rel="apple-touch-icon" href="artwork/miya-icon-a2-180.png">
+  <link rel="stylesheet" href="exhibition.css?v=5">
+  <link rel="stylesheet" href="gallery.css?v=10">
+  <style>
+    .support-wrap { max-width: 820px; margin: 0 auto; padding: 64px var(--edge) 84px; line-height: 1.85; }
+    .support-wrap h1 { font: 400 clamp(2rem, 4vw, 3rem)/1.25 var(--serif); margin: 0 0 12px; }
+    .support-lede { color: #d6c8d1; margin: 0 0 32px; max-width: 60ch; }
+    .contact-card { background: #261f2b; border: 1px solid #e3c4ca55; border-radius: 14px; padding: 24px 26px; margin-bottom: 42px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; }
+    .contact-card h2 { font: 400 1.35rem/1.35 var(--serif); margin: 0 0 6px; color: #f6ebed; }
+    .contact-card p { margin: 0; color: #cbbcc6; font-size: .95rem; }
+    .contact-btn { display: inline-flex; align-items: center; gap: 8px; background: var(--rose); color: #251a24; padding: 11px 20px; border-radius: 999px; font-weight: 600; font-size: .92rem; letter-spacing: .03em; }
+    .contact-btn:hover { background: #f5dfe4; }
+    .faq-title { font: 400 1.5rem/1.35 var(--serif); margin: 0 0 18px; color: #f3e8ef; }
+    .faq-list { display: flex; flex-direction: column; gap: 14px; }
+    .faq-item { background: #231c28; border: 1px solid #f6ebed22; border-radius: 12px; padding: 18px 22px; }
+    .faq-item h3 { font: 600 1.05rem/1.45 var(--serif); margin: 0 0 8px; color: var(--rose); }
+    .faq-item p { margin: 0; color: #d6c8d1; font-size: .95rem; }
+    .support-back { display: inline-block; margin-top: 36px; color: var(--rose); text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 2px; }
+  </style>
+</head>
+<body id="top">
+<header class="mast">
+  <a class="brand" href="./"><span class="sigil" aria-hidden="true">ᛟ</span>盧恩的耳語</a>
+  <nav aria-label="網站導覽"><a href="./#rune-lore">從符文到神諭</a><a href="./#collection">卡牌圖鑑</a><a href="./#birth-rune">本命盧恩</a><a href="./#app-experience">App 特色</a></nav>
+  <nav class="languages" aria-label="網站語言"><a href="support.html" lang="zh-Hant" hreflang="zh-Hant" aria-current="page">繁體中文</a><a href="en/support.html" lang="en" hreflang="en">English</a><a href="ja/support.html" lang="ja" hreflang="ja">日本語</a><a href="ko/support.html" lang="ko" hreflang="ko">한국어</a></nav>
+</header>
+<main class="support-wrap">
+  <h1>客服支援</h1>
+  <p class="support-lede">感謝您使用《盧恩的耳語》（Rune Whispers）。如果您在抽牌儀式、AI 模型設定或購買解鎖上遇到任何問題，歡迎參考下方常見問題或直接來信聯繫我們。</p>
+
+  <section class="contact-card" aria-labelledby="contact-title">
+    <div>
+      <h2 id="contact-title">直接聯繫開發者</h2>
+      <p>公開支援信箱：<a href="mailto:huang@mawer.cc">huang@mawer.cc</a></p>
+    </div>
+    <a class="contact-btn" href="mailto:huang@mawer.cc?subject=%5BRune%20Whispers%5D%20%E5%AE%A2%E6%9C%8D%E6%94%AF%E6%8F%B4%E8%88%87%E5%9B%9E%E5%A0%B1">發送電子郵件 →</a>
+  </section>
+
+  <h2 class="faq-title">常見問題（FAQ）</h2>
+  <div class="faq-list">
+    <article class="faq-item">
+      <h3>更換手機或重新安裝後，如何恢復「永久解鎖」？</h3>
+      <p>請確認您的裝置已登入原本購買時使用的 Apple ID，接著打開 App 的「設定 › 永久解鎖」頁面，點擊「恢復購買」即可重新啟用所有牌陣與功能，不會重複收費。</p>
+    </article>
+    <article class="faq-item">
+      <h3>為什麼免費版無法繼續追問，或提示本機 AI 長度受限？</h3>
+      <p>免費版提供單次牌陣初讀，並預設使用 Apple Intelligence 裝置端模型離線運算。若您需要「繼續聊聊」多輪追問與更深入的長篇對話，可永久解鎖後於「設定 › AI 模型」切換為自訂外部 API 或自架模型（BYOK）。</p>
+    </article>
+    <article class="faq-item">
+      <h3>自備的 AI API Key（BYOK）安全嗎？</h3>
+      <p>安全。您的 API Key 只會加密儲存在該台 iPhone／iPad 的系統 Keychain 中，不會上傳至開發者伺服器。進行解讀時，請求會直接從您的裝置傳送至您指定的模型端點。</p>
+    </article>
+    <article class="faq-item">
+      <h3>我的占卜紀錄與生日資料會上傳到網路上嗎？</h3>
+      <p>不會。所有占卜紀錄與本命盧恩生日設定皆僅儲存於您的裝置本機，無須註冊帳號即可使用。未來版本也規劃推出自選的 iCloud 備份功能。</p>
+    </article>
+  </div>
+
+  <a class="support-back" href="./">← 返回《盧恩的耳語》首頁</a>
+</main>
+<footer class="colophon"><a class="brand" href="./"><span aria-hidden="true">ᛟ</span>盧恩的耳語</a><div class="colophon-links"><a href="support.html" aria-current="page">客服支援</a><a href="privacy.html">隱私權政策</a><a href="#top">回到頁首</a></div></footer>
+</body>
+</html>
