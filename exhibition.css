@@ -1,4 +1,4 @@
-:root{color-scheme:dark;--ink:#211b24;--paper:#f6ebed;--rose:#e3c4ca;--muted:#ccbdc9;--rule:#695963;--serif:"Songti TC","Noto Serif TC","Times New Roman",serif;--edge:clamp(22px,6.8vw,128px);--ease:440ms ease}
+:root{color-scheme:dark;--ink:#211b24;--paper:#f6ebed;--rose:#e3c4ca;--muted:#ccbdc9;--rule:#695963;--serif:"Songti TC","Noto Serif TC","Times New Roman",serif;--section-h2:clamp(2rem,3.4vw,2.85rem);--edge:clamp(22px,6.8vw,128px);--ease:440ms ease}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--ink);color:var(--paper);font:1rem/1.6 -apple-system,BlinkMacSystemFont,"PingFang TC",sans-serif}
@@ -67,7 +67,7 @@ nav a:hover,.colophon a:hover{text-decoration:underline;text-underline-offset:.4
 .app-title-row { display: flex; align-items: center; gap: 18px; margin-bottom: 18px; }
 .app-icon { width: 64px; height: 64px; border-radius: 15px; box-shadow: 0 10px 28px #0d091299; border: 1px solid #f6ebed26; flex-shrink: 0; }
 .app-kicker { font: .76rem/1.4 Georgia, serif; letter-spacing: .22em; color: var(--rose); text-transform: uppercase; margin: 0 0 6px; }
-.app-section h2 { font: 400 clamp(2rem, 3.8vw, 3.2rem)/1.22 var(--serif); letter-spacing: .04em; margin: 0; }
+.app-section h2 { font: 400 var(--section-h2)/1.25 var(--serif); letter-spacing: .04em; margin: 0; }
 .app-lede { color: #d8ccd4; line-height: 1.85; margin: 0; max-width: 54ch; }
 .app-visuals { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .app-visuals figure { margin: 0; background: #251e2a; border: 1px solid #f6ebed1f; border-radius: 10px; overflow: hidden; }
@@ -79,13 +79,13 @@ nav a:hover,.colophon a:hover{text-decoration:underline;text-underline-offset:.4
 .pillar-card:nth-child(1), .pillar-card:nth-child(2) { grid-column: span 3; }
 .pillar-meta { display: flex; align-items: center; gap: 10px; color: var(--rose); font: .78rem/1.4 Georgia, serif; letter-spacing: .18em; text-transform: uppercase; }
 .pillar-rune { font-size: 1.25rem; line-height: 1; }
-.pillar-card h3 { font: 400 1.45rem/1.3 var(--serif); margin: 0; color: var(--paper); letter-spacing: .04em; }
+.pillar-card h3 { font: 400 1.38rem/1.3 var(--serif); margin: 0; color: var(--paper); letter-spacing: .04em; }
 .pillar-tags { margin: 0; font-size: .86rem; color: var(--rose); letter-spacing: .03em; }
 .pillar-card p:last-child { margin: 0; color: #d4c6cf; font-size: .95rem; line-height: 1.75; }
 
 .unlock-block { border-top: 1px solid #f6ebed22; padding-top: clamp(3rem, 5vw, 4.5rem); }
 .unlock-head { display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(1.75rem, 4vw, 3.5rem); align-items: center; margin-bottom: 32px; }
-.unlock-head h3 { font: 400 clamp(1.65rem, 3vw, 2.4rem)/1.28 var(--serif); margin: 6px 0 12px; letter-spacing: .04em; }
+.unlock-head h3 { font: 400 clamp(1.5rem, 2.4vw, 2.05rem)/1.3 var(--serif); margin: 6px 0 12px; letter-spacing: .04em; }
 .unlock-head p { margin: 0; color: #d4c6cf; line-height: 1.8; max-width: 54ch; }
 .unlock-art { margin: 0; border-radius: 10px; overflow: hidden; border: 1px solid #e3c4ca45; background: #251e2a; }
 .unlock-art img { display: block; width: 100%; max-height: 230px; object-fit: cover; }
@@ -94,7 +94,7 @@ nav a:hover,.colophon a:hover{text-decoration:underline;text-underline-offset:.4
 .tier-card { background: #231c28; border: 1px solid #f6ebed24; border-radius: 12px; padding: 28px 26px; display: flex; flex-direction: column; }
 .tier-card.tier-pro { background: linear-gradient(165deg, #2b2133 0%, #221a27 100%); border-color: #e3c4ca88; box-shadow: 0 16px 42px #0d091266; }
 .tier-badge { align-self: flex-start; font: .74rem/1.4 Georgia, serif; letter-spacing: .16em; text-transform: uppercase; color: var(--rose); border: 1px solid #e3c4ca55; padding: 4px 10px; border-radius: 999px; margin-bottom: 12px; }
-.tier-card h4 { font: 400 1.5rem/1.3 var(--serif); margin: 0 0 6px; }
+.tier-card h4 { font: 400 1.4rem/1.3 var(--serif); margin: 0 0 6px; }
 .tier-sub { margin: 0 0 20px; color: var(--muted); font-size: .9rem; }
 .tier-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 14px; }
 .tier-list li { position: relative; padding-left: 24px; line-height: 1.65; color: #dfd3db; font-size: .95rem; }
@@ -112,6 +112,53 @@ nav a:hover,.colophon a:hover{text-decoration:underline;text-underline-offset:.4
   .pillar-card, .pillar-card:nth-child(1), .pillar-card:nth-child(2) { grid-column: span 1; }
 }
 .colophon-links { display: flex; gap: 20px; align-items: center; }
+
+.birth-section { background: #1d1722; border-top: 1px solid var(--rule); padding: clamp(4.5rem, 8vw, 7.5rem) var(--edge); }
+.birth-inner { max-width: 1240px; margin: 0 auto; }
+.birth-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px 40px; margin-bottom: clamp(2.2rem, 4vw, 3.2rem); }
+.birth-section h2 { font: 400 var(--section-h2)/1.25 var(--serif); letter-spacing: .04em; margin: 0 0 12px; }
+.birth-lede { margin: 0; color: #d8ccd4; line-height: 1.85; max-width: 56ch; }
+.birth-controls { display: flex; gap: 14px; flex-wrap: wrap; }
+.birth-field { display: flex; flex-direction: column; gap: 6px; font-size: .8rem; color: var(--muted); letter-spacing: .05em; }
+.birth-field select { font: inherit; font-size: 1rem; color: var(--paper); background: #28202f; border: 1px solid #e3c4ca4d; border-radius: 10px; padding: 10px 16px; min-width: 128px; cursor: pointer; }
+
+.birth-card { display: grid; grid-template-columns: minmax(180px, 240px) minmax(0, 1fr); gap: clamp(1.75rem, 4vw, 3.25rem); align-items: center; background: #251e2c; border: 1px solid #f6ebed26; border-radius: 16px; padding: clamp(1.5rem, 3.2vw, 2.5rem); box-shadow: 0 18px 46px #0c081166; }
+.birth-card-art { display: flex; justify-content: center; }
+.birth-card-preview { background: none; border: 0; padding: 0; display: flex; flex-direction: column; align-items: center; gap: 10px; color: var(--rose); font-size: .82rem; letter-spacing: .06em; }
+.birth-card-preview img { display: block; width: 100%; max-width: 215px; height: auto; border-radius: 12px; border: 1px solid #e3c4ca55; box-shadow: 0 12px 28px #0a070f99; transition: transform .3s ease; }
+.birth-card-preview:hover img { transform: translateY(-4px); }
+.birth-view-hint { border-bottom: 1px solid #e3c4ca66; padding-bottom: 2px; }
+
+.birth-identity { display: flex; align-items: center; gap: 16px; margin-bottom: 18px; }
+.birth-emblem { width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; font-size: 1.85rem; color: var(--rose); background: #e3c4ca1a; border: 1px solid #e3c4ca59; flex-shrink: 0; }
+.birth-title-line { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.birth-identity h3 { font: 400 1.5rem/1.3 var(--serif); margin: 0; color: var(--paper); letter-spacing: .04em; }
+.birth-range { margin: 4px 0 0; font-size: .88rem; color: var(--rose); letter-spacing: .05em; }
+
+.birth-tabs { display: inline-flex; flex-wrap: wrap; gap: 6px; background: #1b1520; padding: 5px; border-radius: 11px; border: 1px solid #f6ebed1a; margin-bottom: 16px; }
+.birth-tabs button { border: 0; background: transparent; color: var(--muted); padding: 7px 15px; border-radius: 8px; font-size: .9rem; transition: background .2s ease, color .2s ease; }
+.birth-tabs button[aria-selected="true"] { background: #372b40; color: var(--paper); box-shadow: 0 2px 8px #00000040; }
+
+.birth-excerpt-box { background: #1e1824; border: 1px solid #f6ebed18; border-radius: 12px; padding: 18px 20px; margin-bottom: 20px; }
+.birth-excerpt { margin: 0; line-height: 1.85; color: #e5dae1; font-size: .97rem; }
+.birth-excerpt.is-locked { color: var(--rose); font-size: .93rem; }
+
+.app-teaser-cta { display: flex; align-items: center; gap: 16px; background: linear-gradient(145deg, #2d2236 0%, #221a28 100%); border: 1px solid #e3c4ca55; border-radius: 14px; padding: 16px 20px; }
+.app-teaser-cta img { border-radius: 11px; border: 1px solid #f6ebed26; flex-shrink: 0; }
+.app-teaser-text { flex: 1 1 auto; min-width: 0; }
+.app-teaser-text strong { display: block; font-size: .96rem; color: var(--paper); margin-bottom: 3px; }
+.app-teaser-text p { margin: 0; font-size: .86rem; line-height: 1.6; color: #d3c4ce; }
+.app-teaser-btn { flex-shrink: 0; background: var(--rose); color: #261a25; padding: 9px 16px; border-radius: 999px; font-size: .86rem; font-weight: 600; letter-spacing: .04em; white-space: nowrap; }
+.app-teaser-btn:hover { background: #f5dfe4; text-decoration: none; }
+.app-teaser-cta.is-compact { flex-wrap: wrap; padding: 14px 16px; margin-top: 14px; }
+.app-teaser-cta.is-compact .app-teaser-btn { width: 100%; text-align: center; margin-top: 4px; }
+
+@media(max-width: 760px) {
+  .birth-card { grid-template-columns: 1fr; }
+  .birth-card-preview img { max-width: 175px; }
+  .app-teaser-cta { flex-direction: column; align-items: flex-start; }
+  .app-teaser-btn { width: 100%; text-align: center; }
+}
 .actions { flex-wrap: wrap; gap: .65rem 1.5rem; }
 html:lang(ja) { --serif: "Hiragino Mincho ProN", "Yu Mincho", serif; --museum-serif: var(--serif); }
 html:lang(ko) { --serif: "AppleMyungjo", "Noto Serif KR", "Batang", serif; --museum-serif: var(--serif); }

@@ -7,8 +7,9 @@ const galleryContent = {
     "skip": "Skip to the card gallery",
     "deckType": "Rune oracle cards",
     "collection": "Card gallery",
+    "birthRuneNav": "Birth Rune",
     "appFeatures": "App features",
-    "poetry": "Poetry in Stone",
+    "loreNav": "From runes to oracle",
     "reflection": "Draw a card",
     "privacy": "Privacy Policy",
     "intro": "Let the glass-flower cat guide you through today’s rune. Explore the symbols and illustrations, or draw a card and see what it holds.",
@@ -29,14 +30,22 @@ const galleryContent = {
     "reading": "Card reading",
     "before": "Hold something in mind and turn over the card when you are ready.",
     "upright": "Upright guidance",
-    "meaning": "In-depth meaning",
+    "meaning": "In-depth meaning (Excerpt)",
     "reversed": "Reversed guidance",
-    "attributes": "Symbols and correspondences",
+    "divinationSection": "Card meanings",
+    "attributes": "Rune attributes",
+    "talismanSection": "Talisman and widget",
+    "talismanLocked": "Full talisman situations and iPhone Home Screen widget are available in the App",
+    "loreSection": "Myth and rune poems",
+    "loreLocked": "Full Norse myth story, ancient rune poems, and scholarship are available in the App",
+    "modalCtaTitle": "Read the full compendium in the App",
+    "modalCtaBody": "Get the Rune Whispers iOS App for complete card meanings, talisman situations, Norse mythology, and iPhone widgets.",
+    "modalCtaAction": "Explore the iOS App →",
     "element": "Element",
     "color": "Color",
     "number": "Number",
-    "astrology": "Astrological correspondence",
-    "tarot": "Tarot",
+    "astrology": "Astrology",
+    "tarot": "Tarot correspondence",
     "show": "Reveal this card",
     "hide": "Show the card back",
     "back": "Card back",
@@ -44,6 +53,24 @@ const galleryContent = {
     "previous": "Previous card",
     "next": "Next card",
     "count": "Card {id} of {total}",
+    "birthKicker": "24 Natal Rune Periods",
+    "birthTitle": "Discover Your Birth Rune",
+    "birthIntro": "The 24 Elder Futhark runes map across 24 half-month solar periods of the year. Pick your birth month and day (calculated locally in your browser) to find your natal rune—and pair it with Miya’s readings in the App.",
+    "birthMonthLabel": "Birth month",
+    "birthDayLabel": "Birth day",
+    "birthMonthFormat": "Month {m}",
+    "birthDayFormat": "Day {d}",
+    "birthPrefix": "Birth Rune",
+    "birthPreviewTag": "Preview Excerpt",
+    "traitPersonality": "Personality",
+    "traitWork": "Work",
+    "traitLove": "Love",
+    "traitSocial": "Relationships",
+    "birthLockedNotice": "Full “{trait}” insights and complete natal rune profiles are exclusive to the Rune Whispers iOS App.",
+    "birthCtaTitle": "Want the full Personality, Work, Love & Relationships breakdown?",
+    "birthCtaBody": "Save your birthday in the Rune Whispers App to read all four full trait analyses and receive birth-rune-attuned spread readings.",
+    "birthCtaAction": "See App features →",
+    "birthViewCard": "Preview card details",
     "brand": "Rune Whispers"
   },
   "cards": [
@@ -61,15 +88,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "Take stock of your money, time, and skills. Put them where they can keep creating value.",
-        "reversed": "Fear of scarcity can lead to hoarding or spending for comfort. Check what you have and what you can afford.",
-        "meaning": "Fehu represents resources such as livestock, crops, money, and modern assets. It can also suggest the satisfaction that comes from earning a living. In a reading, it points to favorable finances and calls for restraint in spending."
+        "meaning": "Fehu represents resources such as livestock, crops, money, and modern assets. It can also suggest the satisfaction that comes from earning a living…",
+        "reversed": "Fear of scarcity can lead to hoarding or spending for comfort. Check what you have and what you can afford."
       },
       "attributes": {
         "element": "Fire, Earth",
         "color": "Red",
-        "number": "1",
         "astrology": "Aries",
         "tarot": "The Empress"
+      },
+      "talisman": {
+        "power": "Wealth represents the primitive, unrestrained flames of energy originating from the universe…"
+      },
+      "lore": {
+        "storyTitle": "Origin of the Wealth Rune",
+        "teaser": "In the minds of the Nordic people, there were three major deities. Among them, the most beloved was Freyr, the handsome god who ruled over love and sexuality…"
       }
     },
     {
@@ -86,15 +119,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "You have the strength to move things forward. Work steadily on what matters most, at a pace your body can sustain.",
-        "reversed": "Overexertion and hesitation can both drain you. Adjust the load to something you can sustain.",
-        "meaning": "Uruz points to the strength and courage to push through obstacles. Steady effort can move things forward, while overexertion can drain you. Use judgment and moderation to sustain your resolve."
+        "meaning": "Uruz points to the strength and courage to push through obstacles. Steady effort can move things forward, while overexertion can drain you…",
+        "reversed": "Overexertion and hesitation can both drain you. Adjust the load to something you can sustain."
       },
       "attributes": {
         "element": "Earth",
         "color": "Deep green",
-        "number": "2",
         "astrology": "Taurus",
         "tarot": "The Chariot"
+      },
+      "talisman": {
+        "power": "The Rune of Power brings with it an energy of “change and transformation”…"
+      },
+      "lore": {
+        "storyTitle": "Origin of the Strength Rune",
+        "teaser": "The “Strength” rune (Uruz) in the traditions of Old Norse and Old English originally referred to a large European wild ox (Aurochs), which…"
       }
     },
     {
@@ -111,15 +150,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "Pause before agreeing or striking back. Identify the threat, then decide what boundary you need.",
-        "reversed": "When your guard is high, a warning can sound like an attack. Revisit the facts before responding.",
-        "meaning": "Thurisaz calls for alertness and firm boundaries. Thorns protect what grows behind them. If you encounter friction or a sudden challenge, pause to understand it before deciding how to respond."
+        "meaning": "Thurisaz calls for alertness and firm boundaries. Thorns protect what grows behind them…",
+        "reversed": "When your guard is high, a warning can sound like an attack. Revisit the facts before responding."
       },
       "attributes": {
         "element": "Fire",
         "color": "Red",
-        "number": "3",
         "astrology": "Mars",
         "tarot": "The Emperor, The Devil"
+      },
+      "talisman": {
+        "power": "The Thorn-shaped structures of rune resemble sharp spines that protrude from branches…"
+      },
+      "lore": {
+        "storyTitle": "Origin of the Thorn Rune",
+        "teaser": "In terms of appearance, the symbol `ᚦ` resembles a sharp thorn protruding from a vertical stem…"
       }
     },
     {
@@ -136,15 +181,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "Listen for what is useful in a conversation, letter, or piece of advice. Speak clearly and leave room for clarification.",
-        "reversed": "A message may have changed in the telling. Check its original words and source before judging.",
-        "meaning": "Ansuz brings together knowledge, wisdom, and communication. The card's interpretation connects Loki's persuasive speech with the approachable side of Odin."
+        "meaning": "Ansuz brings together knowledge, wisdom, and communication. The card's interpretation connects Loki's persuasive speech with the approachable…",
+        "reversed": "A message may have changed in the telling. Check its original words and source before judging."
       },
       "attributes": {
         "element": "Air",
         "color": "Blue",
-        "number": "4",
         "astrology": "Venus",
         "tarot": "The Hierophant"
+      },
+      "talisman": {
+        "power": "The messenger is a symbol of the transmission of beliefs, representing the communication between people…"
+      },
+      "lore": {
+        "storyTitle": "Origin of the Messenger Rune",
+        "teaser": "This rune can represent the thoughts of Odin or the evil god Loki. In Norse mythology, Loki is not only Odin’s brother-in-law but also his messenger…"
       }
     },
     {
@@ -161,15 +212,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "A journey, partnership, or transition needs direction and a sustainable pace. Steady the next stretch first.",
-        "reversed": "If plans stall, check the route and timing. Reordering your steps can help more than rushing.",
-        "meaning": "Raidho can mean travel, a move, or meeting friends. It also speaks to pursuing a goal, personal development, and spiritual insight. The card's lore connects it with calling on the dead."
+        "meaning": "Raidho can mean travel, a move, or meeting friends. It also speaks to pursuing a goal, personal development, and spiritual insight…",
+        "reversed": "If plans stall, check the route and timing. Reordering your steps can help more than rushing."
       },
       "attributes": {
         "element": "Air",
         "color": "Bright red",
-        "number": "5",
         "astrology": "Sagittarius",
         "tarot": "Wheel of Fortune"
+      },
+      "talisman": {
+        "power": "The rune of the traveler, as the name suggests, is a magical energy that represents \"progress\" and \"nomadism\"…"
+      },
+      "lore": {
+        "storyTitle": "Origin of the Journey Rune",
+        "teaser": "The original meaning of the rune “旅人” is “traveler”. It was also the name of a transportation tool used by the Nordic people…"
       }
     },
     {
@@ -186,15 +243,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "Bring a vague idea into the light. A small trial can show which details need adjusting.",
-        "reversed": "When inspiration stalls, narrow the goal or change your method. Light one small area to find your next step.",
-        "meaning": "Kauno evokes fire, a torch, and light. It stands for warmth and insight, as well as hope and the action that turns plans into reality. Use the light while respecting its heat."
+        "meaning": "Kauno evokes fire, a torch, and light. It stands for warmth and insight, as well as hope and the action that turns plans into reality…",
+        "reversed": "When inspiration stalls, narrow the goal or change your method. Light one small area to find your next step."
       },
       "attributes": {
         "element": "Fire",
         "color": "Red",
-        "number": "6",
         "astrology": "Moon",
         "tarot": "The High Priestess"
+      },
+      "talisman": {
+        "power": "In addition to Wealth rune, Torch rune is another embodiment of the “fire” symbol…"
+      },
+      "lore": {
+        "storyTitle": "Origin of the Torch Rune",
+        "teaser": "For the Northern Europeans, who have lived in cold and icy conditions for centuries, light and warmth emanating from torches are a source of comfort…"
       }
     },
     {
@@ -211,15 +274,20 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "When giving or accepting kindness, consider what both people want. Clear commitments help an exchange grow into lasting trust.",
-        "reversed": null,
-        "meaning": "Gebo suggests a favorable change, such as new progress in a relationship or a better opportunity at work. It invites you to balance giving with receiving."
+        "meaning": "Gebo suggests a favorable change, such as new progress in a relationship or a better opportunity at work…"
       },
       "attributes": {
         "element": "Air",
         "color": "Dark blue",
-        "number": "7",
         "astrology": "Pisces",
         "tarot": "The Lovers"
+      },
+      "talisman": {
+        "power": "The gift of rune symbolizes “companionship” – a kind of tacit understanding between friends, a kind of non-verbal harmony…"
+      },
+      "lore": {
+        "storyTitle": "Origin of the Gift Rune",
+        "teaser": "In the official records of the Nordic peoples, the rune \"Gift\" is guarded by Odin and the goddess Freyr…"
       }
     },
     {
@@ -236,15 +304,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "There is progress worth celebrating. Acknowledge it and share it with those who helped.",
-        "reversed": "If the joy you expected hasn’t arrived, take a rest. Is the disappointment rooted in tiredness, loneliness, or unmet expectations?",
-        "meaning": "Wunjo speaks to joy, satisfaction, and the rewards of pursuing an ambition. An open mind helps you find a way through difficulties. Lasting joy grows from honesty and sincere effort."
+        "meaning": "Wunjo speaks to joy, satisfaction, and the rewards of pursuing an ambition. An open mind helps you find a way through difficulties…",
+        "reversed": "If the joy you expected hasn’t arrived, take a rest. Is the disappointment rooted in tiredness, loneliness, or unmet expectations?"
       },
       "attributes": {
         "element": "Fire",
         "color": "Yellow",
-        "number": "8",
         "astrology": "Leo",
         "tarot": "The World"
+      },
+      "talisman": {
+        "power": "As the name suggests, the Rune of Joy is a symbol filled with warmth and laughter. It also represents \"happiness and joy\"…"
+      },
+      "lore": {
+        "storyTitle": "Origin of the Joy Rune",
+        "teaser": "The rune of Joy is guarded jointly by Odin, the god of all gods, and his wife Frigg…"
       }
     },
     {
@@ -261,15 +335,20 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "When change comes suddenly, protect what matters first. Rework your plans once things settle.",
-        "reversed": null,
-        "meaning": "Hagalaz signals a sudden obstacle or test. Trying to grasp a storm can be futile. See the disruption as one part of the journey and look for a way through once it passes."
+        "meaning": "Hagalaz signals a sudden obstacle or test. Trying to grasp a storm can be futile. See the disruption as one part of the journey and look for a…"
       },
       "attributes": {
         "element": "Water",
         "color": "Light blue",
-        "number": "9",
         "astrology": "Aquarius",
         "tarot": "The Tower"
+      },
+      "talisman": {
+        "power": "Hurricanes carry a sense of “progress” and “rebirth”. In divination, if this rune is obtained, its meaning tends to be negative, representing “unwanted delays”…"
+      },
+      "lore": {
+        "storyTitle": "Origin of the Storm Rune",
+        "teaser": "Storms are a common meteorological phenomenon in the cold regions of Northern Europe…"
       }
     },
     {
@@ -286,15 +365,20 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "Distinguish real needs from passing anxiety. Use what is available to address the most urgent gap.",
-        "reversed": null,
-        "meaning": "Nauthiz points to a force outside your control that brings an issue into view. When circumstances change, face the facts and pay attention to what you need now."
+        "meaning": "Nauthiz points to a force outside your control that brings an issue into view. When circumstances change, face the facts and pay attention to…"
       },
       "attributes": {
         "element": "Fire",
         "color": "Black",
-        "number": "10",
         "astrology": "Capricorn",
         "tarot": "Justice"
+      },
+      "talisman": {
+        "power": "The Survival rune brings about a new beginning. In divination, the Survival rune carries connotations of need and sorrow…"
+      },
+      "lore": {
+        "storyTitle": "Origin of the Survival Rune",
+        "teaser": "Birth, aging, illness, death, suffering. This is what the Norse people consider to be Survival, a symbol of the facts that exist in front of us…"
       }
     },
     {
@@ -311,15 +395,20 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "Pause actions that would increase risk. Use the quiet to organize information and resources.",
-        "reversed": null,
-        "meaning": "Isa is the image of a frozen river. Use this pause to organize what you know, review the details, and postpone choices that would increase risk. The path can reopen when conditions change."
+        "meaning": "Isa is the image of a frozen river. Use this pause to organize what you know, review the details, and postpone choices that would increase risk…"
       },
       "attributes": {
         "element": "Water",
         "color": "Black",
-        "number": "11",
         "astrology": "Mercury",
         "tarot": "The Star"
+      },
+      "talisman": {
+        "power": "“Stillness rune” originates from the power of ice’s crystallization, embodying a state of emphasis on specificity, stability, and balance…"
+      },
+      "lore": {
+        "storyTitle": "Origin of the Stillness Rune",
+        "teaser": "Isa, in ancient languages, meant “Ice”. It symbolizes a state of Stillness, as if time has been frozen…"
       }
     },
     {
@@ -336,15 +425,20 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "See results in the context of the whole cycle. Tend what you have sown and harvest what is ripe.",
-        "reversed": null,
-        "meaning": "Jera represents harvest and the yearly cycle. Results reflect past effort, and a turn of the season can bring better fortunes. The rune also carries associations with fertility."
+        "meaning": "Jera represents harvest and the yearly cycle. Results reflect past effort, and a turn of the season can bring better fortunes…"
       },
       "attributes": {
         "element": "Earth",
         "color": "Light blue",
-        "number": "12",
         "astrology": "Pluto",
         "tarot": "Judgement"
+      },
+      "talisman": {
+        "power": "Just as the Chinese word for “丰年” implies, the Rune of Harvest brings a sense of achievement and abundance…"
+      },
+      "lore": {
+        "storyTitle": "Origin of the Harvest Rune",
+        "teaser": "The hard work of one year finally paid off. The \"bountiful year\" rune symbolizes \"returning a good harvest\"…"
       }
     },
     {
@@ -361,15 +455,20 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "Old arrangements are loosening while the new ones are still taking shape. Let a steady habit support you through the transition.",
-        "reversed": null,
-        "meaning": "Eihwaz links yew trees, burial grounds, and the wood used for longbows. The card associates these images with death and the otherworld. If you read it as a warning, use the time it gives you to prepare."
+        "meaning": "Eihwaz links yew trees, burial grounds, and the wood used for longbows. The card associates these images with death and the otherworld…"
       },
       "attributes": {
         "element": "Earth, Air, Fire, Water",
         "color": "Magenta",
-        "number": "13",
         "astrology": "Scorpio",
         "tarot": "Death"
+      },
+      "talisman": {
+        "power": "The original meaning of the rune “紫杉” is a type of tree that grows near cemeteries. It is used in magic as a symbol of elimination, testing, and trials…"
+      },
+      "lore": {
+        "storyTitle": "Origin of the Otherworld Rune",
+        "teaser": "The term “異世界原始” refers to cypress wood. Since cypress wood is a relatively hard and durable material, it was often used as weapons among the Nordic peoples…"
       }
     },
     {
@@ -386,15 +485,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "Some parts of the situation are still hidden. Prepare what you can and leave room for unexpected opportunities.",
-        "reversed": "With little information, guesses can feel like omens. Delay irreversible decisions until the conditions are clearer.",
-        "meaning": "Perthro suggests that a situation can be headed in a good direction even while much is hidden. It touches on secrecy, foresight, and revelations, and on the satisfaction of uncovering the truth."
+        "meaning": "Perthro suggests that a situation can be headed in a good direction even while much is hidden…",
+        "reversed": "With little information, guesses can feel like omens. Delay irreversible decisions until the conditions are clearer."
       },
       "attributes": {
         "element": "Water",
         "color": "Black",
-        "number": "14",
         "astrology": "Saturn",
         "tarot": "The Hanged Man"
+      },
+      "talisman": {
+        "power": "Magic rune is a type of energy that embodies youthful vitality. It belongs to a non-specific magical force…"
+      },
+      "lore": {
+        "storyTitle": "Origin of the Magic Rune",
+        "teaser": "The Magic rune symbolizes a mysterious power. For the Nordic people, it was something unpredictable, like gambling or chance…"
       }
     },
     {
@@ -411,15 +516,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "Notice the people and systems that support you. Ask for help early and leave yourself room to say no.",
-        "reversed": "If you have overlooked discomfort, now is a good time to reset boundaries and care for what needs protection.",
-        "meaning": "Algiz suggests that your effort still matters. Patience and careful observation can reveal an opening even in a difficult position. Stay attentive when the situation starts to improve."
+        "meaning": "Algiz suggests that your effort still matters. Patience and careful observation can reveal an opening even in a difficult position…",
+        "reversed": "If you have overlooked discomfort, now is a good time to reset boundaries and care for what needs protection."
       },
       "attributes": {
         "element": "Air",
         "color": "Gold",
-        "number": "15",
         "astrology": "Cancer",
         "tarot": "The Hermit"
+      },
+      "talisman": {
+        "power": "There are quite a number of runes in the rune that possess \"protection power\". However, the energy and methods of protection vary from rune to rune…"
+      },
+      "lore": {
+        "storyTitle": "Origin of the Protection Rune",
+        "teaser": "“Protection” is the literal meaning of this rune. In fact, from another perspective, this rune implies waiting for the right moment…"
       }
     },
     {
@@ -436,15 +547,20 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "As things become clearer, follow the direction you can see most clearly. Make use of this energy and confidence.",
-        "reversed": null,
-        "meaning": "Sowilo represents sunlight, hope, and energy. It points to a favorable moment to advance a goal. Turning the rune upside down leaves its shape unchanged, so this deck reads it the same way in either orientation."
+        "meaning": "Sowilo represents sunlight, hope, and energy. It points to a favorable moment to advance a goal…"
       },
       "attributes": {
         "element": "Air",
         "color": "White",
-        "number": "16",
         "astrology": "Sun",
         "tarot": "Strength"
+      },
+      "talisman": {
+        "power": "The Sun rune is an energy symbol representing integrity, courage, and love. Among all runes, the Sun rune has the most versatile uses…"
+      },
+      "lore": {
+        "storyTitle": "Origin of the Sun Rune",
+        "teaser": "The Sun rune is a very important rune. It represents everything related to the Sun, including sunlight, light, and energy…"
       }
     },
     {
@@ -461,15 +577,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "Choose a position worth standing for. Courage includes accepting the cost and taking responsibility for your choice.",
-        "reversed": "Check whether you are persisting just to win. If your actions have drifted from your principles, redirect your effort.",
-        "meaning": "Tiwaz, shaped like an arrow and associated with Tyr, combines courage with justice and balance. Move toward a goal you can stand behind and take responsibility for the way you reach it."
+        "meaning": "Tiwaz, shaped like an arrow and associated with Tyr, combines courage with justice and balance…",
+        "reversed": "Check whether you are persisting just to win. If your actions have drifted from your principles, redirect your effort."
       },
       "attributes": {
         "element": "Air",
         "color": "Red",
-        "number": "17",
         "astrology": "Libra",
         "tarot": "Justice"
+      },
+      "talisman": {
+        "power": "This rune primarily represents one of the Norse gods, Týr. It is a rune with immense power, associated with victory and positive energy…"
+      },
+      "lore": {
+        "storyTitle": "Origin of the War God Rune",
+        "teaser": "“War God” is one of the few runes in Norse mythology that are still commonly used today…"
       }
     },
     {
@@ -486,15 +608,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "A new project or relationship needs regular care. Give it enough time, space, and support.",
-        "reversed": "When growth is slow, look for what is missing. Overprotection and premature pressure can both crowd out growth.",
-        "meaning": "Berkana evokes birth, new beginnings, and the passing of knowledge between generations. An old difficulty may be giving way to a new challenge, relationship, or chance to learn."
+        "meaning": "Berkana evokes birth, new beginnings, and the passing of knowledge between generations…",
+        "reversed": "When growth is slow, look for what is missing. Overprotection and premature pressure can both crowd out growth."
       },
       "attributes": {
         "element": "Air",
         "color": "Dark blue",
-        "number": "7",
         "astrology": "Pisces",
         "tarot": "The Lovers"
+      },
+      "talisman": {
+        "power": "Birth, as the Chinese character suggests, is a blessing of new life, a completely new beginning…"
+      },
+      "lore": {
+        "storyTitle": "Origin of the Birth Rune",
+        "teaser": "The rune “Birth” described in the poems of the Nordic peoples refers to birch trees, emphasizing their continuous growth and strong vitality…"
       }
     },
     {
@@ -511,15 +639,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "Progress depends on cooperation. Agree on pace, roles, and destination. Each promise kept builds trust.",
-        "reversed": "If your paces differ, talk about how to work together. Pushing ahead may only widen the distance.",
-        "meaning": "Ehwaz symbolizes loyalty and perseverance. Look for practical support from those traveling with you. The rune poem also suggests wealth through exchange, where good judgment and resources can create opportunity."
+        "meaning": "Ehwaz symbolizes loyalty and perseverance. Look for practical support from those traveling with you…",
+        "reversed": "If your paces differ, talk about how to work together. Pushing ahead may only widen the distance."
       },
       "attributes": {
         "element": "Earth",
         "color": "White",
-        "number": "19",
         "astrology": "Gemini",
         "tarot": "The Lovers, The Magician"
+      },
+      "talisman": {
+        "power": "A magnificent horse also symbolizes a horse with incredible agility and drive…"
+      },
+      "lore": {
+        "storyTitle": "Origin of the Steed Rune",
+        "teaser": "This rune originally commemorated Freyr’s most beloved pure white horse. It is also used to describe a person’s loyalty and perseverance…"
       }
     },
     {
@@ -536,15 +670,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "Understand your place in the group. Separate what you can do alone from what calls for help.",
-        "reversed": "Notice whether comparison or isolation is clouding your judgment. Check your understanding with someone you trust.",
-        "meaning": "Mannaz asks you to observe human nature, especially in close relationships. Other opinions can offer perspective, and your own feelings deserve attention when you decide how to respond."
+        "meaning": "Mannaz asks you to observe human nature, especially in close relationships…",
+        "reversed": "Notice whether comparison or isolation is clouding your judgment. Check your understanding with someone you trust."
       },
       "attributes": {
         "element": "Air",
         "color": "Crimson",
-        "number": "20",
         "astrology": "Jupiter",
         "tarot": "The Magician"
+      },
+      "talisman": {
+        "power": "The Humanity rune, as its name suggests, represents a normal human ability to think and judge…"
+      },
+      "lore": {
+        "storyTitle": "Origin of the Humanity Rune",
+        "teaser": "The rune of Humanity symbolizes all the emotions associated with Humanity, including family bonds, friendships, love, and so on…"
       }
     },
     {
@@ -561,15 +701,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "Notice where emotion and intuition draw your attention. Then check your direction against the facts.",
-        "reversed": "When feelings overflow, return to what you can verify. The next step is easier to see once the current slows.",
-        "meaning": "Laguz draws on water as a source of abundance, activity, and vitality. It also represents thought and creativity. If you have an idea, this can be a good time to put it into practice."
+        "meaning": "Laguz draws on water as a source of abundance, activity, and vitality. It also represents thought and creativity…",
+        "reversed": "When feelings overflow, return to what you can verify. The next step is easier to see once the current slows."
       },
       "attributes": {
         "element": "Water",
         "color": "Forest green",
-        "number": "22",
         "astrology": "Moon",
         "tarot": "Moon"
+      },
+      "talisman": {
+        "power": "Just like the “Birth” rune, water also belongs to a more negative, maternal type of magic…"
+      },
+      "lore": {
+        "storyTitle": "Origin of the Flowing Water Rune",
+        "teaser": "The \"water\" represented by this rune represents a range with strong延展性. It can be used to describe everything related to water, such as seas, rain, frost, snow, etc…"
       }
     },
     {
@@ -586,15 +732,20 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "Give what is taking shape time to develop. Gather the scattered pieces and bring it out when conditions are right.",
-        "reversed": null,
-        "meaning": "Ingwaz is about preparation and bringing scattered pieces together. Give a developing idea, relationship, or plan enough time and care to take shape before putting it into the world."
+        "meaning": "Ingwaz is about preparation and bringing scattered pieces together…"
       },
       "attributes": {
         "element": "Earth, Water",
         "color": "Yellow",
-        "number": "22",
         "astrology": "Uranus",
         "tarot": "Moderation"
+      },
+      "talisman": {
+        "power": "The Growth rune (`ᛜ`) possesses a closed and complete diamond-shaped structure, resembling a seed deeply buried in the soil, or a cocoon quietly enclosing new life…"
+      },
+      "lore": {
+        "storyTitle": "Origin of the Growth Rune",
+        "teaser": "The rune “Ingwaz” originates from the ancient Germanic and Nordic myths, representing the god of abundance – **Ing / Yngvi**…"
       }
     },
     {
@@ -611,15 +762,20 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "A turning point has revealed possibilities you hadn’t noticed. Try one small, concrete action to explore the new situation.",
-        "reversed": null,
-        "meaning": "Dagaz evokes first light after a long night. A turn for the better can follow a period of patience and sustained effort. Let the light show you what is newly possible."
+        "meaning": "Dagaz evokes first light after a long night. A turn for the better can follow a period of patience and sustained effort…"
       },
       "attributes": {
         "element": "Air, Fire",
         "color": "Royal blue",
-        "number": "24",
         "astrology": "Neptune",
         "tarot": "The Fool"
+      },
+      "talisman": {
+        "power": "Compared to its literal meaning, Dawn rune actually has a much lower connection to magic…"
+      },
+      "lore": {
+        "storyTitle": "Origin of the Dawn Rune",
+        "teaser": "In ancient times, people regarded the first light in the night as a sign of the arrival of a new day…"
       }
     },
     {
@@ -636,15 +792,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "Identify the traditions and resources you want to carry forward. Care for what you’ve inherited, then decide how to pass it on.",
-        "reversed": "If family expectations or group rules feel stifling, redraw the lines of responsibility and keep what is worth carrying on.",
-        "meaning": "Othala points to the support of home, elders, and familiar communities. Recognize the traditions, resources, and memories worth caring for, and consider how to pass them on responsibly."
+        "meaning": "Othala points to the support of home, elders, and familiar communities…",
+        "reversed": "If family expectations or group rules feel stifling, redraw the lines of responsibility and keep what is worth carrying on."
       },
       "attributes": {
         "element": "Earth",
         "color": "Pale yellow",
-        "number": "24",
         "astrology": "Moon",
         "tarot": "Sun"
+      },
+      "talisman": {
+        "power": "The Heritage rune possesses a gentle yet profound energy of protection and continuation…"
+      },
+      "lore": {
+        "storyTitle": "Origin of the Heritage Rune",
+        "teaser": "The rune “Heritage” represents the concept of “heritage, land, and property passed down from generation to generation…"
       }
     },
     {
@@ -661,10 +823,376 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "Things have yet to take shape. Leave some choices open and decide when new information arrives.",
-        "reversed": null,
-        "meaning": "The blank rune represents beginnings, endings, and possibilities still taking shape. Some factors remain unknown. Leave choices open and make room for new information before seeking a firm answer."
+        "meaning": "The blank rune represents beginnings, endings, and possibilities still taking shape. Some factors remain unknown…"
       },
-      "attributes": {}
+      "attributes": {},
+      "talisman": null,
+      "lore": {
+        "storyTitle": "Origin of the The Unknown Rune",
+        "teaser": "In the Poetic Edda and Hávamál, there is a ancient legend recounted: Odin, the god of all gods, was willing to pay the heaviest price in order…"
+      }
+    }
+  ],
+  "birthRunes": [
+    {
+      "id": "01",
+      "rune": "ᚠ",
+      "runeName": "Fehu",
+      "name": "Wealth",
+      "artwork": "cards/en/01.webp",
+      "dateRangeText": "Jun 29 – Jul 13",
+      "dateRange": {
+        "startMonth": 6,
+        "startDay": 29,
+        "endMonth": 7,
+        "endDay": 13
+      },
+      "personalityTeaser": "Red is the color of the Wealth rune, and its life number is 1…"
+    },
+    {
+      "id": "02",
+      "rune": "ᚢ",
+      "runeName": "Uruz",
+      "name": "Strength",
+      "artwork": "cards/en/02.webp",
+      "dateRangeText": "Jul 14 – Jul 28",
+      "dateRange": {
+        "startMonth": 7,
+        "startDay": 14,
+        "endMonth": 7,
+        "endDay": 28
+      },
+      "personalityTeaser": "Those who were born during this period, with their birth rune being Strength, represent a kind of fearless primitive vitality and resilience…"
+    },
+    {
+      "id": "03",
+      "rune": "ᚦ",
+      "runeName": "Thurisaz",
+      "name": "Thorn",
+      "artwork": "cards/en/03.webp",
+      "dateRangeText": "Jul 29 – Aug 12",
+      "dateRange": {
+        "startMonth": 7,
+        "startDay": 29,
+        "endMonth": 8,
+        "endDay": 12
+      },
+      "personalityTeaser": "This is a rune with a clear boundary, characterized by extreme vigilance and a strong sense of aggression…"
+    },
+    {
+      "id": "04",
+      "rune": "ᚨ",
+      "runeName": "Ansuz",
+      "name": "Messenger",
+      "artwork": "cards/en/04.webp",
+      "dateRangeText": "Aug 13 – Aug 28",
+      "dateRange": {
+        "startMonth": 8,
+        "startDay": 13,
+        "endMonth": 8,
+        "endDay": 28
+      },
+      "personalityTeaser": "Since the corresponding planet is Venus, those with the birth rune of \"Messenger\" are naturally endowed with rich emotions…"
+    },
+    {
+      "id": "05",
+      "rune": "ᚱ",
+      "runeName": "Raidho",
+      "name": "Journey",
+      "artwork": "cards/en/05.webp",
+      "dateRangeText": "Aug 29 – Sep 12",
+      "dateRange": {
+        "startMonth": 8,
+        "startDay": 29,
+        "endMonth": 9,
+        "endDay": 12
+      },
+      "personalityTeaser": "Those who were born during this time were considered by the ancient Norse people to be \"travelers…"
+    },
+    {
+      "id": "06",
+      "rune": "ᚲ",
+      "runeName": "Kauno",
+      "name": "Torch",
+      "artwork": "cards/en/06.webp",
+      "dateRangeText": "Sep 13 – Sep 27",
+      "dateRange": {
+        "startMonth": 9,
+        "startDay": 13,
+        "endMonth": 9,
+        "endDay": 27
+      },
+      "personalityTeaser": "Those who belong to the birth rune \"Torch\" typically have introverted and self-reflective personalities…"
+    },
+    {
+      "id": "07",
+      "rune": "ᚷ",
+      "runeName": "Gebo",
+      "name": "Gift",
+      "artwork": "cards/en/07.webp",
+      "dateRangeText": "Sep 28 – Oct 12",
+      "dateRange": {
+        "startMonth": 9,
+        "startDay": 28,
+        "endMonth": 10,
+        "endDay": 12
+      },
+      "personalityTeaser": "Those who possess the birth rune of \"Gift\" are, literally, people who bring good luck and positive influences to others…"
+    },
+    {
+      "id": "08",
+      "rune": "ᚹ",
+      "runeName": "Wunjo",
+      "name": "Joy",
+      "artwork": "cards/en/08.webp",
+      "dateRangeText": "Oct 13 – Oct 27",
+      "dateRange": {
+        "startMonth": 10,
+        "startDay": 13,
+        "endMonth": 10,
+        "endDay": 27
+      },
+      "personalityTeaser": "The person whose birth rune is the \"Joy\" rune was born in autumn, a season that transitions from heat to coolness…"
+    },
+    {
+      "id": "09",
+      "rune": "ᚺ",
+      "runeName": "Hagalaz",
+      "name": "Storm",
+      "artwork": "cards/en/09.webp",
+      "dateRangeText": "Oct 28 – Nov 12",
+      "dateRange": {
+        "startMonth": 10,
+        "startDay": 28,
+        "endMonth": 11,
+        "endDay": 12
+      },
+      "personalityTeaser": "Those who belong to the ranks of Hurricane Luhan are born with the spirit of a revolutionary…"
+    },
+    {
+      "id": "10",
+      "rune": "ᚾ",
+      "runeName": "Nauthiz",
+      "name": "Survival",
+      "artwork": "cards/en/10.webp",
+      "dateRangeText": "Nov 13 – Nov 27",
+      "dateRange": {
+        "startMonth": 11,
+        "startDay": 13,
+        "endMonth": 11,
+        "endDay": 27
+      },
+      "personalityTeaser": "The birth rune belonging to those with the Survival trait naturally possesses a stubborn and strong personality…"
+    },
+    {
+      "id": "11",
+      "rune": "ᛁ",
+      "runeName": "Isa",
+      "name": "Stillness",
+      "artwork": "cards/en/11.webp",
+      "dateRangeText": "Nov 28 – Dec 12",
+      "dateRange": {
+        "startMonth": 11,
+        "startDay": 28,
+        "endMonth": 12,
+        "endDay": 12
+      },
+      "personalityTeaser": "Those who possess the rune of Stillness are not actually as cold and indifferent as the word \"Ice\" suggests…"
+    },
+    {
+      "id": "12",
+      "rune": "ᛃ",
+      "runeName": "Jera",
+      "name": "Harvest",
+      "artwork": "cards/en/12.webp",
+      "dateRangeText": "Dec 13 – Dec 27",
+      "dateRange": {
+        "startMonth": 12,
+        "startDay": 13,
+        "endMonth": 12,
+        "endDay": 27
+      },
+      "personalityTeaser": "The birth rune of the person with this rune belongs to the \"Abundant Year.\" Such people are usually optimistic and full of optimism and the spirit of Ah Q…"
+    },
+    {
+      "id": "13",
+      "rune": "ᛇ",
+      "runeName": "Eihwaz",
+      "name": "Otherworld",
+      "artwork": "cards/en/13.webp",
+      "dateRangeText": "Dec 28 – Jan 12",
+      "dateRange": {
+        "startMonth": 12,
+        "startDay": 28,
+        "endMonth": 1,
+        "endDay": 12
+      },
+      "personalityTeaser": "The birth rune belongs to those who come from \"other worlds\". The most appropriate description of their personality is \"orderly and systematic\"…"
+    },
+    {
+      "id": "14",
+      "rune": "ᛈ",
+      "runeName": "Perthro",
+      "name": "Magic",
+      "artwork": "cards/en/14.webp",
+      "dateRangeText": "Jan 13 – Jan 27",
+      "dateRange": {
+        "startMonth": 1,
+        "startDay": 13,
+        "endMonth": 1,
+        "endDay": 27
+      },
+      "personalityTeaser": "The birth runes belonging to those who are part of the \"Magic\" category, strive throughout their lives for a true self…"
+    },
+    {
+      "id": "15",
+      "rune": "ᛉ",
+      "runeName": "Algiz",
+      "name": "Protection",
+      "artwork": "cards/en/15.webp",
+      "dateRangeText": "Jan 28 – Feb 12",
+      "dateRange": {
+        "startMonth": 1,
+        "startDay": 28,
+        "endMonth": 2,
+        "endDay": 12
+      },
+      "personalityTeaser": "Those who possess the birth rune of “Protection” are like guardian angels descended from heaven…"
+    },
+    {
+      "id": "16",
+      "rune": "ᛊ",
+      "runeName": "Sowilo",
+      "name": "Sun",
+      "artwork": "cards/en/16.webp",
+      "dateRangeText": "Feb 13 – Feb 26",
+      "dateRange": {
+        "startMonth": 2,
+        "startDay": 13,
+        "endMonth": 2,
+        "endDay": 26
+      },
+      "personalityTeaser": "Just as the name suggests, people born under the Sun sign are naturally optimistic and cheerful…"
+    },
+    {
+      "id": "17",
+      "rune": "ᛏ",
+      "runeName": "Tiwaz",
+      "name": "War God",
+      "artwork": "cards/en/17.webp",
+      "dateRangeText": "Feb 27 – Mar 13",
+      "dateRange": {
+        "startMonth": 2,
+        "startDay": 27,
+        "endMonth": 3,
+        "endDay": 13
+      },
+      "personalityTeaser": "This is a truly explosive and magical type of rune. Generally speaking, their individual differences from other Luanes aren’t very significant…"
+    },
+    {
+      "id": "18",
+      "rune": "ᛒ",
+      "runeName": "Berkano",
+      "name": "Birth",
+      "artwork": "cards/en/18.webp",
+      "dateRangeText": "Mar 14 – Mar 30",
+      "dateRange": {
+        "startMonth": 3,
+        "startDay": 14,
+        "endMonth": 3,
+        "endDay": 30
+      },
+      "personalityTeaser": "Those who possess the birth rune as their birth rune often appear energetic and vibrant…"
+    },
+    {
+      "id": "19",
+      "rune": "ᛖ",
+      "runeName": "Ehwaz",
+      "name": "Steed",
+      "artwork": "cards/en/19.webp",
+      "dateRangeText": "Mar 31 – Apr 13",
+      "dateRange": {
+        "startMonth": 3,
+        "startDay": 31,
+        "endMonth": 4,
+        "endDay": 13
+      },
+      "personalityTeaser": "The Norse people considered \"horses\" to be animals worthy of respect. Therefore, they were often associated with many blessings and prayers…"
+    },
+    {
+      "id": "20",
+      "rune": "ᛗ",
+      "runeName": "Mannaz",
+      "name": "Humanity",
+      "artwork": "cards/en/20.webp",
+      "dateRangeText": "Apr 14 – Apr 28",
+      "dateRange": {
+        "startMonth": 4,
+        "startDay": 14,
+        "endMonth": 4,
+        "endDay": 28
+      },
+      "personalityTeaser": "The birth rune of Humanity, those with this rune are naturally endowed with extremely sensitive and delicate nerves…"
+    },
+    {
+      "id": "21",
+      "rune": "ᛚ",
+      "runeName": "Laguz",
+      "name": "Flowing Water",
+      "artwork": "cards/en/21.webp",
+      "dateRangeText": "Apr 29 – May 13",
+      "dateRange": {
+        "startMonth": 4,
+        "startDay": 29,
+        "endMonth": 5,
+        "endDay": 13
+      },
+      "personalityTeaser": "Those who have the birth rune of \"Water\" possess qualities similar to those described in the Zigong astrology as \"Taiyin Dushuo\"…"
+    },
+    {
+      "id": "22",
+      "rune": "ᛜ",
+      "runeName": "Ingwaz",
+      "name": "Growth",
+      "artwork": "cards/en/22.webp",
+      "dateRangeText": "May 14 – May 28",
+      "dateRange": {
+        "startMonth": 5,
+        "startDay": 14,
+        "endMonth": 5,
+        "endDay": 28
+      },
+      "personalityTeaser": "Those who belong to the \"Growth\" category of birth runes possess deep and tranquil creativity and a spirit of innovation…"
+    },
+    {
+      "id": "23",
+      "rune": "ᛞ",
+      "runeName": "Dagaz",
+      "name": "Dawn",
+      "artwork": "cards/en/23.webp",
+      "dateRangeText": "Jun 14 – Jun 28",
+      "dateRange": {
+        "startMonth": 6,
+        "startDay": 14,
+        "endMonth": 6,
+        "endDay": 28
+      },
+      "personalityTeaser": "Those who belong to the “Dawn” era have one common characteristic: they possess an innocent and pure personality…"
+    },
+    {
+      "id": "24",
+      "rune": "ᛟ",
+      "runeName": "Othala",
+      "name": "Heritage",
+      "artwork": "cards/en/24.webp",
+      "dateRangeText": "May 29 – Jun 13",
+      "dateRange": {
+        "startMonth": 5,
+        "startDay": 29,
+        "endMonth": 6,
+        "endDay": 13
+      },
+      "personalityTeaser": "Those who belong to the “Heritage” of Loun are born with Odin’s favor. They are children filled with happiness and a sense of belonging…"
     }
   ],
   "assets": "../"

@@ -17,16 +17,16 @@
   <link rel="alternate" hreflang="x-default" href="../">
   <link rel="icon" href="../artwork/miya-icon-a2-32.png" type="image/png">
   <link rel="apple-touch-icon" href="../artwork/miya-icon-a2.png">
-  <link rel="stylesheet" href="../exhibition.css?v=3">
-  <link rel="stylesheet" href="../gallery.css?v=7">
+  <link rel="stylesheet" href="../exhibition.css?v=5">
+  <link rel="stylesheet" href="../gallery.css?v=10">
   <script defer src="deck.js"></script>
-  <script defer src="../gallery.js?v=4"></script>
+  <script defer src="../gallery.js?v=7"></script>
 </head>
 <body id="top">
 <a href="#collection" class="skip">カード図鑑へ移動</a>
 <header class="mast">
   <a class="brand" href="#top"><span class="sigil" aria-hidden="true">ᛟ</span>ルーンのささやき</a>
-  <nav aria-label="サイト内メニュー"><a href="#collection">カード図鑑</a><a href="#app-experience">アプリの特徴</a><a href="#stone-poetry">石に刻まれた詩</a><a href="#reflection">カードを引く</a></nav>
+  <nav aria-label="サイト内メニュー"><a href="#rune-lore">ルーンからオラクルへ</a><a href="#collection">カード図鑑</a><a href="#birth-rune">誕生ルーン</a><a href="#app-experience">アプリの特徴</a></nav>
   <nav class="languages" aria-label="表示言語"><a href="../" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../en/" lang="en" hreflang="en">English</a><a href="./" lang="ja" hreflang="ja" aria-current="page">日本語</a><a href="../ko/" lang="ko" hreflang="ko">한국어</a></nav>
 </header>
 <main>
@@ -47,6 +47,24 @@
       </div>
       <figcaption><i></i><span>注目のカード</span> XIV &nbsp; / &nbsp; PERTHRO <i></i></figcaption>
     </figure>
+  </div>
+</section>
+<section id="rune-lore" class="rune-lore lore-intro" aria-labelledby="rune-lore-title">
+  <h2 id="rune-lore-title">ルーン文字からオラクルカードへ</h2>
+  <div class="lore-body">
+    <p>古フサルクには24の文字があります。初期のルーンは物に刻まれ、人名や短い文を記すのに使われました。『詩のエッダ』の「高き者の言葉」には、オーディンが九夜にわたって木に吊るされ、ルーンを得たと語られています。</p>
+    <p>タキトゥスの『ゲルマニア』には印をつけた木片でくじを引く話がありますが、その印がルーンであるとは書かれていません。このデッキは古フサルクをもとに、後世のルーン詩のイメージと現代の占いを組み合わせました。25枚目のWodenは、ラルフ・ブラムの『The Book of Runes』に登場する空白のルーンを参考にしています。</p>
+    <p>気になっていることにカードの意味を重ねてみましょう。引いたカードは正位置で表示されます。逆位置の意味があるカードには、その助言も添えています。</p>
+    <details>
+      <summary>参考資料</summary>
+      <ul>
+        <li><a href="https://historiska.se/en/explore-history/history-hub/the-first-runes/">スウェーデン歴史博物館「最初のルーン」</a></li>
+        <li><a href="https://en.wikisource.org/wiki/Rune_poems">古英語・ノルウェー・アイスランドのルーン詩</a></li>
+        <li><a href="https://original.sacred-texts.com/neu/poe/poe04.htm">「高き者の言葉」ヘンリー・アダムズ・ベローズ英訳</a></li>
+        <li><a href="https://www.openscriptorium.com/read/tacitus/002-germania">タキトゥス『ゲルマニア』第10節</a></li>
+        <li><a href="https://museumofwitchcraftandmagic.co.uk/library/4341-the-book-of-runes/">ラルフ・ブラム『The Book of Runes』</a></li>
+      </ul>
+    </details>
   </div>
 </section>
 <section id="collection" aria-labelledby="collection-title">
@@ -211,6 +229,58 @@
     </a></li>
   </ul>
 </section>
+<section id="birth-rune" class="birth-section" aria-labelledby="birth-rune-title">
+  <div class="birth-inner">
+    <div class="birth-header">
+      <div>
+        <p class="app-kicker">24の誕生ルーン期間</p>
+        <h2 id="birth-rune-title">あなたの誕生ルーンを知る</h2>
+        <p class="birth-lede">古フサルクの24文字は、一年の24の期間に対応しています。誕生月日を選ぶと（ブラウザ内でのみ計算されます）、あなたを見守る誕生ルーンがわかります。アプリに登録すると、璃花猫が誕生ルーンの気配も踏まえてスプレッドを読み解きます。</p>
+      </div>
+      <div class="birth-controls">
+        <label class="birth-field"><span>誕生月</span><select id="birth-month"></select></label>
+        <label class="birth-field"><span>誕生日</span><select id="birth-day"></select></label>
+      </div>
+    </div>
+    <div class="birth-card" aria-live="polite">
+      <div class="birth-card-art">
+        <button type="button" class="birth-card-preview" id="birth-open-card" aria-label="このカードの図鑑を見る">
+          <img id="birth-face" src="../cards/14.webp" width="580" height="967" loading="lazy" alt="">
+          <span class="birth-view-hint">このカードの図鑑を見る</span>
+        </button>
+      </div>
+      <div class="birth-card-body">
+        <div class="birth-identity">
+          <span class="birth-emblem" id="birth-symbol" aria-hidden="true">ᛈ</span>
+          <div>
+            <div class="birth-title-line">
+              <h3 id="birth-name"></h3>
+              <span class="badge-soon">抜粋プレビュー</span>
+            </div>
+            <p class="birth-range" id="birth-range"></p>
+          </div>
+        </div>
+        <div class="birth-tabs" role="tablist" aria-label="誕生ルーン">
+          <button type="button" role="tab" data-trait="0" aria-selected="true">性格</button>
+          <button type="button" role="tab" data-trait="1" aria-selected="false"><span aria-hidden="true">🔒</span> 仕事</button>
+          <button type="button" role="tab" data-trait="2" aria-selected="false"><span aria-hidden="true">🔒</span> 恋愛</button>
+          <button type="button" role="tab" data-trait="3" aria-selected="false"><span aria-hidden="true">🔒</span> 人間関係</button>
+        </div>
+        <div class="birth-excerpt-box">
+          <p class="birth-excerpt" id="birth-excerpt"></p>
+        </div>
+        <div class="app-teaser-cta">
+          <img src="../artwork/miya-icon-a2.png" width="44" height="44" loading="lazy" alt="">
+          <div class="app-teaser-text">
+            <strong>性格・仕事・恋愛・人間関係の全文を読みたい方へ</strong>
+            <p>アプリ『ルーンのささやき』で誕生日を設定すると、4つの側面の完全な解説と、誕生ルーンを織り交ぜたリーディングを体験できます。</p>
+          </div>
+          <a class="app-teaser-btn" href="#app-experience">アプリの特徴を見る →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 <section id="app-experience" class="app-section" aria-labelledby="app-title">
   <div class="app-inner">
     <div class="app-intro">
@@ -297,91 +367,6 @@
         </div>
       </div>
     </div>
-  </div>
-</section>
-<section class="rune-lore lore-intro" aria-labelledby="rune-lore-title">
-  <h2 id="rune-lore-title">ルーン文字からオラクルカードへ</h2>
-  <p><a href="#stone-poetry">石に刻まれた詩</a></p>
-  <p>古フサルクには24の文字があります。初期のルーンは物に刻まれ、人名や短い文を記すのに使われました。『詩のエッダ』の「高き者の言葉」には、オーディンが九夜にわたって木に吊るされ、ルーンを得たと語られています。</p>
-  <p>タキトゥスの『ゲルマニア』には印をつけた木片でくじを引く話がありますが、その印がルーンであるとは書かれていません。このデッキは古フサルクをもとに、後世のルーン詩のイメージと現代の占いを組み合わせました。25枚目のWodenは、ラルフ・ブラムの『The Book of Runes』に登場する空白のルーンを参考にしています。</p>
-  <p>気になっていることにカードの意味を重ねてみましょう。引いたカードは正位置で表示されます。逆位置の意味があるカードには、その助言も添えています。</p>
-  <details>
-    <summary>参考資料</summary>
-    <ul>
-      <li><a href="https://historiska.se/en/explore-history/history-hub/the-first-runes/">スウェーデン歴史博物館「最初のルーン」</a></li>
-      <li><a href="https://en.wikisource.org/wiki/Rune_poems">古英語・ノルウェー・アイスランドのルーン詩</a></li>
-      <li><a href="https://original.sacred-texts.com/neu/poe/poe04.htm">「高き者の言葉」ヘンリー・アダムズ・ベローズ英訳</a></li>
-      <li><a href="https://www.openscriptorium.com/read/tacitus/002-germania">タキトゥス『ゲルマニア』第10節</a></li>
-      <li><a href="https://museumofwitchcraftandmagic.co.uk/library/4341-the-book-of-runes/">ラルフ・ブラム『The Book of Runes』</a></li>
-    </ul>
-  </details>
-</section>
-<section id="stone-poetry" class="rune-lore stone-poetry" aria-labelledby="stone-poetry-title">
-  <header class="stone-cover">
-    <div>
-      <h2 id="stone-poetry-title">石に刻まれた詩</h2>
-      <p>石には文字の列も、帰らぬ旅人を悼む詩も刻まれます。古フサルクの字母からヴァイキング時代へとたどり、追悼や賛歌、なぞかけが刻まれた石を読んでみましょう。</p>
-    </div>
-    <figure><img src="../dawn.webp" width="900" height="1350" loading="lazy" alt=""><figcaption>カードの原画より · Dagaz「夜明け」</figcaption></figure>
-  </header>
-  <div class="stone-spread">
-    <nav class="stone-index" aria-label="碑文一覧"><h3>碑文一覧</h3>
-      <a href="#kylver"><span>G 88</span>石棺に刻まれた文字</a>
-      <a href="#gripsholm"><span>Sö 179</span>黄金を求めて旅立った人々</a>
-      <a href="#karlevi"><span>Öl 1</span>海を駆けた戦士への挽歌</a>
-      <a href="#skarpaaker"><span>Sö 154</span>大地が裂ける</a>
-      <a href="#rok"><span>Ög 136</span>レークのルーン石碑を聴く</a>
-    </nav>
-    <div class="stone-text">
-      <article id="kylver">
-        <h3>石棺に刻まれた文字</h3>
-        <p class="stone-meta">G 88 · シルヴェルの石 · 紀元375〜470年頃</p>
-        <p>ゴットランド島の石棺の側板だったこの石灰岩には、古フサルクの全文字が並んでいます。フサルクの名は最初の六文字 f u þ a r k に由来します。þ は英語の thin の語頭に似た音です。ヴァイキング時代にスカンディナヴィアで広まった新フサルクは16文字で、一つの文字が複数の音を表すこともありました。</p>
-        <p class="stone-credit"><a href="https://www.nordiska.uu.se/forskn/samnord.htm">Scandinavian Runic-text Database</a> · <a href="https://runor.raa.se/inscription?id=53ac3471-3e35-458f-bf39-ca2935481d61">Runor G 88</a></p>
-      </article>
-      <article id="gripsholm">
-        <h3>黄金を求めて旅立った人々</h3>
-        <p class="stone-meta">Sö 179 · グリプスホルムのルーン石碑 · 1010〜1050年頃</p>
-        <p>トーラが息子ハラルドのために立てた石碑です。碑を立てた由来に続いて詩が刻まれています。鷲に餌を与えるという表現は、戦場で命を落とした者をほのめかします。遠征の終着地には古い地名セルクランドが記されています。</p>
-        <blockquote>彼らは勇敢に遠くへ、黄金を求めて旅立った。<br>東の地で、鷲に餌を与えた。<br>南のセルクランドで命を落とした。</blockquote>
-        <p lang="non">Þeir fóru drengila fjarri at gulli ok austarla erni gáfu, dóu sunnarla á Serklandi.</p>
-        <p class="stone-credit"><a href="https://www.nordiska.uu.se/forskn/samnord.htm">Scandinavian Runic-text Database</a> · <a href="https://runor.raa.se/inscription?id=29fe618f-a799-4e4f-82d7-94a607e51a4e">Runor Sö 179</a></p>
-      </article>
-      <article id="karlevi">
-        <h3>海を駆けた戦士への挽歌</h3>
-        <p class="stone-meta">Öl 1 · カルレヴィのルーン石碑 · 10世紀末頃</p>
-        <p>スウェーデンのエーランド島にあるこの石碑は、首領シッビを悼むものです。宮廷詩の韻律ドロットクヴェットによる八行の詩が残ります。「海の車」は船を、オーディンの別名ヴィズルを含む語句は船を率いた戦士を指します。</p>
-        <blockquote>誰もが知るように、数々の功績が彼に付き従った。<br>今、その首領はこの塚に眠る。<br>これほど優れた海の戦士がデンマークで<br>彼のように一国を治めることは、もうあるまい。</blockquote>
-        <p class="stone-credit"><a href="https://www.nordiska.uu.se/forskn/samnord.htm">Scandinavian Runic-text Database</a> · <a href="https://runor.raa.se/inscription?id=28485f9b-7b54-48d5-b065-f6611fd3268d">Runor Öl 1</a> · <a href="https://nottingham-repository.worktribe.com/OutputFile/1201877#page=7">Janet Jesch</a></p>
-      </article>
-      <article id="skarpaaker">
-        <h3>大地が裂ける</h3>
-        <p class="stone-meta">Sö 154 · スカルポーケルのルーン石碑 · ヴァイキング時代</p>
-        <p>グンナルが息子のために立てた石碑です。末尾の短い一節には二通りの区切り方と解釈があり、どちらにも大地と空が現れます。もう一つの読み方では「天の地上の広間と、その上の天」となります。</p>
-        <blockquote>大地が裂ける、その上の空とともに。</blockquote>
-        <p class="stone-credit"><a href="https://www.nordiska.uu.se/forskn/samnord.htm">Scandinavian Runic-text Database</a> · <a href="https://runor.raa.se/inscription?id=491248a1-2d25-49cb-8e17-28044c9dee23">Runor Sö 154</a></p>
-      </article>
-      <article id="rok">
-        <h3>レークのルーン石碑を聴く</h3>
-        <p class="stone-meta">Ög 136 · レークのルーン石碑 · 9世紀</p>
-        <p>長い碑文は、父が息子を悼む言葉で始まります。ホルムベリらは、続く文章の一部を日光、寒さ、死についてのなぞかけと読み解きました。その解釈に沿って、ヘンリク・ウィリアムズが朗読しています。</p>
-        <p><a href="https://commons.wikimedia.org/wiki/File:R%C3%B6k_runestone_interpretation_2020.opus">ヘンリク・ウィリアムズの朗読を聴く</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
-        <p class="stone-credit"><a href="https://www.nordiska.uu.se/forskn/samnord.htm">Scandinavian Runic-text Database</a> · <a href="https://runor.raa.se/inscription?id=62c17486-13c6-4722-9699-e1d0e2eb7fad">Runor Ög 136</a> · <a href="https://doi.org/10.33063/diva-401040">Holmberg et al.</a></p>
-      </article>
-      <details id="rune-credits">
-        <summary>碑文の出典とライセンス</summary>
-        <p>碑文の項目と翻字は、Runorで閲覧できるウプサラ大学のスカンディナヴィア・ルーン碑文データベース（Samnordisk runtextdatabas）に基づきます。詩の抜粋は当サイトの繁体字中国語訳をもとに訳しました。</p>
-        <p><a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License 1.0</a> · <a href="https://opendatacommons.org/licenses/dbcl/1-0/">Database Contents License 1.0</a></p>
-      </details>
-    </div>
-  </div>
-</section>
-<section id="reflection" aria-labelledby="reflection-title">
-  <div class="museum-closing">
-    <span class="museum-sigil" aria-hidden="true">ᛈ</span>
-    <h2 id="reflection-title">ルーンオラクルカードを一枚引く</h2>
-    <p>気になっていることを一つ心に浮かべ、カードをめくってルーンとその意味を読みましょう。</p>
-    <button class="museum-draw" data-draw>今の自分に一枚引く</button>
   </div>
 </section>
 </main>

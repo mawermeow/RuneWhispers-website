@@ -17,16 +17,16 @@
   <link rel="alternate" hreflang="x-default" href="../">
   <link rel="icon" href="../artwork/miya-icon-a2-32.png" type="image/png">
   <link rel="apple-touch-icon" href="../artwork/miya-icon-a2.png">
-  <link rel="stylesheet" href="../exhibition.css?v=3">
-  <link rel="stylesheet" href="../gallery.css?v=7">
+  <link rel="stylesheet" href="../exhibition.css?v=5">
+  <link rel="stylesheet" href="../gallery.css?v=10">
   <script defer src="deck.js"></script>
-  <script defer src="../gallery.js?v=4"></script>
+  <script defer src="../gallery.js?v=7"></script>
 </head>
 <body id="top">
 <a href="#collection" class="skip">Skip to the card gallery</a>
 <header class="mast">
   <a class="brand" href="#top"><span class="sigil" aria-hidden="true">ᛟ</span>Rune Whispers</a>
-  <nav aria-label="Site navigation"><a href="#collection">Card gallery</a><a href="#app-experience">App features</a><a href="#stone-poetry">Poetry in Stone</a><a href="#reflection">Draw a card</a></nav>
+  <nav aria-label="Site navigation"><a href="#rune-lore">From runes to oracle</a><a href="#collection">Card gallery</a><a href="#birth-rune">Birth Rune</a><a href="#app-experience">App features</a></nav>
   <nav class="languages" aria-label="Site language"><a href="../" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="./" lang="en" hreflang="en" aria-current="page">English</a><a href="../ja/" lang="ja" hreflang="ja">日本語</a><a href="../ko/" lang="ko" hreflang="ko">한국어</a></nav>
 </header>
 <main>
@@ -47,6 +47,24 @@
       </div>
       <figcaption><i></i><span>Featured card</span> XIV &nbsp; / &nbsp; PERTHRO <i></i></figcaption>
     </figure>
+  </div>
+</section>
+<section id="rune-lore" class="rune-lore lore-intro" aria-labelledby="rune-lore-title">
+  <h2 id="rune-lore-title">From runes to oracle cards</h2>
+  <div class="lore-body">
+    <p>The Elder Futhark has 24 characters. Early runes were carved into objects to record names or short phrases. In Hávamál, a poem in the Poetic Edda, Odin hangs from a tree for nine nights before obtaining the runes.</p>
+    <p>Tacitus’s Germania describes drawing lots from marked pieces of wood without identifying the marks as runes. This deck combines the Elder Futhark with imagery from later rune poems and modern divination. Woden, the 25th card, draws on the blank rune in Ralph Blum’s The Book of Runes.</p>
+    <p>Explore the card’s meaning in light of what is on your mind. Drawn cards are shown upright. Reversed guidance appears alongside the upright reading where applicable.</p>
+    <details>
+      <summary>Sources</summary>
+      <ul>
+        <li><a href="https://historiska.se/en/explore-history/history-hub/the-first-runes/">Swedish History Museum · The First Runes</a></li>
+        <li><a href="https://en.wikisource.org/wiki/Rune_poems">Old English, Norwegian and Icelandic rune poems</a></li>
+        <li><a href="https://original.sacred-texts.com/neu/poe/poe04.htm">Hávamál · translated by Henry Adams Bellows</a></li>
+        <li><a href="https://www.openscriptorium.com/read/tacitus/002-germania">Tacitus, Germania, chapter 10</a></li>
+        <li><a href="https://museumofwitchcraftandmagic.co.uk/library/4341-the-book-of-runes/">Ralph Blum, The Book of Runes</a></li>
+      </ul>
+    </details>
   </div>
 </section>
 <section id="collection" aria-labelledby="collection-title">
@@ -211,6 +229,58 @@
     </a></li>
   </ul>
 </section>
+<section id="birth-rune" class="birth-section" aria-labelledby="birth-rune-title">
+  <div class="birth-inner">
+    <div class="birth-header">
+      <div>
+        <p class="app-kicker">24 Natal Rune Periods</p>
+        <h2 id="birth-rune-title">Discover Your Birth Rune</h2>
+        <p class="birth-lede">The 24 Elder Futhark runes map across 24 half-month solar periods of the year. Pick your birth month and day (calculated locally in your browser) to find your natal rune—and pair it with Miya’s readings in the App.</p>
+      </div>
+      <div class="birth-controls">
+        <label class="birth-field"><span>Birth month</span><select id="birth-month"></select></label>
+        <label class="birth-field"><span>Birth day</span><select id="birth-day"></select></label>
+      </div>
+    </div>
+    <div class="birth-card" aria-live="polite">
+      <div class="birth-card-art">
+        <button type="button" class="birth-card-preview" id="birth-open-card" aria-label="Preview card details">
+          <img id="birth-face" src="../cards/14.webp" width="580" height="967" loading="lazy" alt="">
+          <span class="birth-view-hint">Preview card details</span>
+        </button>
+      </div>
+      <div class="birth-card-body">
+        <div class="birth-identity">
+          <span class="birth-emblem" id="birth-symbol" aria-hidden="true">ᛈ</span>
+          <div>
+            <div class="birth-title-line">
+              <h3 id="birth-name"></h3>
+              <span class="badge-soon">Preview Excerpt</span>
+            </div>
+            <p class="birth-range" id="birth-range"></p>
+          </div>
+        </div>
+        <div class="birth-tabs" role="tablist" aria-label="Birth Rune">
+          <button type="button" role="tab" data-trait="0" aria-selected="true">Personality</button>
+          <button type="button" role="tab" data-trait="1" aria-selected="false"><span aria-hidden="true">🔒</span> Work</button>
+          <button type="button" role="tab" data-trait="2" aria-selected="false"><span aria-hidden="true">🔒</span> Love</button>
+          <button type="button" role="tab" data-trait="3" aria-selected="false"><span aria-hidden="true">🔒</span> Relationships</button>
+        </div>
+        <div class="birth-excerpt-box">
+          <p class="birth-excerpt" id="birth-excerpt"></p>
+        </div>
+        <div class="app-teaser-cta">
+          <img src="../artwork/miya-icon-a2.png" width="44" height="44" loading="lazy" alt="">
+          <div class="app-teaser-text">
+            <strong>Want the full Personality, Work, Love &amp; Relationships breakdown?</strong>
+            <p>Save your birthday in the Rune Whispers App to read all four full trait analyses and receive birth-rune-attuned spread readings.</p>
+          </div>
+          <a class="app-teaser-btn" href="#app-experience">See App features →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 <section id="app-experience" class="app-section" aria-labelledby="app-title">
   <div class="app-inner">
     <div class="app-intro">
@@ -297,91 +367,6 @@
         </div>
       </div>
     </div>
-  </div>
-</section>
-<section class="rune-lore lore-intro" aria-labelledby="rune-lore-title">
-  <h2 id="rune-lore-title">From runes to oracle cards</h2>
-  <p><a href="#stone-poetry">Poetry in Stone</a></p>
-  <p>The Elder Futhark has 24 characters. Early runes were carved into objects to record names or short phrases. In Hávamál, a poem in the Poetic Edda, Odin hangs from a tree for nine nights before obtaining the runes.</p>
-  <p>Tacitus’s Germania describes drawing lots from marked pieces of wood without identifying the marks as runes. This deck combines the Elder Futhark with imagery from later rune poems and modern divination. Woden, the 25th card, draws on the blank rune in Ralph Blum’s The Book of Runes.</p>
-  <p>Explore the card’s meaning in light of what is on your mind. Drawn cards are shown upright. Reversed guidance appears alongside the upright reading where applicable.</p>
-  <details>
-    <summary>Sources</summary>
-    <ul>
-      <li><a href="https://historiska.se/en/explore-history/history-hub/the-first-runes/">Swedish History Museum · The First Runes</a></li>
-      <li><a href="https://en.wikisource.org/wiki/Rune_poems">Old English, Norwegian and Icelandic rune poems</a></li>
-      <li><a href="https://original.sacred-texts.com/neu/poe/poe04.htm">Hávamál · translated by Henry Adams Bellows</a></li>
-      <li><a href="https://www.openscriptorium.com/read/tacitus/002-germania">Tacitus, Germania, chapter 10</a></li>
-      <li><a href="https://museumofwitchcraftandmagic.co.uk/library/4341-the-book-of-runes/">Ralph Blum, The Book of Runes</a></li>
-    </ul>
-  </details>
-</section>
-<section id="stone-poetry" class="rune-lore stone-poetry" aria-labelledby="stone-poetry-title">
-  <header class="stone-cover">
-    <div>
-      <h2 id="stone-poetry-title">Poetry in Stone</h2>
-      <p>A stone can hold a row of letters or a poem mourning those who never came home. Follow the Elder Futhark alphabet into the Viking Age and read how people carved memorials, praise and riddles into stone.</p>
-    </div>
-    <figure><img src="../dawn.webp" width="900" height="1350" loading="lazy" alt=""><figcaption>Deck illustration · Dagaz, Dawn</figcaption></figure>
-  </header>
-  <div class="stone-spread">
-    <nav class="stone-index" aria-label="Inscriptions"><h3>Inscriptions</h3>
-      <a href="#kylver"><span>G 88</span>An alphabet on a coffin</a>
-      <a href="#gripsholm"><span>Sö 179</span>Those who went in search of gold</a>
-      <a href="#karlevi"><span>Öl 1</span>An elegy for a seafaring warrior</a>
-      <a href="#skarpaaker"><span>Sö 154</span>The earth shall split</a>
-      <a href="#rok"><span>Ög 136</span>Listen to the Rök runestone</a>
-    </nav>
-    <div class="stone-text">
-      <article id="kylver">
-        <h3>An alphabet on a coffin</h3>
-        <p class="stone-meta">G 88 · Kylver stone · c. 375–470 CE</p>
-        <p>This limestone slab, once part of a coffin on Gotland, preserves a full row of Elder Futhark runes. Futhark takes its name from the first six letters: f u þ a r k. The þ sounds like the opening of English “thin.” By the Viking Age, the Younger Futhark commonly used in Scandinavia had just 16 signs, and a single sign could stand for several sounds.</p>
-        <p class="stone-credit"><a href="https://www.nordiska.uu.se/forskn/samnord.htm">Scandinavian Runic-text Database</a> · <a href="https://runor.raa.se/inscription?id=53ac3471-3e35-458f-bf39-ca2935481d61">Runor G 88</a></p>
-      </article>
-      <article id="gripsholm">
-        <h3>Those who went in search of gold</h3>
-        <p class="stone-meta">Sö 179 · Gripsholm runestone · c. 1010–1050 CE</p>
-        <p>Tóla raised the stone for her son Haraldr. The inscription begins as a memorial and shifts into verse. Feeding the eagle evokes the battlefield dead. Serkland is the old place-name given for the end of their expedition.</p>
-        <blockquote>Bravely they travelled far in search of gold.<br>In the east they fed the eagle.<br>They died in Serkland in the south.</blockquote>
-        <p lang="non">Þeir fóru drengila fjarri at gulli ok austarla erni gáfu, dóu sunnarla á Serklandi.</p>
-        <p class="stone-credit"><a href="https://www.nordiska.uu.se/forskn/samnord.htm">Scandinavian Runic-text Database</a> · <a href="https://runor.raa.se/inscription?id=29fe618f-a799-4e4f-82d7-94a607e51a4e">Runor Sö 179</a></p>
-      </article>
-      <article id="karlevi">
-        <h3>An elegy for a seafaring warrior</h3>
-        <p class="stone-meta">Öl 1 · Karlevi runestone · late 10th century</p>
-        <p>This stone on the Swedish island of Öland commemorates the chieftain Sibbi. It preserves an eight-line stanza in the dróttkvætt court metre. The poet uses compound metaphors: a sea carriage is a ship, and a phrase invoking Viðurr, a name of Odin, points to its warrior captain.</p>
-        <blockquote>Deeds of renown followed him, as all know.<br>Now the chieftain lies beneath this mound.<br>Never again in Denmark will a seafaring warrior so skilled<br>rule a land as he did.</blockquote>
-        <p class="stone-credit"><a href="https://www.nordiska.uu.se/forskn/samnord.htm">Scandinavian Runic-text Database</a> · <a href="https://runor.raa.se/inscription?id=28485f9b-7b54-48d5-b065-f6611fd3268d">Runor Öl 1</a> · <a href="https://nottingham-repository.worktribe.com/OutputFile/1201877#page=7">Janet Jesch</a></p>
-      </article>
-      <article id="skarpaaker">
-        <h3>The earth shall split</h3>
-        <p class="stone-meta">Sö 154 · Skarpåker runestone · Viking Age</p>
-        <p>Gunnarr raised this stone for his son. Runor records two ways to divide and interpret the closing words. Both evoke earth and sky. The other reading speaks of “the earthly hall of heaven and the heaven above.”</p>
-        <blockquote>The earth shall split, and the sky above it.</blockquote>
-        <p class="stone-credit"><a href="https://www.nordiska.uu.se/forskn/samnord.htm">Scandinavian Runic-text Database</a> · <a href="https://runor.raa.se/inscription?id=491248a1-2d25-49cb-8e17-28044c9dee23">Runor Sö 154</a></p>
-      </article>
-      <article id="rok">
-        <h3>Listen to the Rök runestone</h3>
-        <p class="stone-meta">Ög 136 · Rök runestone · 9th century</p>
-        <p>The long inscription opens with a father commemorating his son. A study by Holmberg and colleagues reads parts of what follows as riddles about sunlight, cold and death. Henrik Williams reads aloud according to that interpretation.</p>
-        <p><a href="https://commons.wikimedia.org/wiki/File:R%C3%B6k_runestone_interpretation_2020.opus">Listen to Henrik Williams’s reading</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
-        <p class="stone-credit"><a href="https://www.nordiska.uu.se/forskn/samnord.htm">Scandinavian Runic-text Database</a> · <a href="https://runor.raa.se/inscription?id=62c17486-13c6-4722-9699-e1d0e2eb7fad">Runor Ög 136</a> · <a href="https://doi.org/10.33063/diva-401040">Holmberg et al.</a></p>
-      </article>
-      <details id="rune-credits">
-        <summary>Inscription sources and licenses</summary>
-        <p>The entries and transliterations come from Uppsala University’s Scandinavian Runic-text Database (Samnordisk runtextdatabas), accessed through Runor. The excerpts are adapted from the site’s Traditional Chinese renderings.</p>
-        <p><a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License 1.0</a> · <a href="https://opendatacommons.org/licenses/dbcl/1-0/">Database Contents License 1.0</a></p>
-      </details>
-    </div>
-  </div>
-</section>
-<section id="reflection" aria-labelledby="reflection-title">
-  <div class="museum-closing">
-    <span class="museum-sigil" aria-hidden="true">ᛈ</span>
-    <h2 id="reflection-title">Draw a rune oracle card</h2>
-    <p>Hold something in mind, then turn over a card to read its rune and meaning.</p>
-    <button class="museum-draw" data-draw>Draw for this moment</button>
   </div>
 </section>
 </main>

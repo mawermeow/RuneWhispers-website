@@ -7,8 +7,9 @@ const galleryContent = {
     "skip": "카드 도감으로 건너뛰기",
     "deckType": "룬 오라클 카드",
     "collection": "카드 도감",
+    "birthRuneNav": "탄생 룬",
     "appFeatures": "앱 특징",
-    "poetry": "돌에 새긴 시",
+    "loreNav": "룬에서 오라클로",
     "reflection": "카드 뽑기",
     "privacy": "개인정보 처리방침",
     "intro": "유리꽃 고양이와 함께 오늘의 룬을 읽어 보세요. 카드의 룬과 그림을 살펴보거나 한 장을 뽑아 그 의미를 읽을 수 있어요.",
@@ -29,14 +30,22 @@ const galleryContent = {
     "reading": "카드 해설",
     "before": "마음에 두고 있는 일을 떠올리고, 준비되면 카드를 뒤집어 보세요.",
     "upright": "정방향 조언",
-    "meaning": "카드의 깊은 의미",
+    "meaning": "카드의 깊은 의미 (발췌)",
     "reversed": "역방향 조언",
-    "attributes": "카드의 상징과 대응 관계",
+    "divinationSection": "카드 의미",
+    "attributes": "룬 속성",
+    "talismanSection": "부적과 위젯",
+    "talismanLocked": "부적의 전체 활용 상황과 iPhone 홈 화면 위젯은 앱에서 제공됩니다",
+    "loreSection": "신화와 룬 시",
+    "loreLocked": "북유럽 신화 이야기 전문, 고대 룬 시가 및 문헌 해설은 앱에서 확인할 수 있습니다",
+    "modalCtaTitle": "앱에서 전체 도감 읽기",
+    "modalCtaBody": "《룬의 속삭임》 iOS 앱에서 카드의 깊은 의미 전문, 부적 활용법, 신화 이야기와 iPhone 위젯을 만나 보세요.",
+    "modalCtaAction": "iOS 앱 살펴보기 →",
     "element": "원소",
-    "color": "색",
+    "color": "색상",
     "number": "숫자",
-    "astrology": "점성술 대응",
-    "tarot": "타로",
+    "astrology": "점성술",
+    "tarot": "대응 타로",
     "show": "카드 공개하기",
     "hide": "카드 뒷면 보기",
     "back": "카드 뒷면",
@@ -44,6 +53,24 @@ const galleryContent = {
     "previous": "이전 카드",
     "next": "다음 카드",
     "count": "총 {total}장 중 {id}번",
+    "birthKicker": "24개의 탄생 룬 구간",
+    "birthTitle": "나의 탄생 룬 알아보기",
+    "birthIntro": "고대 푸타르크 24글자는 일 년의 24개 반달 구간에 대응합니다. 양력 생일 월·일을 선택해(브라우저 내에서만 계산됩니다) 나를 수호하는 탄생 룬을 찾아보세요. 앱에 생일을 저장하면 유리꽃 고양이가 점술 해석에 탄생 룬의 기운을 함께 반영합니다.",
+    "birthMonthLabel": "출생 월",
+    "birthDayLabel": "출생 일",
+    "birthMonthFormat": "{m}월",
+    "birthDayFormat": "{d}일",
+    "birthPrefix": "탄생 룬",
+    "birthPreviewTag": "미리보기 발췌",
+    "traitPersonality": "성격",
+    "traitWork": "일",
+    "traitLove": "사랑",
+    "traitSocial": "인간관계",
+    "birthLockedNotice": "‘{trait}’ 전체 해석과 네 가지 탄생 룬 상세 분석은 《룬의 속삭임》 iOS 앱에서 확인하실 수 있습니다.",
+    "birthCtaTitle": "성격·일·사랑·인간관계 전체 분석이 궁금하신가요?",
+    "birthCtaBody": "《룬의 속삭임》 앱에서 생일을 설정하고 네 가지 상세 분석 전문과 탄생 룬이 반영된 배열 해석을 경험해 보세요.",
+    "birthCtaAction": "앱 특징 보기 →",
+    "birthViewCard": "이 카드 도감 미리보기",
     "brand": "룬의 속삭임"
   },
   "cards": [
@@ -61,15 +88,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "돈과 시간, 능력을 점검해 보세요. 지속적으로 가치를 만들어 낼 곳에 자원을 쓰세요.",
-        "reversed": "부족할까 걱정되면 움켜쥐거나 소비로 안심하려 할 수 있어요. 실제로 가진 것과 쓸 수 있는 범위를 확인하세요.",
-        "meaning": "페후는 가축과 농작물, 돈과 현대의 자산을 상징해요. 소득을 얻는 기쁨과도 관련이 있어요. 점에서는 재정 흐름이 좋음을 나타내며 과소비를 경계하라고 조언해요."
+        "meaning": "페후는 가축과 농작물, 돈과 현대의 자산을 상징해요. 소득을 얻는 기쁨과도 관련이 있어요…",
+        "reversed": "부족할까 걱정되면 움켜쥐거나 소비로 안심하려 할 수 있어요. 실제로 가진 것과 쓸 수 있는 범위를 확인하세요."
       },
       "attributes": {
         "element": "불, 흙",
         "color": "빨강",
-        "number": "1",
         "astrology": "양자리",
         "tarot": "여황제"
+      },
+      "talisman": {
+        "power": "재부 룬은 원시적이고 충동적인 불꽃을 상징합니다. 이는 우주에서 온 에너지로, 독특한 힘을 가지고 있습니다…"
+      },
+      "lore": {
+        "storyTitle": "‘재물’ 룬의 유래",
+        "teaser": "북유럽 민족의 눈에는 세 명의 주요 신이 있습니다. 그 중에서도 사람들이 가장 사랑하는 신은 바로 신화 속의 미남자 ‘프레이’입니다…"
       }
     },
     {
@@ -86,15 +119,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "상황을 움직일 힘은 이미 있어요. 몸이 따라갈 수 있는 속도로 가장 중요한 일에 집중하세요.",
-        "reversed": "지나치게 힘을 쓰거나 계속 주저하면 똑같이 지칠 수 있어요. 오래 감당할 수 있는 수준으로 부담을 조절하세요.",
-        "meaning": "우루즈는 장애물을 넘어설 힘과 용기를 뜻해요. 꾸준한 노력은 상황을 움직이지만 무리하면 지칠 수 있어요. 냉철한 판단과 절제로 의지를 뒷받침하세요."
+        "meaning": "우루즈는 장애물을 넘어설 힘과 용기를 뜻해요. 꾸준한 노력은 상황을 움직이지만 무리하면 지칠 수 있어요…",
+        "reversed": "지나치게 힘을 쓰거나 계속 주저하면 똑같이 지칠 수 있어요. 오래 감당할 수 있는 수준으로 부담을 조절하세요."
       },
       "attributes": {
         "element": "흙",
         "color": "진녹색",
-        "number": "2",
         "astrology": "황소자리",
         "tarot": "전차"
+      },
+      "talisman": {
+        "power": "힘 룬은 “변화와 형성”이라는 에너지를 가져옵니다…"
+      },
+      "lore": {
+        "storyTitle": "‘힘’ 룬의 유래",
+        "teaser": "“힘” 룬 문자(Uruz)는 고대 북유럽과 고대 영어 전통에서 원래 거대한 크기의 유럽 원시 황소(Aurochs, 약…"
       }
     },
     {
@@ -111,15 +150,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "수락하거나 맞서기 전에 잠시 멈추세요. 무엇이 위협인지 살핀 다음 필요한 경계를 정하세요.",
-        "reversed": "경계심이 크면 조언도 공격처럼 들릴 수 있어요. 상황 자체로 돌아가 대응할 필요가 있는지 판단하세요.",
-        "meaning": "투리사즈는 경계심과 단단한 경계선을 뜻해요. 가시는 그 안에서 자라는 것을 지켜요. 갑작스러운 마찰이나 시험 앞에서는 상황을 살핀 뒤 대응을 정하세요."
+        "meaning": "투리사즈는 경계심과 단단한 경계선을 뜻해요. 가시는 그 안에서 자라는 것을 지켜요…",
+        "reversed": "경계심이 크면 조언도 공격처럼 들릴 수 있어요. 상황 자체로 돌아가 대응할 필요가 있는지 판단하세요."
       },
       "attributes": {
         "element": "불",
         "color": "빨강",
-        "number": "3",
         "astrology": "화성",
         "tarot": "황제, 악마"
+      },
+      "talisman": {
+        "power": "비늘로 된 룬은 마치 나무줄기에 돋아나는 날카로운 가시와 같습니다. 마치 집 주변을 둘러싼 가시덤불과 같죠…"
+      },
+      "lore": {
+        "storyTitle": "‘가시’ 룬의 유래",
+        "teaser": "외형적으로 보면, ‘ᚦ’는 마치 똑바로 서 있는 나무줄기에 돋아난 날카로운 가시와 같습니다…"
       }
     },
     {
@@ -136,15 +181,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "대화, 편지, 조언 속에서 유용한 내용을 찾아보세요. 중요한 말은 분명히 전하고 상대가 확인할 여지를 남기세요.",
-        "reversed": "전해지는 과정에서 메시지가 달라졌을 수 있어요. 원래 표현과 출처를 확인한 후 판단하세요.",
-        "meaning": "안수즈는 지식과 지혜, 소통을 나타내요. 이 카드에서는 로키의 능숙한 말솜씨와 오딘의 친근한 면이 연결돼요."
+        "meaning": "안수즈는 지식과 지혜, 소통을 나타내요. 이 카드에서는 로키의 능숙한 말솜씨와 오딘의 친근한 면이 연결돼요.",
+        "reversed": "전해지는 과정에서 메시지가 달라졌을 수 있어요. 원래 표현과 출처를 확인한 후 판단하세요."
       },
       "attributes": {
         "element": "공기",
         "color": "파랑",
-        "number": "4",
         "astrology": "금성",
         "tarot": "교황"
+      },
+      "talisman": {
+        "power": "메신저는 신념을 전달하는 역할을 하는 존재로, 사람들 간의 소통을 상징합니다…"
+      },
+      "lore": {
+        "storyTitle": "‘전령’ 룬의 유래",
+        "teaser": "이 룬 문자는 오딘 신의 생각이나 악신 로키를 나타낼 수 있습니다. 북유럽 신화에서 로키는 오딘의 사제이자 전령이기도 합니다…"
       }
     },
     {
@@ -161,15 +212,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "여정과 협력, 삶의 전환에는 방향과 지속 가능한 속도가 필요해요. 우선 눈앞의 길부터 차근차근 걸으세요.",
-        "reversed": "계획이 막히면 경로와 시기를 살펴보세요. 서두르기보다 순서를 바꾸는 편이 도움이 돼요.",
-        "meaning": "라이도는 여행, 이동, 친구와의 만남을 뜻할 수 있어요. 목표를 향한 움직임과 자기 성장, 영적인 깨달음도 상징해요. 이 카드의 전승에서는 죽은 이를 부르는 일과도 연결돼요."
+        "meaning": "라이도는 여행, 이동, 친구와의 만남을 뜻할 수 있어요. 목표를 향한 움직임과 자기 성장, 영적인 깨달음도 상징해요…",
+        "reversed": "계획이 막히면 경로와 시기를 살펴보세요. 서두르기보다 순서를 바꾸는 편이 도움이 돼요."
       },
       "attributes": {
         "element": "공기",
         "color": "밝은 빨강",
-        "number": "5",
         "astrology": "궁수자리",
         "tarot": "운명의 수레바퀴"
+      },
+      "talisman": {
+        "power": "여행자 룬 문자는 말 그대로 ‘전진’과 ‘흐름’을 나타내는 마법 에너지입니다…"
+      },
+      "lore": {
+        "storyTitle": "‘여정’ 룬의 유래",
+        "teaser": "“여행자”라는 룬 문자의 원래 의미는 여행을 의미하며, 북유럽 민족의 교통 수단으로도 사용되었습니다…"
       }
     },
     {
@@ -186,15 +243,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "막연한 생각을 드러내 보세요. 작게 시험해 보면 손볼 부분이 보일 거예요.",
-        "reversed": "영감이 막히면 목표를 좁히거나 방법을 바꾸세요. 작은 한 곳을 밝히면 다음 걸음이 보여요.",
-        "meaning": "카우노는 불과 횃불, 빛을 떠올리게 해요. 따뜻함과 깨달음, 희망, 계획을 실천하는 행동을 상징해요. 빛을 활용하면서 그 열기도 조심하세요."
+        "meaning": "카우노는 불과 횃불, 빛을 떠올리게 해요. 따뜻함과 깨달음, 희망, 계획을 실천하는 행동을 상징해요…",
+        "reversed": "영감이 막히면 목표를 좁히거나 방법을 바꾸세요. 작은 한 곳을 밝히면 다음 걸음이 보여요."
       },
       "attributes": {
         "element": "불",
         "color": "빨강",
-        "number": "6",
         "astrology": "달",
         "tarot": "여사제"
+      },
+      "talisman": {
+        "power": "‘횃불’ 룬은 ‘재산’ 룬과는 달리 ‘불’을 상징하는 또 다른 룬입니다…"
+      },
+      "lore": {
+        "storyTitle": "‘횃불’ 룬의 유래",
+        "teaser": "북유럽 사람들에게 있어서, 오랫동안 추운 날씨와 얼어붙은 지형이 존재하는 곳에서, 빛과 열로 가득한 횃불은 따뜻함의 원…"
       }
     },
     {
@@ -211,15 +274,20 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "호의를 주고받을 때는 서로의 뜻을 살피세요. 분명한 약속은 주고받음을 오래가는 신뢰로 바꿔 줘요.",
-        "reversed": null,
         "meaning": "게보는 관계의 진전이나 일에서의 기회처럼 좋은 변화를 뜻해요. 주는 것과 받는 것의 균형을 살펴보세요."
       },
       "attributes": {
         "element": "공기",
         "color": "짙은 파랑",
-        "number": "7",
         "astrology": "물고기자리",
         "tarot": "연인"
+      },
+      "talisman": {
+        "power": "‘선물’ 룬은 ‘동료’를 상징합니다. 동료들 간의 암묵적인 이해와도 같으며, 말로 표현할 수 없는 유대감을 의미합니다…"
+      },
+      "lore": {
+        "storyTitle": "‘선물’ 룬의 유래",
+        "teaser": "북유럽 민족의 정식 기록에 따르면, ‘선물’이라는 룬 문자는 오딘과 사랑의 여신 프레이야가 함께 지키는 것이며, 선물은 프레이야가 보관하고 있습니다…"
       }
     },
     {
@@ -236,15 +304,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "축하할 만한 진전이 있어요. 성과를 드러내고 함께 애쓴 사람들과 나누세요.",
-        "reversed": "기대했던 기쁨이 찾아오지 않았다면 먼저 쉬세요. 실망이 피로, 외로움, 기대와 현실의 차이 중 어디서 왔는지 살펴보세요.",
-        "meaning": "운요는 기쁨과 만족, 꿈을 좇은 노력의 보답을 뜻해요. 열린 마음은 어려움에서 길을 찾는 데 도움이 돼요. 오래가는 기쁨은 정직함과 진심에서 자라요."
+        "meaning": "운요는 기쁨과 만족, 꿈을 좇은 노력의 보답을 뜻해요. 열린 마음은 어려움에서 길을 찾는 데 도움이 돼요…",
+        "reversed": "기대했던 기쁨이 찾아오지 않았다면 먼저 쉬세요. 실망이 피로, 외로움, 기대와 현실의 차이 중 어디서 왔는지 살펴보세요."
       },
       "attributes": {
         "element": "불",
         "color": "노랑",
-        "number": "8",
         "astrology": "사자자리",
         "tarot": "세계"
+      },
+      "talisman": {
+        "power": "말 그대로, 기쁨 룬 문자는 따뜻하고 즐거운 분위기를 담은 이미지입니다…"
+      },
+      "lore": {
+        "storyTitle": "‘기쁨’ 룬의 유래",
+        "teaser": "“기쁨” 룬 문자는 오딘과 그의 아내 프리그가 함께 관리하고 있습니다…"
       }
     },
     {
@@ -261,15 +335,20 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "갑작스러운 변화에는 중요한 것부터 지키세요. 상황이 안정되면 계획을 다시 세우세요.",
-        "reversed": null,
-        "meaning": "하갈라즈는 갑작스러운 장애물이나 시험을 나타내요. 폭풍을 붙잡으려는 노력은 헛될 수 있어요. 여정의 한 고비로 받아들이고 지나간 후 길을 찾으세요."
+        "meaning": "하갈라즈는 갑작스러운 장애물이나 시험을 나타내요. 폭풍을 붙잡으려는 노력은 헛될 수 있어요…"
       },
       "attributes": {
         "element": "물",
         "color": "하늘색",
-        "number": "9",
         "astrology": "물병자리",
         "tarot": "탑"
+      },
+      "talisman": {
+        "power": "폭풍은 ‘진보’와 ‘재생’을 의미합니다. 점술 과정에서 이 룬을 얻게 되면, 그 의미는 다소 부정적인 방향으로 나타납니다…"
+      },
+      "lore": {
+        "storyTitle": "‘폭풍’ 룬의 유래",
+        "teaser": "허리케인은 북유럽의 추운 지역에서 상당히 자주 발생하는 기상 현상입니다…"
       }
     },
     {
@@ -286,15 +365,20 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "진짜 필요와 순간의 조급함을 구분하세요. 지금 가진 자원으로 가장 시급한 부족부터 채우세요.",
-        "reversed": null,
-        "meaning": "나우디즈는 통제하기 어려운 힘 때문에 문제를 마주하게 됨을 뜻해요. 상황이 바뀌면 사실을 직시하고 지금 필요한 것에 집중하세요."
+        "meaning": "나우디즈는 통제하기 어려운 힘 때문에 문제를 마주하게 됨을 뜻해요. 상황이 바뀌면 사실을 직시하고 지금 필요한 것에 집…"
       },
       "attributes": {
         "element": "불",
         "color": "검정",
-        "number": "10",
         "astrology": "염소자리",
         "tarot": "정의"
+      },
+      "talisman": {
+        "power": "‘생존’ 룬은 새로운 시작의 기회를 가져다줍니다. 점술 과정에서 ‘생존’ 룬은 필요, 슬픔 등의 의미를 담고 있습니다…"
+      },
+      "lore": {
+        "storyTitle": "‘생존’ 룬의 유래",
+        "teaser": "생존, 노년, 병, 죽음, 고난… 이것이 바로 북유럽인들이 생각하는 ‘생존’입니다…"
       }
     },
     {
@@ -311,15 +395,20 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "위험을 키울 행동은 잠시 멈추세요. 상황이 조용할 때 정보와 자원을 정리하세요.",
-        "reversed": null,
-        "meaning": "이사는 얼어붙은 강을 상징해요. 잠시 멈춰 정보를 정리하고 계획을 점검하며 위험을 키우는 결정을 미루세요. 조건이 바뀌면 길이 다시 열릴 수 있어요."
+        "meaning": "이사는 얼어붙은 강을 상징해요. 잠시 멈춰 정보를 정리하고 계획을 점검하며 위험을 키우는 결정을 미루세요…"
       },
       "attributes": {
         "element": "물",
         "color": "검정",
-        "number": "11",
         "astrology": "수성",
         "tarot": "별"
+      },
+      "talisman": {
+        "power": "‘정지’ 룬은 얼음의 응결력에서 유래했으며, 구체적이고 안정된 상태를 강조하는 특성을 가지고 있습니다…"
+      },
+      "lore": {
+        "storyTitle": "‘정지’ 룬의 유래",
+        "teaser": "이사(Isa)는 고어로 ‘얼음(Ice)’을 의미하며, 시간이 마치 얼음에 묻힌 듯 정지된 상태를 상징합니다…"
       }
     },
     {
@@ -336,15 +425,20 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "전체 주기 안에서 결과를 바라보세요. 뿌린 씨앗은 꾸준히 돌보고 익은 것은 거두세요.",
-        "reversed": null,
-        "meaning": "예라는 수확과 한 해의 순환을 뜻해요. 결실에는 지난 노력이 담기고 계절이 바뀌면 운도 달라질 수 있어요. 풍요와 번성도 상징해요."
+        "meaning": "예라는 수확과 한 해의 순환을 뜻해요. 결실에는 지난 노력이 담기고 계절이 바뀌면 운도 달라질 수 있어요…"
       },
       "attributes": {
         "element": "대지",
         "color": "하늘색",
-        "number": "12",
         "astrology": "명왕성",
         "tarot": "심판"
+      },
+      "talisman": {
+        "power": "룬이라는 단어의 의미와 같이, 풍년 룬은 수확과 풍성함을 상징하는 성취감을 가지고 있습니다…"
+      },
+      "lore": {
+        "storyTitle": "‘수확’ 룬의 유래",
+        "teaser": "1년의 노력이 결국 결과를 가져왔습니다. “풍년” 룬 문자는 “수확에 대한 보상”을 상징합니다…"
       }
     },
     {
@@ -361,15 +455,20 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "기존의 틀은 느슨해지고 새 자리는 아직 불안정해요. 꾸준한 습관 하나에 기대어 전환기를 지나세요.",
-        "reversed": null,
-        "meaning": "에이와즈는 주목과 묘지, 장궁에 쓰인 나무를 연결해요. 이 카드는 그 이미지에서 죽음과 이계를 떠올려요. 경고로 받아들였다면 미리 알게 된 시간을 준비에 쓰세요."
+        "meaning": "에이와즈는 주목과 묘지, 장궁에 쓰인 나무를 연결해요. 이 카드는 그 이미지에서 죽음과 이계를 떠올려요…"
       },
       "attributes": {
         "element": "흙, 바람, 불, 물",
         "color": "자홍색",
-        "number": "13",
         "astrology": "전갈자리",
         "tarot": "죽음"
+      },
+      "talisman": {
+        "power": "이세계의 원시적인 의미는 ‘자수’입니다. 이는 묘지 근처에 자라는 나무로, 마법에서 사용됩니다…"
+      },
+      "lore": {
+        "storyTitle": "‘이계’ 룬의 유래",
+        "teaser": "“이세계의 원시”라는 말은 “자단”을 의미합니다. 자단은 매우 단단한 목재로서, 북유럽 민족들의 무기로 널리 사용되었습니다…"
       }
     },
     {
@@ -386,15 +485,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "아직 드러나지 않은 부분이 있음을 받아들이세요. 준비할 수 있는 것은 준비하고 뜻밖의 기회를 위한 자리를 남기세요.",
-        "reversed": "정보가 부족하면 추측을 징조로 여기기 쉬워요. 상황이 분명해질 때까지 돌이킬 수 없는 결정은 미루세요.",
-        "meaning": "페르트로는 아직 보이지 않는 것이 많아도 좋은 방향으로 가고 있을 수 있음을 뜻해요. 비밀과 예감, 진실이 드러나는 일과 그것을 알아가는 기쁨에 연결돼요."
+        "meaning": "페르트로는 아직 보이지 않는 것이 많아도 좋은 방향으로 가고 있을 수 있음을 뜻해요…",
+        "reversed": "정보가 부족하면 추측을 징조로 여기기 쉬워요. 상황이 분명해질 때까지 돌이킬 수 없는 결정은 미루세요."
       },
       "attributes": {
         "element": "물",
         "color": "검정",
-        "number": "14",
         "astrology": "토성",
         "tarot": "매달린 사람"
+      },
+      "talisman": {
+        "power": "‘마법’ 룬은 청춘의 에너지를 가지고 있으며, 구체적인 형태를 띠지 않는 마법의 힘입니다…"
+      },
+      "lore": {
+        "storyTitle": "‘마법’ 룬의 유래",
+        "teaser": "‘마법’ 룬은 신비한 힘을 상징하는데, 북유럽인들에게는 운을 거는 것과 같거나 마치 도박처럼 예측할 수 없는 것이며…"
       }
     },
     {
@@ -411,15 +516,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "도움을 줄 사람과 제도를 살펴보세요. 필요하면 일찍 도움을 구하고 거절할 여지도 남기세요.",
-        "reversed": "불편한 신호를 지나쳤다면 경계를 다시 정하고 보호가 필요한 것부터 돌보세요.",
-        "meaning": "알기즈는 지금까지의 노력이 헛되지 않았음을 뜻해요. 불리한 상황에서도 인내심을 갖고 살피면 돌파구가 보일 수 있어요. 상황이 나아지기 시작해도 주의를 유지하세요."
+        "meaning": "알기즈는 지금까지의 노력이 헛되지 않았음을 뜻해요. 불리한 상황에서도 인내심을 갖고 살피면 돌파구가 보일 수 있어요…",
+        "reversed": "불편한 신호를 지나쳤다면 경계를 다시 정하고 보호가 필요한 것부터 돌보세요."
       },
       "attributes": {
         "element": "공기",
         "color": "금색",
-        "number": "15",
         "astrology": "게자리",
         "tarot": "은둔자"
+      },
+      "talisman": {
+        "power": "룬 문자 중에서 ‘수호’ 룬과 같은 ‘수호력’을 가진 것들이 상당히 많습니다…"
+      },
+      "lore": {
+        "storyTitle": "‘수호’ 룬의 유래",
+        "teaser": "“수호”는 이 룬 문자의字面적인 의미입니다. 사실 다른 관점에서 보면, 이 룬 문자는 “적절한 시기를 기다리는” 의미를 가지고 있습니다…"
       }
     },
     {
@@ -436,15 +547,20 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "상황이 선명해질 때 가장 분명한 방향을 잡으세요. 활력과 자신감이 있는 이 시간을 활용하세요.",
-        "reversed": null,
-        "meaning": "소윌로는 햇빛과 희망, 활력을 뜻해요. 목표를 향해 나아가기에 좋은 때예요. 거꾸로 돌려도 모양이 같아 이 덱에서는 어느 방향이든 같은 뜻으로 읽어요."
+        "meaning": "소윌로는 햇빛과 희망, 활력을 뜻해요. 목표를 향해 나아가기에 좋은 때예요…"
       },
       "attributes": {
         "element": "공기",
         "color": "흰색",
-        "number": "16",
         "astrology": "태양",
         "tarot": "힘"
+      },
+      "talisman": {
+        "power": "‘태양’ 룬은 대담하고 용기 있는 에너지를 상징합니다. 룬 문자 중에서도 ‘태양’ 룬의 용도는 가장 넓습니다…"
+      },
+      "lore": {
+        "storyTitle": "‘태양’ 룬의 유래",
+        "teaser": "“태양” 룬 문자는 매우 중요한 룬 문자입니다. 태양, 빛, 에너지 등 모든 관련된 의미를 나타내며, 태양과 관련된 모든 것들을 상징합니다…"
       }
     },
     {
@@ -461,15 +577,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "책임질 만한 입장을 선택하세요. 대가를 받아들이고 자신의 결정에 책임지는 것도 용기예요.",
-        "reversed": "이기려는 마음 때문에 고집하고 있지 않은지 살피세요. 행동이 원칙에서 벗어났다면 힘을 쓸 곳을 다시 정하세요.",
-        "meaning": "화살 모양의 티와즈는 티르와 연결되며 용기와 정의, 균형을 뜻해요. 떳떳하게 지지할 목표를 향해 나아가고 그 과정에도 책임을 지세요."
+        "meaning": "화살 모양의 티와즈는 티르와 연결되며 용기와 정의, 균형을 뜻해요. 떳떳하게 지지할 목표를 향해 나아가고 그 과정에도…",
+        "reversed": "이기려는 마음 때문에 고집하고 있지 않은지 살피세요. 행동이 원칙에서 벗어났다면 힘을 쓸 곳을 다시 정하세요."
       },
       "attributes": {
         "element": "공기",
         "color": "빨강",
-        "number": "17",
         "astrology": "천칭자리",
         "tarot": "정의"
+      },
+      "talisman": {
+        "power": "이 룬 문자는 주로 북유럽의 신들 중 한 명인 ‘테일’을 나타냅니다…"
+      },
+      "lore": {
+        "storyTitle": "‘전쟁의 신’ 룬의 유래",
+        "teaser": "“전쟁의 신”은 북유럽 룬 문자 중에서도 여전히 자주 사용되는 몇 안 되는 문자입니다…"
       }
     },
     {
@@ -486,15 +608,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "새 계획이나 관계는 꾸준한 돌봄이 필요해요. 충분한 시간과 공간, 지원부터 마련하세요.",
-        "reversed": "성장이 더디면 무엇이 부족한지 살피세요. 과보호와 이른 재촉은 모두 성장할 공간을 줄여요.",
-        "meaning": "베르카나는 탄생과 새로운 시작, 세대를 잇는 전승을 상징해요. 오래된 어려움이 끝나고 새로운 도전이나 관계, 배움의 기회가 올 수 있어요."
+        "meaning": "베르카나는 탄생과 새로운 시작, 세대를 잇는 전승을 상징해요. 오래된 어려움이 끝나고 새로운 도전이나 관계, 배움의 기…",
+        "reversed": "성장이 더디면 무엇이 부족한지 살피세요. 과보호와 이른 재촉은 모두 성장할 공간을 줄여요."
       },
       "attributes": {
         "element": "공기",
         "color": "짙은 파랑",
-        "number": "7",
         "astrology": "물고기자리",
         "tarot": "연인"
+      },
+      "talisman": {
+        "power": "탄생은 중문자 그대로의 의미와 같습니다. 그것은 새로운 생명의 축복이며, 완전히 새로운 시작을 의미합니다…"
+      },
+      "lore": {
+        "storyTitle": "‘탄생’ 룬의 유래",
+        "teaser": "“탄생” 룬 문자는 북유럽의 시에서 버드나무를 묘사하는 데 사용되었으며, 버드나무가 지속적으로 성장하고 강한 생명력을 가진다는 것을 강조했습니다…"
       }
     },
     {
@@ -511,15 +639,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "진전에는 협력이 필요해요. 동료와 속도, 역할, 목적지를 확인하세요. 약속을 지킬 때마다 신뢰가 쌓여요.",
-        "reversed": "속도가 다르다면 어떻게 맞출지 먼저 이야기하세요. 무리해서 나아가면 서로 더 멀어질 수 있어요.",
-        "meaning": "에와즈는 충실함과 끈기를 뜻해요. 함께 가는 사람에게서 실질적인 도움을 찾아보세요. 룬 시에서는 교환으로 얻는 부를 암시하며 지혜와 자원이 기회를 만들 수 있어요."
+        "meaning": "에와즈는 충실함과 끈기를 뜻해요. 함께 가는 사람에게서 실질적인 도움을 찾아보세요…",
+        "reversed": "속도가 다르다면 어떻게 맞출지 먼저 이야기하세요. 무리해서 나아가면 서로 더 멀어질 수 있어요."
       },
       "attributes": {
         "element": "대지",
         "color": "흰색",
-        "number": "19",
         "astrology": "쌍둥이자리",
         "tarot": "연인, 마법사"
+      },
+      "talisman": {
+        "power": "잘난 말은 또한 전력적으로 앞으로 나아가는 능력을 상징하는 말입니다…"
+      },
+      "lore": {
+        "storyTitle": "‘준마’ 룬의 유래",
+        "teaser": "이 룬 문자는 원래 프레이가 가장 사랑하는 순백색의 말을 기념하기 위해 만들어진 것입니다…"
       }
     },
     {
@@ -536,15 +670,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "집단 안에서 자신의 위치를 이해하고 혼자 할 일과 도움이 필요한 일을 구분하세요.",
-        "reversed": "비교나 고립감이 판단에 영향을 주는지 살펴보세요. 믿을 만한 사람과 자신의 이해가 맞는지 확인하세요.",
-        "meaning": "만나즈는 인간의 본성, 특히 가까운 관계에서의 마음을 살피라고 해요. 다른 사람의 의견을 참고하되 어떻게 대응할지 정할 때 자신의 감정에도 귀를 기울이세요."
+        "meaning": "만나즈는 인간의 본성, 특히 가까운 관계에서의 마음을 살피라고 해요…",
+        "reversed": "비교나 고립감이 판단에 영향을 주는지 살펴보세요. 믿을 만한 사람과 자신의 이해가 맞는지 확인하세요."
       },
       "attributes": {
         "element": "공기",
         "color": "진홍색",
-        "number": "20",
         "astrology": "목성",
         "tarot": "마법사"
+      },
+      "talisman": {
+        "power": "‘인간성’ 룬은 중문자로 표현된 의미와 같습니다. 이는 인간이 일반적으로 가지고 있는 사고 및 판단 능력을 의미하며, 또한 합리적인 정신력도 포함합니다…"
+      },
+      "lore": {
+        "storyTitle": "‘인간성’ 룬의 유래",
+        "teaser": "“인간성” 룬 문자는 인간성과 관련된 모든 감정들을 상징합니다. 친애, 우정, 사랑 등을 포함합니다…"
       }
     },
     {
@@ -561,15 +701,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "감정과 직감이 어디로 향하는지 살핀 다음 눈앞의 사실을 기준으로 방향을 조정하세요.",
-        "reversed": "감정이 벅차면 확인할 수 있는 사실로 돌아오세요. 물살이 잦아들면 다음 걸음이 더 잘 보여요.",
-        "meaning": "라구즈는 물의 풍요와 활력, 생명력을 뜻해요. 생각과 창의성도 상징해요. 마음속에 품었던 아이디어가 있다면 실천해 볼 좋은 때예요."
+        "meaning": "라구즈는 물의 풍요와 활력, 생명력을 뜻해요. 생각과 창의성도 상징해요…",
+        "reversed": "감정이 벅차면 확인할 수 있는 사실로 돌아오세요. 물살이 잦아들면 다음 걸음이 더 잘 보여요."
       },
       "attributes": {
         "element": "물",
         "color": "암녹색",
-        "number": "22",
         "astrology": "달",
         "tarot": "달"
+      },
+      "talisman": {
+        "power": "“탄생” 룬과 마찬가지로, 물도 부정적이고 모성적인 성향을 가진 마법입니다…"
+      },
+      "lore": {
+        "storyTitle": "‘흐르는 물’ 룬의 유래",
+        "teaser": "이 룬 문자가 표현하는 “물”은 매우 강한 확장성을 가진 범위를 의미합니다…"
       }
     },
     {
@@ -586,15 +732,20 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "형태를 갖춰 가는 성과에 충분한 준비 기간을 주세요. 흩어진 재료를 모으고 때가 무르익으면 내놓으세요.",
-        "reversed": null,
-        "meaning": "잉와즈는 준비와 흩어진 것을 모으는 일을 뜻해요. 자라나는 생각과 관계, 계획이 세상에 나오기 전에 충분한 시간과 돌봄을 주세요."
+        "meaning": "잉와즈는 준비와 흩어진 것을 모으는 일을 뜻해요. 자라나는 생각과 관계, 계획이 세상에 나오기 전에 충분한 시간과 돌봄…"
       },
       "attributes": {
         "element": "대지, 물",
         "color": "노랑",
-        "number": "22",
         "astrology": "천왕성",
         "tarot": "절제"
+      },
+      "talisman": {
+        "power": "‘성장’ 룬(ᛜ)의 닫힌 마름모는 땅속 깊이 묻힌 씨앗이나 새 생명을 감싼 고치를 떠올리게 합니다…"
+      },
+      "lore": {
+        "storyTitle": "‘성장’ 룬의 유래",
+        "teaser": "“성장” 룬 문자(Ingwaz)는 고대 게르만 및 북유럽 신화에 나오는 풍요의 신인 **잉그(Yngvi)**에서 유래했습니다…"
       }
     },
     {
@@ -611,15 +762,20 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "전환점에서 전에 몰랐던 가능성이 보였어요. 작고 구체적인 행동으로 새 상황을 탐색하세요.",
-        "reversed": null,
-        "meaning": "다가즈는 긴 밤이 지난 뒤의 첫 빛을 떠올리게 해요. 인내와 꾸준한 노력 끝에 좋은 전환이 올 수 있어요. 밝아진 상황에서 새롭게 가능한 일을 살펴보세요."
+        "meaning": "다가즈는 긴 밤이 지난 뒤의 첫 빛을 떠올리게 해요. 인내와 꾸준한 노력 끝에 좋은 전환이 올 수 있어요…"
       },
       "attributes": {
         "element": "바람, 불",
         "color": "로열 블루",
-        "number": "24",
         "astrology": "해왕성",
         "tarot": "바보"
+      },
+      "talisman": {
+        "power": "‘새벽’ 룬은 그 단어의 의미와 비교했을 때, 실제로 나타내는 마법력과의 연관성은 낮습니다…"
+      },
+      "lore": {
+        "storyTitle": "‘새벽’ 룬의 유래",
+        "teaser": "고대인들은 밤중에 떠오르는 첫 번째 빛을 새로운 날이 시작된 신호로 여겼습니다…"
       }
     },
     {
@@ -636,15 +792,21 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "이어 가고 싶은 전통과 자원을 살피세요. 물려받은 것을 돌본 뒤 다음 사람에게 어떻게 전할지 정하세요.",
-        "reversed": "가족의 기대나 집단의 규칙이 숨 막히게 한다면 책임을 다시 나누고 이어 갈 가치가 있는 부분은 남기세요.",
-        "meaning": "오탈라는 집과 어른, 친숙한 공동체의 지지를 뜻해요. 아끼고 지킬 전통과 자원, 기억을 살피고 책임 있게 이어 줄 방법을 생각해 보세요."
+        "meaning": "오탈라는 집과 어른, 친숙한 공동체의 지지를 뜻해요. 아끼고 지킬 전통과 자원, 기억을 살피고 책임 있게 이어 줄 방법…",
+        "reversed": "가족의 기대나 집단의 규칙이 숨 막히게 한다면 책임을 다시 나누고 이어 갈 가치가 있는 부분은 남기세요."
       },
       "attributes": {
         "element": "대지",
         "color": "연노랑",
-        "number": "24",
         "astrology": "달",
         "tarot": "태양"
+      },
+      "talisman": {
+        "power": "‘계승’ 룬은 온화하고 깊고 오랜 보호와 전승의 힘을 가지고 있습니다…"
+      },
+      "lore": {
+        "storyTitle": "‘계승’ 룬의 유래",
+        "teaser": "“계승” 룬 문자(Othala, 고대 영어로는 *Ēþel*라고 불림)는 원래 “직계의 집안, 땅과 재산”을 의미했습니다…"
       }
     },
     {
@@ -661,10 +823,376 @@ const galleryContent = {
       ],
       "divination": {
         "upright": "아직 상황이 정해지지 않았어요. 몇 가지 선택은 열어 두고 새로운 정보가 들어오면 결정하세요.",
-        "reversed": null,
-        "meaning": "빈 룬은 시작과 끝, 아직 형태가 정해지지 않은 가능성을 뜻해요. 드러나지 않은 변수가 있어요. 결론을 서두르기 전에 선택지를 열어 두고 새 정보를 받아들일 여지를 남기세요."
+        "meaning": "빈 룬은 시작과 끝, 아직 형태가 정해지지 않은 가능성을 뜻해요. 드러나지 않은 변수가 있어요…"
       },
-      "attributes": {}
+      "attributes": {},
+      "talisman": null,
+      "lore": {
+        "storyTitle": "‘미지’ 룬의 유래",
+        "teaser": "《고 에다・하바말》에 따르면, 오딘이 아홉 세계의 가장 깊은 비�을 탐구하기 위해 가장 큰 대가를 치르기로 결심했다는 옛 전설이 전해진다…"
+      }
+    }
+  ],
+  "birthRunes": [
+    {
+      "id": "01",
+      "rune": "ᚠ",
+      "runeName": "Fehu",
+      "name": "재물",
+      "artwork": "cards/ko/01.webp",
+      "dateRangeText": "6월 29일~7월 13일",
+      "dateRange": {
+        "startMonth": 6,
+        "startDay": 29,
+        "endMonth": 7,
+        "endDay": 13
+      },
+      "personalityTeaser": "‘재물’ 룬을 상징하는 색은 빨간색이며, 삶을 나타내는 숫자는 1입니다…"
+    },
+    {
+      "id": "02",
+      "rune": "ᚢ",
+      "runeName": "Uruz",
+      "name": "힘",
+      "artwork": "cards/ko/02.webp",
+      "dateRangeText": "7월 14일~7월 28일",
+      "dateRange": {
+        "startMonth": 7,
+        "startDay": 14,
+        "endMonth": 7,
+        "endDay": 28
+      },
+      "personalityTeaser": "이 시기에 탄생한 사람들은 탄생 룬이 ‘힘’을 의미합니다. 이는 무모할 정도로 강한 생명력과 지구력을 상징합니다…"
+    },
+    {
+      "id": "03",
+      "rune": "ᚦ",
+      "runeName": "Thurisaz",
+      "name": "가시",
+      "artwork": "cards/ko/03.webp",
+      "dateRangeText": "7월 29일~8월 12일",
+      "dateRange": {
+        "startMonth": 7,
+        "startDay": 29,
+        "endMonth": 8,
+        "endDay": 12
+      },
+      "personalityTeaser": "이것은 경계가 명확하고, 매우 주의롭고 강한 성격을 가진 본명 룬입니다…"
+    },
+    {
+      "id": "04",
+      "rune": "ᚨ",
+      "runeName": "Ansuz",
+      "name": "전령",
+      "artwork": "cards/ko/04.webp",
+      "dateRangeText": "8월 13일~8월 28일",
+      "dateRange": {
+        "startMonth": 8,
+        "startDay": 13,
+        "endMonth": 8,
+        "endDay": 28
+      },
+      "personalityTeaser": "해당 행성은 금성이기 때문에, 탄생 룬 문자가 “전령”인 사람은 타고난 감정이 풍부하여, 항상 감성에 의해 모든 것을 결정합니다…"
+    },
+    {
+      "id": "05",
+      "rune": "ᚱ",
+      "runeName": "Raidho",
+      "name": "여정",
+      "artwork": "cards/ko/05.webp",
+      "dateRangeText": "8월 29일~9월 12일",
+      "dateRange": {
+        "startMonth": 8,
+        "startDay": 29,
+        "endMonth": 9,
+        "endDay": 12
+      },
+      "personalityTeaser": "이 시기에 태어난 사람들은 고대 북유럽 민족에 의해 “여행자”로 분류되며, 탄생 룬 문자를 가지고 있습니다…"
+    },
+    {
+      "id": "06",
+      "rune": "ᚲ",
+      "runeName": "Kauno",
+      "name": "횃불",
+      "artwork": "cards/ko/06.webp",
+      "dateRangeText": "9월 13일~9월 27일",
+      "dateRange": {
+        "startMonth": 9,
+        "startDay": 13,
+        "endMonth": 9,
+        "endDay": 27
+      },
+      "personalityTeaser": "탄생 룬이라는 횃불에 속하는 사람들은 본래 매우 내성적이고 자기성찰적인 성격을 가지고 있습니다…"
+    },
+    {
+      "id": "07",
+      "rune": "ᚷ",
+      "runeName": "Gebo",
+      "name": "선물",
+      "artwork": "cards/ko/07.webp",
+      "dateRangeText": "9월 28일~10월 12일",
+      "dateRange": {
+        "startMonth": 9,
+        "startDay": 28,
+        "endMonth": 10,
+        "endDay": 12
+      },
+      "personalityTeaser": "탄생 룬이 선물과 같은 사람은, 말 그대로 모두에게 행운과 긍정적인 영향을 가져다주는 사람입니다…"
+    },
+    {
+      "id": "08",
+      "rune": "ᚹ",
+      "runeName": "Wunjo",
+      "name": "기쁨",
+      "artwork": "cards/ko/08.webp",
+      "dateRangeText": "10월 13일~10월 27일",
+      "dateRange": {
+        "startMonth": 10,
+        "startDay": 13,
+        "endMonth": 10,
+        "endDay": 27
+      },
+      "personalityTeaser": "탄생 룬 문자가 “기쁨”에 속하는 사람은, 더위가 서서히 시원한 가을에 태어납니다…"
+    },
+    {
+      "id": "09",
+      "rune": "ᚺ",
+      "runeName": "Hagalaz",
+      "name": "폭풍",
+      "artwork": "cards/ko/09.webp",
+      "dateRangeText": "10월 28일~11월 12일",
+      "dateRange": {
+        "startMonth": 10,
+        "startDay": 28,
+        "endMonth": 11,
+        "endDay": 12
+      },
+      "personalityTeaser": "‘폭풍’ 룬에 속하는 사람들은 태어날 때부터 혁명가의 기질을 가지고 있습니다…"
+    },
+    {
+      "id": "10",
+      "rune": "ᚾ",
+      "runeName": "Nauthiz",
+      "name": "생존",
+      "artwork": "cards/ko/10.webp",
+      "dateRangeText": "11월 13일~11월 27일",
+      "dateRange": {
+        "startMonth": 11,
+        "startDay": 13,
+        "endMonth": 11,
+        "endDay": 27
+      },
+      "personalityTeaser": "탄생 룬은 생존하는 사람에 속합니다. 그들은 타고난 고집과 강한 성격을 가지고 있습니다…"
+    },
+    {
+      "id": "11",
+      "rune": "ᛁ",
+      "runeName": "Isa",
+      "name": "정지",
+      "artwork": "cards/ko/11.webp",
+      "dateRangeText": "11월 28일~12월 12일",
+      "dateRange": {
+        "startMonth": 11,
+        "startDay": 28,
+        "endMonth": 12,
+        "endDay": 12
+      },
+      "personalityTeaser": "“정지” 룬 문자를 가진 사람들은 사실 성격상 “얼음”처럼 차갑고 냉담하지는 않습니다…"
+    },
+    {
+      "id": "12",
+      "rune": "ᛃ",
+      "runeName": "Jera",
+      "name": "수확",
+      "artwork": "cards/ko/12.webp",
+      "dateRangeText": "12월 13일~12월 27일",
+      "dateRange": {
+        "startMonth": 12,
+        "startDay": 13,
+        "endMonth": 12,
+        "endDay": 27
+      },
+      "personalityTeaser": "탄생 룬 문자는 “춘년”에 속하는 사람들로, 보통 낙관적이고 긍정적인 성향을 가진 사람들입니다…"
+    },
+    {
+      "id": "13",
+      "rune": "ᛇ",
+      "runeName": "Eihwaz",
+      "name": "이계",
+      "artwork": "cards/ko/13.webp",
+      "dateRangeText": "12월 28일~1월 12일",
+      "dateRange": {
+        "startMonth": 12,
+        "startDay": 28,
+        "endMonth": 1,
+        "endDay": 12
+      },
+      "personalityTeaser": "탄생 룬은 ‘이계’의 사람들입니다. 그들의 성격을 가장 잘 표현하는 말은 ‘규칙적이고 질서정연하다’는 것입니다…"
+    },
+    {
+      "id": "14",
+      "rune": "ᛈ",
+      "runeName": "Perthro",
+      "name": "마법",
+      "artwork": "cards/ko/14.webp",
+      "dateRangeText": "1월 13일~1월 27일",
+      "dateRange": {
+        "startMonth": 1,
+        "startDay": 13,
+        "endMonth": 1,
+        "endDay": 27
+      },
+      "personalityTeaser": "탄생 룬은 ‘마법’에 속하는 사람들입니다…"
+    },
+    {
+      "id": "15",
+      "rune": "ᛉ",
+      "runeName": "Algiz",
+      "name": "수호",
+      "artwork": "cards/ko/15.webp",
+      "dateRangeText": "1월 28일~2월 12일",
+      "dateRange": {
+        "startMonth": 1,
+        "startDay": 28,
+        "endMonth": 2,
+        "endDay": 12
+      },
+      "personalityTeaser": "탄생 룬은 “수호”의 사람들입니다. 마치 하늘에서 내려온 수호천사와 같습니다…"
+    },
+    {
+      "id": "16",
+      "rune": "ᛊ",
+      "runeName": "Sowilo",
+      "name": "태양",
+      "artwork": "cards/ko/16.webp",
+      "dateRangeText": "2월 13일~2월 26일",
+      "dateRange": {
+        "startMonth": 2,
+        "startDay": 13,
+        "endMonth": 2,
+        "endDay": 26
+      },
+      "personalityTeaser": "태양과 같은 의미를 가진 사람들입니다. 그들은 태생적으로 낙관적이고 긍정적인 성격을 가지고 있습니다…"
+    },
+    {
+      "id": "17",
+      "rune": "ᛏ",
+      "runeName": "Tiwaz",
+      "name": "전쟁의 신",
+      "artwork": "cards/ko/17.webp",
+      "dateRangeText": "2월 27일~3월 13일",
+      "dateRange": {
+        "startMonth": 2,
+        "startDay": 27,
+        "endMonth": 3,
+        "endDay": 13
+      },
+      "personalityTeaser": "이들은 폭발적인 힘을 가진 신비한 룬들입니다. 일반적으로 다른 룬들과의 개성적 차이는 그다지 크지 않습니다…"
+    },
+    {
+      "id": "18",
+      "rune": "ᛒ",
+      "runeName": "Berkano",
+      "name": "탄생",
+      "artwork": "cards/ko/18.webp",
+      "dateRangeText": "3월 14일~3월 30일",
+      "dateRange": {
+        "startMonth": 3,
+        "startDay": 14,
+        "endMonth": 3,
+        "endDay": 30
+      },
+      "personalityTeaser": "탄생 룬은 ‘탄생’하는 사람들입니다. 그들은 항상 활기찬 이미지를 풍기며, 그들의 가장 큰 특징은 순수하고 단순한 눈으로 세상을 바라보는 것입니다…"
+    },
+    {
+      "id": "19",
+      "rune": "ᛖ",
+      "runeName": "Ehwaz",
+      "name": "준마",
+      "artwork": "cards/ko/19.webp",
+      "dateRangeText": "3월 31일~4월 13일",
+      "dateRange": {
+        "startMonth": 3,
+        "startDay": 31,
+        "endMonth": 4,
+        "endDay": 13
+      },
+      "personalityTeaser": "북유럽인들은 ‘말’을 존경받아야 할 동물로 여겼기 때문에, 말에 많은 축복과 기도를 부여했습니다…"
+    },
+    {
+      "id": "20",
+      "rune": "ᛗ",
+      "runeName": "Mannaz",
+      "name": "인간성",
+      "artwork": "cards/ko/20.webp",
+      "dateRangeText": "4월 14일~4월 28일",
+      "dateRange": {
+        "startMonth": 4,
+        "startDay": 14,
+        "endMonth": 4,
+        "endDay": 28
+      },
+      "personalityTeaser": "탄생 룬 문자를 가진 인간성의 룬 문자들은 타고난 섬세하고 예민한 신경을 가지고 있습니다…"
+    },
+    {
+      "id": "21",
+      "rune": "ᛚ",
+      "runeName": "Laguz",
+      "name": "흐르는 물",
+      "artwork": "cards/ko/21.webp",
+      "dateRangeText": "4월 29일~5월 13일",
+      "dateRange": {
+        "startMonth": 4,
+        "startDay": 29,
+        "endMonth": 5,
+        "endDay": 13
+      },
+      "personalityTeaser": "탄생 룬이 ‘물’인 사람들은, 마치 자수정 도수에서 말하는 ‘태음독좌’와 같은 성격을 가지고 있습니다…"
+    },
+    {
+      "id": "22",
+      "rune": "ᛜ",
+      "runeName": "Ingwaz",
+      "name": "성장",
+      "artwork": "cards/ko/22.webp",
+      "dateRangeText": "5월 14일~5월 28일",
+      "dateRange": {
+        "startMonth": 5,
+        "startDay": 14,
+        "endMonth": 5,
+        "endDay": 28
+      },
+      "personalityTeaser": "탄생 룬은 성장하는 사람들입니다. 그들은 내면에 깊고 조용한 창의력과 개척 정신을 품고 있습니다…"
+    },
+    {
+      "id": "23",
+      "rune": "ᛞ",
+      "runeName": "Dagaz",
+      "name": "새벽",
+      "artwork": "cards/ko/23.webp",
+      "dateRangeText": "6월 14일~6월 28일",
+      "dateRange": {
+        "startMonth": 6,
+        "startDay": 14,
+        "endMonth": 6,
+        "endDay": 28
+      },
+      "personalityTeaser": "‘새벽’에 속하는 사람들의 가장 큰 공통점은 순수하고 진실된 성격을 가진다는 것입니다…"
+    },
+    {
+      "id": "24",
+      "rune": "ᛟ",
+      "runeName": "Othala",
+      "name": "계승",
+      "artwork": "cards/ko/24.webp",
+      "dateRangeText": "5월 29일~6월 13일",
+      "dateRange": {
+        "startMonth": 5,
+        "startDay": 29,
+        "endMonth": 6,
+        "endDay": 13
+      },
+      "personalityTeaser": "“계승”에 속하는 룬은 타고난 오딘의 은인이며, 행복과 소속감이 넘치는 아이입니다…"
     }
   ],
   "assets": "../"

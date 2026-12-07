@@ -17,16 +17,16 @@
   <link rel="alternate" hreflang="x-default" href="./">
   <link rel="icon" href="artwork/miya-icon-a2-32.png" type="image/png">
   <link rel="apple-touch-icon" href="artwork/miya-icon-a2.png">
-  <link rel="stylesheet" href="exhibition.css?v=3">
-  <link rel="stylesheet" href="gallery.css?v=7">
+  <link rel="stylesheet" href="exhibition.css?v=5">
+  <link rel="stylesheet" href="gallery.css?v=10">
   <script defer src="deck.js"></script>
-  <script defer src="gallery.js?v=4"></script>
+  <script defer src="gallery.js?v=7"></script>
 </head>
 <body id="top">
 <a href="#collection" class="skip">跳至卡牌圖鑑</a>
 <header class="mast">
   <a class="brand" href="#top"><span class="sigil" aria-hidden="true">ᛟ</span>盧恩的耳語</a>
-  <nav aria-label="網站導覽"><a href="#collection">卡牌圖鑑</a><a href="#app-experience">App 特色</a><a href="#stone-poetry">石上之詩</a><a href="#reflection">靜心抽牌</a></nav>
+  <nav aria-label="網站導覽"><a href="#rune-lore">從符文到神諭</a><a href="#collection">卡牌圖鑑</a><a href="#birth-rune">本命盧恩</a><a href="#app-experience">App 特色</a></nav>
   <nav class="languages" aria-label="網站語言"><a href="./" lang="zh-Hant" hreflang="zh-Hant" aria-current="page">繁體中文</a><a href="en/" lang="en" hreflang="en">English</a><a href="ja/" lang="ja" hreflang="ja">日本語</a><a href="ko/" lang="ko" hreflang="ko">한국어</a></nav>
 </header>
 <main>
@@ -47,6 +47,24 @@
       </div>
       <figcaption><i></i><span>牌面示例</span> XIV &nbsp; / &nbsp; PERTHRO <i></i></figcaption>
     </figure>
+  </div>
+</section>
+<section id="rune-lore" class="rune-lore lore-intro" aria-labelledby="rune-lore-title">
+  <h2 id="rune-lore-title">從符文到神諭</h2>
+  <div class="lore-body">
+    <p>古弗薩克（Elder Futhark）有二十四個字元。早期的符文刻在物件上，記錄名字或短句。《詩體埃達》的〈高人之言〉則講述奧丁在樹上懸掛九夜、終於取得符文的故事。</p>
+    <p>塔西佗的《日耳曼尼亞志》記載了從帶有記號的木片中抽籤，原文未指明那是盧恩字母。本牌組以古弗薩克為基礎，結合後世符文詩的意象及現代占卜讀法。第 25 張 Woden「未知」借鑑 Ralph Blum 著作中的空白符文。</p>
+    <p>翻牌後，可先讀正位指引與深度涵義，再將牌義對照心中的事情。抽牌時以正位呈現，部分牌附有逆位提醒。</p>
+    <details>
+      <summary>參考來源</summary>
+      <ul>
+        <li><a href="https://historiska.se/en/explore-history/history-hub/the-first-runes/">瑞典歷史博物館《最早的符文》</a></li>
+        <li><a href="https://en.wikisource.org/wiki/Rune_poems">古英語、挪威及冰島符文詩（含 Bruce Dickins 英譯）</a></li>
+        <li><a href="https://original.sacred-texts.com/neu/poe/poe04.htm">《詩體埃達》〈高人之言〉（Henry Adams Bellows 英譯）</a></li>
+        <li><a href="https://www.openscriptorium.com/read/tacitus/002-germania">塔西佗《日耳曼尼亞志》第 10 節</a></li>
+        <li><a href="https://museumofwitchcraftandmagic.co.uk/library/4341-the-book-of-runes/">Ralph Blum, <cite>The Book of Runes</cite>（巫術與魔法博物館書目）</a></li>
+      </ul>
+    </details>
   </div>
 </section>
 <section id="collection" aria-labelledby="collection-title">
@@ -211,6 +229,58 @@
     </a></li>
   </ul>
 </section>
+<section id="birth-rune" class="birth-section" aria-labelledby="birth-rune-title">
+  <div class="birth-inner">
+    <div class="birth-header">
+      <div>
+        <p class="app-kicker">24 個誕生符文區間</p>
+        <h2 id="birth-rune-title">探索你的本命盧恩</h2>
+        <p class="birth-lede">二十四枚古弗薩克符文對應一年二十四個半月區間。選擇你的西曆生日（僅於瀏覽器本機計算），找出守護你的本命符文。在 App 中設定後，璃花貓在解讀牌陣時也會參考你的本命氣息。</p>
+      </div>
+      <div class="birth-controls">
+        <label class="birth-field"><span>出生月份</span><select id="birth-month"></select></label>
+        <label class="birth-field"><span>出生日期</span><select id="birth-day"></select></label>
+      </div>
+    </div>
+    <div class="birth-card" aria-live="polite">
+      <div class="birth-card-art">
+        <button type="button" class="birth-card-preview" id="birth-open-card" aria-label="預覽此牌圖鑑">
+          <img id="birth-face" src="cards/14.webp" width="580" height="967" loading="lazy" alt="">
+          <span class="birth-view-hint">預覽此牌圖鑑</span>
+        </button>
+      </div>
+      <div class="birth-card-body">
+        <div class="birth-identity">
+          <span class="birth-emblem" id="birth-symbol" aria-hidden="true">ᛈ</span>
+          <div>
+            <div class="birth-title-line">
+              <h3 id="birth-name"></h3>
+              <span class="badge-soon">節錄預覽</span>
+            </div>
+            <p class="birth-range" id="birth-range"></p>
+          </div>
+        </div>
+        <div class="birth-tabs" role="tablist" aria-label="本命盧恩">
+          <button type="button" role="tab" data-trait="0" aria-selected="true">性格</button>
+          <button type="button" role="tab" data-trait="1" aria-selected="false"><span aria-hidden="true">🔒</span> 工作</button>
+          <button type="button" role="tab" data-trait="2" aria-selected="false"><span aria-hidden="true">🔒</span> 愛情</button>
+          <button type="button" role="tab" data-trait="3" aria-selected="false"><span aria-hidden="true">🔒</span> 人際</button>
+        </div>
+        <div class="birth-excerpt-box">
+          <p class="birth-excerpt" id="birth-excerpt"></p>
+        </div>
+        <div class="app-teaser-cta">
+          <img src="artwork/miya-icon-a2.png" width="44" height="44" loading="lazy" alt="">
+          <div class="app-teaser-text">
+            <strong>想閱讀完整的性格、工作、愛情、人際四面向解析？</strong>
+            <p>前往《盧恩的耳語》App 記憶你的誕生之日，解鎖完整本命盧恩剖析與結合本命氣息的牌陣解讀。</p>
+          </div>
+          <a class="app-teaser-btn" href="#app-experience">查看 App 特色 →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 <section id="app-experience" class="app-section" aria-labelledby="app-title">
   <div class="app-inner">
     <div class="app-intro">
@@ -219,7 +289,7 @@
           <img class="app-icon" src="artwork/miya-icon-a2.png" width="64" height="64" loading="lazy" alt="">
           <div>
             <p class="app-kicker">iOS 應用程式</p>
-            <h2 id="app-title">掌心中的盧恩神諭儀式</h2>
+            <h2 id="app-title">掌心中的盧恩儀式</h2>
           </div>
         </div>
         <p class="app-lede">《盧恩的耳語》將原創手繪牌卡、完整抽牌儀式與專屬盧恩知識庫融為一體。由璃花貓陪伴你，在重視隱私與自主的本機環境中，靜心解讀每一個當下。</p>
@@ -297,92 +367,6 @@
         </div>
       </div>
     </div>
-  </div>
-</section>
-<section class="rune-lore lore-intro" aria-labelledby="rune-lore-title">
-  <h2 id="rune-lore-title">從符文到神諭</h2>
-  <p><a href="#stone-poetry">閱讀石上之詩</a></p>
-  <p>古弗薩克（Elder Futhark）有二十四個字元。早期的符文刻在物件上，記錄名字或短句。《詩體埃達》的〈高人之言〉則講述奧丁在樹上懸掛九夜、終於取得符文的故事。</p>
-  <p>塔西佗的《日耳曼尼亞志》記載了從帶有記號的木片中抽籤，原文未指明那是盧恩字母。本牌組以古弗薩克為基礎，結合後世符文詩的意象及現代占卜讀法。第 25 張 Woden「未知」借鑑 Ralph Blum 著作中的空白符文。</p>
-  <p>翻牌後，可先讀正位指引與深度涵義，再將牌義對照心中的事情。抽牌時以正位呈現，部分牌附有逆位提醒。</p>
-  <details>
-    <summary>參考來源</summary>
-    <ul>
-      <li><a href="https://historiska.se/en/explore-history/history-hub/the-first-runes/">瑞典歷史博物館《最早的符文》</a></li>
-      <li><a href="https://en.wikisource.org/wiki/Rune_poems">古英語、挪威及冰島符文詩（含 Bruce Dickins 英譯）</a></li>
-      <li><a href="https://original.sacred-texts.com/neu/poe/poe04.htm">《詩體埃達》〈高人之言〉（Henry Adams Bellows 英譯）</a></li>
-      <li><a href="https://www.openscriptorium.com/read/tacitus/002-germania">塔西佗《日耳曼尼亞志》第 10 節</a></li>
-      <li><a href="https://museumofwitchcraftandmagic.co.uk/library/4341-the-book-of-runes/">Ralph Blum, <cite>The Book of Runes</cite>（巫術與魔法博物館書目）</a></li>
-    </ul>
-  </details>
-</section>
-<section id="stone-poetry" class="rune-lore stone-poetry" aria-labelledby="stone-poetry-title">
-  <header class="stone-cover"><div>
-  <h2 id="stone-poetry-title">石上之詩</h2>
-  <p>一座石碑可以留下一串字母，也可以留下一首悼念遠行者的詩。從古弗薩克的字序開始，讀到維京時代的人如何用符文寫下哀悼、頌詞與謎語。</p>
-  </div><figure><img src="dawn.webp" width="900" height="1350" loading="lazy" alt="一位銀髮女子立於山巔，望向雲海間的曙光"><figcaption>牌組插畫節選 · Dagaz 黎明</figcaption></figure></header>
-  <div class="stone-spread">
-    <nav class="stone-index" aria-label="銘文目錄"><h3>銘文目錄</h3>
-      <a href="#kylver"><span>G 88</span>刻在石棺上的字母</a>
-      <a href="#gripsholm"><span>Sö 179</span>遠赴尋金的人</a>
-      <a href="#karlevi"><span>Öl 1</span>海上戰士的挽歌</a>
-      <a href="#skarpaaker"><span>Sö 154</span>大地將裂</a>
-      <a href="#rok"><span>Ög 136</span>聽見 Rök 符文石</a>
-    </nav><div class="stone-text">
-  <article id="kylver">
-    <h3 tabindex="-1">刻在石棺上的字母</h3>
-    <p class="stone-meta">G 88 · Kylver 石板 · 約西元 375–470 年</p>
-    <p>這塊石灰岩原是哥特蘭島一具石棺的側板，保存了一整列古弗薩克字母。名稱 <i>futhark</i> 來自前六個字母 <code>f u þ a r k</code>。轉寫裡的 <b>þ</b> 代表類似英語 <i>thin</i> 開頭的音。此處的字序讓我們看到二十四個字母如何成套排列。到了維京時代，斯堪地那維亞常用的年輕弗薩克只有十六個字元，同一符文可代表不同的音。</p>
-    <p class="stone-credit">資料出處：烏普薩拉大學 <a href="http://www.nordiska.uu.se/forskn/samnord.htm">Scandinavian Runic-text Database</a> · <a href="https://runor.raa.se/inscription?id=53ac3471-3e35-458f-bf39-ca2935481d61">Runor G 88</a> · <a href="https://historiska.se/en/explore-history/history-hub/the-first-runes/">瑞典歷史博物館</a></p>
-  </article>
-  <article id="gripsholm">
-    <h3 tabindex="-1">遠赴尋金的人</h3>
-    <p class="stone-meta">Sö 179 · Gripsholm 符文石 · 約西元 1010–1050 年</p>
-    <p>托拉（Tóla）為兒子哈拉爾德立石。銘文先交代立碑緣由，後段才轉入詩句。「餵鷹」是戰場的意象，暗指戰場上的死者成了鷹的食物。碑文以古地名塞爾克蘭（Serkland）寫下遠征的終點。</p>
-    <blockquote>他們勇赴遠方，尋覓黃金。<br>在東方，他們餵了鷹。<br>他們死在南方的塞爾克蘭。</blockquote>
-    <details>
-      <summary>古北歐語節錄與讀法</summary>
-      <p lang="non">Þeir fóru drengila fjarri at gulli ok austarla erni gáfu, dóu sunnarla á Serklandi.</p>
-      <p><i lang="non">fóru</i>（前往）與 <i lang="non">fjarri</i>（遠方）以 f 音互相呼應。繁中節譯用三行保留尋金、餵鷹與旅程終點。</p>
-    </details>
-    <p class="stone-credit">繁中節譯及導讀參照烏普薩拉大學 <a href="http://www.nordiska.uu.se/forskn/samnord.htm">Scandinavian Runic-text Database</a> · <a href="https://runor.raa.se/inscription?id=29fe618f-a799-4e4f-82d7-94a607e51a4e">Runor Sö 179</a></p>
-  </article>
-  <article id="karlevi">
-    <h3 tabindex="-1">海上戰士的挽歌</h3>
-    <p class="stone-meta">Öl 1 · Karlevi 符文石 · 約西元 10 世紀末</p>
-    <p>瑞典厄蘭島這座石碑悼念首領西比（Sibbi），保存一整節八行宮廷格律詩（<i lang="non">dróttkvætt</i>）。詩人用複合隱喻指稱人與物，例如「海上車乘」指船，包含奧丁別名 Viðurr 的詞組指向駕馭船隻的戰士。下方以繁中意譯保留詩的脈絡。</p>
-    <blockquote>功業曾追隨他，<br>這是眾人所知。<br>如今那位首領<br>長眠在這座墳丘。<br>此後在丹麥，<br>再難有如此善戰的海上勇士，<br>統御一方土地，<br>如他一般卓絕。</blockquote>
-    <p class="stone-credit">繁中意譯與資料出處：烏普薩拉大學 <a href="http://www.nordiska.uu.se/forskn/samnord.htm">Scandinavian Runic-text Database</a> · <a href="https://runor.raa.se/inscription?id=28485f9b-7b54-48d5-b065-f6611fd3268d">Runor Öl 1</a> · <a href="https://nottingham-repository.worktribe.com/OutputFile/1201877#page=7">詩體研究</a></p>
-  </article>
-  <article id="skarpaaker">
-    <h3 tabindex="-1">大地將裂</h3>
-    <p class="stone-meta">Sö 154 · Skarpåker 符文石 · 維京時代</p>
-    <p>古納爾（Gunnarr）為兒子立石。碑末只有很短的一段，Runor 收錄兩種斷詞與詮釋。兩種讀法都保留了天與地的意象。</p>
-    <blockquote>大地將裂，連同上方的天空。</blockquote>
-    <p>另一讀法可譯為「天的地上廳堂，以及高處的天」。把同一段刻痕切成不同詞組，會改變句子裡有沒有「裂開」這個動作。</p>
-    <p class="stone-credit">兩種繁中節譯參照烏普薩拉大學 <a href="http://www.nordiska.uu.se/forskn/samnord.htm">Scandinavian Runic-text Database</a> · <a href="https://runor.raa.se/inscription?id=491248a1-2d25-49cb-8e17-28044c9dee23">Runor Sö 154</a></p>
-  </article>
-  <article id="rok">
-    <h3 tabindex="-1">聽見 Rök 符文石</h3>
-    <p class="stone-meta">Ög 136 · Rök 符文石 · 西元 9 世紀</p>
-    <p>這道長銘文以父親紀念兒子開篇。Holmberg 等人的研究將後續的部分文字讀成關於日光、寒冷與死亡的謎語。錄音是 Henrik Williams 依這套解讀所做的朗讀。</p>
-    <p><a href="https://commons.wikimedia.org/wiki/File:R%C3%B6k_runestone_interpretation_2020.opus">聆聽 Henrik Williams 的朗讀</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
-    <p class="stone-credit">資料出處：烏普薩拉大學 <a href="http://www.nordiska.uu.se/forskn/samnord.htm">Scandinavian Runic-text Database</a> · <a href="https://runor.raa.se/inscription?id=62c17486-13c6-4722-9699-e1d0e2eb7fad">Runor Ög 136</a> · <a href="https://doi.org/10.33063/diva-401040">Holmberg 等人的研究</a></p>
-  </article>
-  <details id="rune-credits">
-    <summary>銘文來源與授權</summary>
-    <p>以上各則標有銘文編號，所用條目與轉寫資料來自烏普薩拉大學 <a href="http://www.nordiska.uu.se/forskn/samnord.htm">Scandinavian Runic-text Database（Samnordisk runtextdatabas）</a>，經瑞典國家文物局 Runor 查閱。繁中譯文為本站節譯或意譯。</p>
-    <p>資料庫依 <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License 1.0</a> 提供，個別資料內容依 <a href="https://opendatacommons.org/licenses/dbcl/1-0/">Database Contents License 1.0</a> 提供。</p>
-  </details>
-    </div>
-  </div>
-</section>
-<section id="reflection" aria-labelledby="reflection-title">
-  <div class="museum-closing">
-    <span class="museum-sigil" aria-hidden="true">ᛈ</span>
-    <h2 id="reflection-title">抽一張盧恩神諭卡</h2>
-    <p>在心裡想定一件事，再翻牌閱讀符文與牌義。</p>
-    <button class="museum-draw" data-draw>為此刻抽牌</button>
   </div>
 </section>
 </main>
