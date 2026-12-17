@@ -157,6 +157,7 @@
   -webkit-backface-visibility: hidden;
 }
 .museum-motion {
+  border-color: transparent;
   overflow: hidden;
   pointer-events: none;
 }

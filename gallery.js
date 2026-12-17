@@ -41,7 +41,7 @@
           <span class="museum-faces">
             <img class="museum-face" width="580" height="967" alt="">
             <span class="museum-motion" aria-hidden="true" hidden>
-              <video preload="none" muted playsinline width="540" height="900"></video>
+              <video preload="auto" muted playsinline width="540" height="900"></video>
               <img class="museum-motion-frame" alt="" width="540" height="900">
               <img class="museum-motion-text" alt="" width="540" height="900">
             </span>
@@ -146,9 +146,11 @@
     frame.src = `${motionAssets}/frame/${id}.webp`;
     motionText.src = `${motionAssets}/text/${language}/${id}.webp`;
     video.muted = true;
-    video.src = `${motionAssets}/video/${id}.mp4`;
+    video.src = `${motionAssets}/video/${id}.mp4?v=2`;
     try {
-      await Promise.all([video.play(), frame.decode(), motionText.decode()]);
+      await Promise.all([frame.decode(), motionText.decode()]);
+      if (playback !== request || !dialog.open) return;
+      await video.play();
       if (playback === request && dialog.open) motion.hidden = false;
     } catch {
       if (playback === request) stopMotion();
