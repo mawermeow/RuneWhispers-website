@@ -146,7 +146,7 @@
     frame.src = `${motionAssets}/frame/${id}.webp`;
     motionText.src = `${motionAssets}/text/${language}/${id}.webp`;
     video.muted = true;
-    video.src = `${motionAssets}/video/${id}.mp4?v=2`;
+    video.src = `${motionAssets}/video/${id}.mp4?v=3`;
     try {
       await Promise.all([frame.decode(), motionText.decode()]);
       if (playback !== request || !dialog.open) return;
