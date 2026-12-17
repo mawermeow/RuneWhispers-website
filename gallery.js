@@ -37,7 +37,17 @@
     <div class="museum-view">
       <div class="museum-artwork">
         <div class="museum-aura" aria-hidden="true"></div>
-        <button class="museum-flip"><span class="museum-faces"><img class="museum-face" width="580" height="967" alt=""><img class="museum-back" width="580" height="967" src="${assets}cards/back.webp" alt=""></span></button>
+        <button class="museum-flip" type="button">
+          <span class="museum-faces">
+            <img class="museum-face" width="580" height="967" alt="">
+            <span class="museum-motion" aria-hidden="true" hidden>
+              <video preload="none" muted playsinline width="540" height="900"></video>
+              <img class="museum-motion-frame" alt="" width="540" height="900">
+              <img class="museum-motion-text" alt="" width="540" height="900">
+            </span>
+            <img class="museum-back" width="580" height="967" src="${assets}cards/back.webp" alt="">
+          </span>
+        </button>
         <span class="museum-status" id="museum-artwork-description"></span>
       </div>
       <div class="museum-scroll" role="region" aria-label="${copy.reading}" tabindex="0">
@@ -104,12 +114,55 @@
   const paging = el('.museum-paging');
   const flip = el('.museum-flip');
   const reveal = el('.museum-reveal');
+  const motion = el('.museum-motion');
+  const video = motion.querySelector('video');
+  const frame = el('.museum-motion-frame');
+  const motionText = el('.museum-motion-text');
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const motionAssets = `${assets}cards/motion`;
+  const language = document.documentElement.lang;
+  let playback = null;
   let current = 0;
   let concealed = false;
   let lastDraw = -1;
   let opener;
 
+  function stopMotion() {
+    if (!playback) return;
+    playback = null;
+    motion.hidden = true;
+    video.pause();
+    video.removeAttribute('src');
+    video.load();
+    frame.removeAttribute('src');
+    motionText.removeAttribute('src');
+  }
+
+  async function startMotion() {
+    if (concealed || !dialog.open || reduceMotion.matches) return;
+    const id = cards[current].id;
+    const request = {};
+    playback = request;
+    frame.src = `${motionAssets}/frame/${id}.webp`;
+    motionText.src = `${motionAssets}/text/${language}/${id}.webp`;
+    video.muted = true;
+    video.src = `${motionAssets}/video/${id}.mp4`;
+    try {
+      await Promise.all([video.play(), frame.decode(), motionText.decode()]);
+      if (playback === request && dialog.open) motion.hidden = false;
+    } catch {
+      if (playback === request) stopMotion();
+    }
+  }
+  video.addEventListener('error', () => {
+    if (video.error) stopMotion();
+  });
+  reduceMotion.addEventListener('change', () => {
+    if (reduceMotion.matches) stopMotion();
+  });
+
   function renderCard() {
+    stopMotion();
     const card = cards[current];
     el('.museum-face').src = assets + card.artwork;
     el('#museum-artwork-description').textContent = concealed ? '' : card.artworkDescription;
@@ -182,6 +235,7 @@
     el('[role=status]').textContent = '';
     renderCard();
     dialog.showModal();
+    startMotion();
     document.documentElement.classList.add('museum-open');
     scrollArea.scrollTop = 0;
     (hidden ? reveal : el('.museum-close')).focus({preventScroll: true});
@@ -193,6 +247,7 @@
   function turnCard() {
     concealed = !concealed;
     renderCard();
+    startMotion();
     announceCard();
     scrollArea.scrollTop = 0;
     flip.focus({preventScroll: true});
@@ -200,6 +255,7 @@
   function step(direction) {
     current = (current + direction + cards.length) % cards.length;
     renderCard();
+    startMotion();
     announceCard();
     scrollArea.scrollTop = 0;
     if (!paging.contains(document.activeElement)) el('.museum-close').focus({preventScroll: true});
@@ -213,6 +269,7 @@
   });
   dialog.addEventListener('close', () => {
     if (dialog.open) return;
+    stopMotion();
     document.documentElement.classList.remove('museum-open');
     opener?.focus({preventScroll: true});
     opener = undefined;

@@ -145,7 +145,7 @@
   box-shadow: 0 22px 50px #07040bb8;
 }
 .museum-flip:hover .museum-faces { box-shadow: 0 28px 56px #06030ad0, 0 0 32px #e3c4ca33; }
-.museum-face, .museum-back {
+.museum-face, .museum-back, .museum-motion {
   display: block;
   position: absolute;
   inset: 0;
@@ -156,6 +156,12 @@
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
 }
+.museum-motion {
+  overflow: hidden;
+  pointer-events: none;
+}
+.museum-motion[hidden] { display: none; }
+.museum-motion > * { position: absolute; inset: 0; width: 100%; height: 100%; }
 .museum-back, .turned .museum-faces { transform: rotateY(180deg); }
 .museum-latin { color: var(--museum-blush); font: italic 1.5rem var(--museum-serif); margin: .4rem 0 1.2rem; }
 .museum-latin[hidden] { display: none; }
